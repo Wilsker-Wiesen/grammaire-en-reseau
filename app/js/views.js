@@ -385,6 +385,7 @@
     return page(`<div class="page-head"><div class="eyebrow">À propos</div><h1>Grammaire en réseau</h1></div>
       <div class="about prose">
         <p>Grammaire en réseau est un programme de Jan Wilsker-Wiesen, réalisé avec Claude. Il réunit des fiches de règles, des exercices et des jeux de grammaire française, reliés entre eux : chaque règle renvoie aux notions qu'elle suppose et aux exercices qui l'entraînent.</p>
+        <p>Ce programme compte de façon anonyme combien de fois il est ouvert – sans cookies, sans adresse IP, sans identifiant d’appareil.</p>
         <h2>Comment travailler</h2>
         <ul>
           <li><strong>Lire</strong> : partez d'un thème ou du sommaire. Les liens soulignés mènent aux notions voisines ; survolez-les pour un aperçu.</li>
@@ -407,6 +408,7 @@
     return page(G.deFix(`<div class="page-head"><div class="eyebrow">Über das Programm</div><h1>Grammaire en réseau</h1></div>
       <div class="about prose">
         <p>Grammaire en réseau ist ein Programm von Jan Wilsker-Wiesen, erstellt mit Claude. Es vereint Regeln, Übungen und Spiele zur französischen Grammatik und verknüpft sie miteinander: Jede Regel verweist auf die Begriffe, die sie voraussetzt, und auf die Übungen, mit denen du sie trainierst.</p>
+        <p>Das Programm zählt anonym, wie oft es gestartet wird – ohne Cookies, ohne IP-Adresse, ohne Gerätekennung.</p>
         <p>Die Erklärungen sind auf Deutsch, alle Beispiele, Übungssätze und Lösungen bleiben auf Französisch. Über „Mein Fortschritt“ → „Sprache“ oder den Sprachknopf oben lässt sich jederzeit auf die französische Fassung umschalten.</p>
         <h2>So arbeitest du damit</h2>
         <ul>

@@ -23,10 +23,15 @@ cut = src.index('<div class="shell"')
 links, body = src[:cut], src[cut:]
 links = links.replace("<title>Grammaire en réseau</title>\n", "")
 
+# Anonyme Nutzungszählung (Zähl-Server: ~/Developer/nutzung); zählt nur auf github.io, unverändert übernehmen
+COUNTER = r'''<!-- Anonyme Nutzungszählung: jeder App-Start zählt einmal; keine Cookies, keine IP, keine Geräte-Kennung. Eigene Geräte ausnehmen: Adresse einmal mit ?nicht-zaehlen öffnen (rückgängig: ?wieder-zaehlen). Auswertung: https://nutzung.wilsker-wiesen.workers.dev/statistik -->
+<script>(function(){try{var q=location.search,k="nutzung-aus";if(/[?&]nicht-zaehlen/.test(q))localStorage.setItem(k,"1");if(/[?&]wieder-zaehlen/.test(q))localStorage.removeItem(k);if(localStorage.getItem(k)||!/\.github\.io$/.test(location.hostname))return;navigator.sendBeacon("https://nutzung.wilsker-wiesen.workers.dev/z","grammaire")}catch(e){}})();</script>'''
+
 head = f"""<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+{COUNTER}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Grammaire en réseau</title>
 <meta name="author" content="Jan Wilsker-Wiesen">
