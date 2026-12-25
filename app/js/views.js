@@ -204,6 +204,7 @@
             </div>
           </div>
           <div class="prose" id="fiche-prose">${r.stub ? '<p><em>Cette fiche est encore vide.</em></p>' : r.html}</div>
+          ${(r.see || []).length ? `<nav class="see-also" aria-label="Voir aussi"><h3>Voir aussi</h3><ul class="linklist">${r.see.filter((x) => G.rule(x)).map(linkItem).join('')}</ul></nav>` : ''}
           ${prev || next ? `<nav class="pager">${prev ? `<a href="#/regle/${prev.id}"><span>← Précédente</span><b>${esc(G.lang === 'de' ? G.ruleTitle(prev.id) : prev.title || G.ruleTitle(prev.id))}</b></a>` : ''}${next ? `<a class="next" href="#/regle/${next.id}"><span>Suivante →</span><b>${esc(G.lang === 'de' ? G.ruleTitle(next.id) : next.title || G.ruleTitle(next.id))}</b></a>` : ''}</nav>` : ''}
         </article>
         <aside class="rail" aria-label="Réseau de la fiche">

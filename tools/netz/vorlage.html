@@ -69,6 +69,7 @@ details summary{cursor:pointer;font-weight:600;margin-top:22px}
 #tip small{color:var(--muted);display:block}
 #grip{display:none}
 [hidden]{display:none!important}
+@media (min-width:821px) and (max-width:1320px){#top .brand{display:none}#top .sw{flex:0 1 206px;width:auto;min-width:110px}}
 @media (max-width:820px){
  #top{right:12px;left:12px;top:max(10px,env(safe-area-inset-top));gap:7px}.brand{display:none}.sw{flex:1}#q{font-size:16px}
  #panel{left:0;right:0;top:auto;bottom:0;width:auto;height:44vh;border-radius:14px 14px 0 0;padding:4px 18px 24px}
@@ -344,7 +345,7 @@ function render(noway) {
     ${S.map((s, i) => `<div class="strand ${off.has(i) ? 'off' : ''}"><button class="row" data-s="${i}">${dot(i)}<span class="t">${esc(tt(s))}</span><span class="n">${num(N.filter((n) => n.s === i).length)}</span></button><button class="eye" data-o="${i}" aria-pressed="${off.has(i)}">${off.has(i) ? T('einblenden', 'afficher') : T('ausblenden', 'masquer')}</button></div><div class="kids ${off.has(i) ? 'off' : ''}">${C.filter((c) => c.s === i).map(cRow).join('')}</div>`).join('')}
     <h2>${T('Die größten Knotenpunkte', 'Les plus grands carrefours')}</h2>${[...N].sort((a, b) => b.in - a.in).slice(0, 10).map((n) => rRow(n, num(n.in))).join('')}<p class="hint" style="margin-top:6px">${T('Zahl der Regeln, die darauf verweisen. Sie bestimmt auch die Größe der Punkte.', 'Nombre de règles qui y renvoient ; il fixe aussi la taille des points.')}</p>
     ${ISLES.length ? `<details><summary>${T(`${num(ISLES.length)} Inseln ohne Faden zum Hauptnetz`, `${num(ISLES.length)} îlots coupés du réseau principal`)}</summary><p class="hint">${T('Diese Regeln verweisen nur untereinander.', 'Ces règles ne renvoient que les unes aux autres.')}</p>${ISLES.map((c) => `<h2>${esc(tt(C[c[0].c]))}, ${nR(c.length)}</h2>${c.map((n) => rRow(n)).join('')}`).join('')}</details>` : ''}
-    <details><summary>${T(`${num(LOOSE.length)} lose Regeln ohne Verbindung`, `${num(LOOSE.length)} règles isolées`)}</summary><p class="hint">${T('Auf der Karte als leere Kreise gezeichnet.', 'Dessinées en cercles vides.')}</p>${LOOSE.map((n) => rRow(n)).join('')}</details>`;
+    ${LOOSE.length ? `<details><summary>${T(`${num(LOOSE.length)} lose Regeln ohne Verbindung`, `${num(LOOSE.length)} règles isolées`)}</summary><p class="hint">${T('Auf der Karte als leere Kreise gezeichnet.', 'Dessinées en cercles vides.')}</p>${LOOSE.map((n) => rRow(n)).join('')}</details>` : ''}`;
   }
   $('#pc').innerHTML = h;
 }

@@ -8,9 +8,9 @@ Französische Grammatik als Netz: Regeln, Übungen und Spiele, die aufeinander v
 
 ## Inhalt
 
-- **745 Regeln**, thematisch (fünf große Themen mit nummerierten Abschnitten) und alphabetisch (Sommaire von A bis Z).
+- **728 Regeln**, thematisch (fünf große Themen mit nummerierten Abschnitten) und alphabetisch (Sommaire von A bis Z).
 - **380 Übungen** mit **5 874 Aufgaben**: Lückentexte (mit Eingabe oder Auswahlmenü), Fragebögen und Zuordnungen.
-- **4 034 Verweise** zwischen den Texten, in beide Richtungen sichtbar.
+- **4 171 Verweise** zwischen den Texten, in beide Richtungen sichtbar.
 
 ## Funktionen
 
@@ -20,7 +20,7 @@ Französische Grammatik als Netz: Regeln, Übungen und Spiele, die aufeinander v
 - Wiederholung mit Abstand (1, 3, 7, 16, 35 Tage), Tagesziel und Serie.
 - Spiele: Redewendungs-Express (vier Spielarten, Lernkarten, Aussprache), Tagesquiz, Wettlauf gegen die Zeit, Redewendungs-Memo, Regelpfad.
 - Regelnetz: Karte aller Regeln und ihrer Querverweise.
-- Großes Netz (`netz.html`): alle 745 Regeln in 7 Hauptsträngen und 28 Clustern, stufenlos zoombar, mit Nachbarschaftsring, Wegsuche und Liste der losen Regeln. Funktioniert auch einzeln per Doppelklick.
+- Großes Netz (`netz.html`): alle 728 Regeln in 7 Hauptsträngen und 28 Clustern, stufenlos zoombar, mit Nachbarschaftsring und Wegsuche. Funktioniert auch einzeln per Doppelklick.
 - Zweisprachig: Bedienung, Erklärungen und Anweisungen auf Deutsch oder Französisch (Umschalter oben); Beispiele, Übungssätze und Lösungen immer Französisch.
 - Anleitung, Fortschrittsseite, Merkliste, Notizen, Hell- und Dunkelmodus, Offline-Modus.
 
@@ -30,6 +30,7 @@ Französische Grammatik als Netz: Regeln, Übungen und Spiele, die aufeinander v
 |---|---|
 | `app/` | die App (läuft auch als Claude-Artifact), Daten in `app/data.js` |
 | `tools/extract.py`, `tools/build.py` | erzeugen `app/data.js` aus dem Quellmaterial (nur lokal vorhanden) |
+| `tools/pflege.py` | redaktionelle Eingriffe: Zusammenführungen, „Siehe auch“, eindeutige Titel, neu geschriebene Texte |
 | `tools/build_de.py`, `tools/check_de.py` | bauen und prüfen die deutsche Fassung (`app/data_de.js`) aus `build/de/` |
 | `tools/build_site.py` | baut `_site/` für GitHub Pages |
 | `tools/netz/build.mjs` | erzeugt `app/netz.html` aus `app/data.js` und `app/data_de.js`; Zuordnung der Cluster in `cluster.mjs`, Gestaltung in `vorlage.html` |

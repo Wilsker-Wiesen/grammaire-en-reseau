@@ -97,9 +97,35 @@ Automatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und 
 |---|---|
 | `accord-de-l-adjectif-regles-generales-2` | `accord-de-l-adjectif-regles-generales` |
 | `accord-du-participe-passe-suivi-d-un-infinitif-2` | `accord-du-participe-passe-suivi-d-un-infinitif` |
+| `apres-les-verbes-de-pensee-et-de-declaration-a-la-forme-negative-ou-interrogative` | `subjonctif-apres-les-verbes-de-pensee-et-de-declaration-a-la-forme-negative-ou-interrogative` |
 | `complement-d-objet-direct-2` | `complement-d-objet-direct` |
 | `complement-d-objet-indirect-2` | `complement-d-objet-indirect` |
+| `formation-de-l-adverbe-qui-se-termine-par-ment-2` | `formation-de-l-adverbe-qui-se-termine-par-ment` |
+| `groupe-nominal-fonctions-du-nom` | `groupe-nominal` |
+| `la-completive-par-que` | `la-proposition-completive-par-que` |
+| `ni-ni` | `3-1-42-ni` |
+| `pour-la-conjurgaison` | `conjugaison` |
 | `principales-valeurs-de-l-imparfait-2` | `principales-valeurs-de-l-imparfait` |
 | `principales-valeurs-du-present-de-l-indicatif-2` | `principales-valeurs-du-present-de-l-indicatif` |
+| `quel` | `4-2-29-quel` |
+| `quiu` | `qui` |
+| `regles-generales-de-l-accord-de-l-adjectif` | `accord-de-l-adjectif-regles-generales` |
+| `subjonctif-apres-les-verbes-de-pensee-et-de-declaration-a-la-forme-negative-ou-interrogative-2` | `subjonctif-apres-les-verbes-de-pensee-et-de-declaration-a-la-forme-negative-ou-interrogative` |
 | `subjonctif-on-emploie-le-mode-subjonctif` | `on-emploie-le-mode-subjonctif` |
-| `valeurs-de-l-imparfait-2-2` | `valeurs-de-l-imparfait-2` |
+| `temps-de-l-indicatif-notions-de-base-2` | `temps-de-l-indicatif-notions-de-base` |
+| `temps-de-l-indicatif-notions-de-base-3` | `temps-de-l-indicatif-notions-de-base` |
+| `tout-accord` | `4-2-38-tout` |
+| `tps-indicatif-notions` | `temps-de-l-indicatif-notions-de-base` |
+| `valeurs-de-l-imparfait-2` | `principales-valeurs-de-l-imparfait` |
+| `valeurs-de-l-imparfait-2-2` | `principales-valeurs-de-l-imparfait` |
+| `valeurs-du-futur-simple` | `principales-valeurs-du-futur-simple` |
+
+## Neu geschriebene Texte
+
+- `imparfait-et-passe-simple`
+
+## Entfernt (keine Regel)
+
+- `trois-personnes-sont-mortes-mercredi-a-athenes`
+
+Dazu 82 ergänzte Querverweise und eindeutige Titel, siehe `tools/pflege.py`.

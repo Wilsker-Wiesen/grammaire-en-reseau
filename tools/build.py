@@ -5,6 +5,7 @@ Usage : .venv/bin/python tools/build.py   (après tools/extract.py) ; écrit app
 import os, re, json, shutil, hashlib, collections, unicodedata
 from html import escape as html_esc
 import numpy as np
+import pflege
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..'))
 BUILD = os.path.join(ROOT, 'build')
@@ -154,6 +155,10 @@ def main():
             for c in sec['children']:
                 if c.get('title'): c['title'] = re.sub(r'^\d+(\.\d+)*\.?\s+(?=\D)', '', c['title']).strip()
 
+    # ---------------------------------------------------------------- redaktionelle Eingriffe (tools/pflege.py)
+    for k, (_, fr) in pflege.HTML.items(): rules[k]['html'] = fr
+    for k in pflege.REMOVE: rules.pop(k)
+
     # ---------------------------------------------------------------- doublons et fiches vides
     alias = {}
     groups = collections.defaultdict(list)
@@ -164,6 +169,11 @@ def main():
             ks.sort(key=lambda k: (k.endswith('-2'), len(k)))
             for k in ks[1:]:
                 alias[k] = ks[0]
+    for k, v in pflege.MERGE.items():
+        assert k in rules and v in rules, (k, v)
+        alias[k] = v
+    for k in alias:  # Ketten auflösen
+        while alias[k] in alias: alias[k] = alias[alias[k]]
     for k, r in rules.items():
         txt = plain(r['html'])
         if len(txt) < 40 or txt.startswith('HTML PUBLIC'):
@@ -192,6 +202,12 @@ def main():
         for kind, t in LINK.findall(r['html']):
             if kind == 'regle' and t in rules and t != k: out_r[k].add(t)
             if kind == 'exercice' and t in exercises: out_e[k].add(t)
+    see = collections.defaultdict(list)
+    for a, b in pflege.PAIRS:
+        for x, y in ((a, b), (b, a)):
+            assert x in rules and not rules[x].get('stub'), x
+            if y not in see[x]: see[x].append(y)
+            out_r[x].add(y)
     ex_rules = collections.defaultdict(list)
     for k, e in exercises.items():
         seen = []
@@ -296,7 +312,8 @@ def main():
     for k, r in rules.items():
         r['out'] = sorted(out_r.get(k, ()))
         r['in'] = sorted(in_r.get(k, ()))
-        r['ex'] = sorted(rule_ex.get(k, ()), key=lambda e: sortkey(exercises[e]['title']))
+        r['ex'] = sorted(rule_ex.get(k, ()), key=lambda e: (sortkey(exercises[e]['title']), e))
+        if see.get(k): r['see'] = see[k]
         if k in theme_of: r['th'] = theme_of[k]
         r['words'] = len(plain(r['html']).split())
     # fiches apparentées : titres presque identiques entre la partie thématique et le sommaire
@@ -322,13 +339,16 @@ def main():
         for n in set(r['out']) | set(r['in']) | set(r.get('sim', [])):
             for e in rules[n]['ex'] if n in rules else []:
                 if e not in r['ex']: cnt[e] += 2 if n in r.get('sim', []) else 1
-        r['ex2'] = [e for e, _ in sorted(cnt.items(), key=lambda x: (-x[1], sortkey(exercises[x[0]]['title'])))[:6]]
+        r['ex2'] = [e for e, _ in sorted(cnt.items(), key=lambda x: (-x[1], sortkey(exercises[x[0]]['title']), x[0]))[:6]]
+
+    # Zusätze für gleichnamige Regeln, erst nach der Suche nach verwandten Titeln
+    for k in rules: rules[k]['title'] = pflege.title(k, rules[k]['title'], 'fr')
 
     # ---------------------------------------------------------------- carte des notions (disposition par forces)
     nodes = [k for k, r in rules.items() if not r.get('stub') and (out_r.get(k) or in_r.get(k))]
     idx = {k: i for i, k in enumerate(nodes)}
     edges = sorted({tuple(sorted((idx[a], idx[b]))) for a, ts in out_r.items() if a in idx for b in ts if b in idx})
-    pos = force_layout(len(nodes), edges, [rules[k].get('th', [9, 0])[0] for k in nodes])
+    pos = cached_layout(len(nodes), edges, [rules[k].get('th', [9, 0])[0] for k in nodes])
     graph = {'nodes': [[k, round(float(x), 1), round(float(y), 1), rules[k].get('th', [-1])[0],
                         len(in_r.get(k, ())) + len(out_r.get(k, ()))] for k, (x, y) in zip(nodes, pos)],
              'edges': [list(e) for e in edges]}
@@ -380,8 +400,24 @@ def main():
         for line in ANSWERS_FIXED: fh.write(line + '\n')
         fh.write('\n## Zusammengeführte Doppelseiten\n\n| Doppel | ersetzt durch |\n|---|---|\n')
         for k, v in sorted(alias.items()): fh.write(f'| `{k}` | `{v}` |\n')
+        fh.write('\n## Neu geschriebene Texte\n\n' + ''.join(f'- `{k}`\n' for k in pflege.HTML))
+        fh.write('\n## Entfernt (keine Regel)\n\n' + ''.join(f'- `{k}`\n' for k in pflege.REMOVE))
+        fh.write(f'\nDazu {len(pflege.PAIRS)} ergänzte Querverweise und eindeutige Titel, siehe `tools/pflege.py`.\n')
     print(f"Korrekturen : {sum(FIXED.values())} ; ", end='')
     print(f"app/data.js : {data['stats']} ; data.js {len(js) / 1e6:.2f} Mo ; carte {len(nodes)} nœuds / {len(edges)} liens ; alias {len(alias)}")
+
+
+def cached_layout(n, edges, groups):
+    """Die Anordnung dauert rund 30 s: nur neu rechnen, wenn sich das Netz geändert hat."""
+    import inspect
+    key = hashlib.md5(json.dumps([n, edges, groups, inspect.getsource(force_layout)]).encode()).hexdigest()
+    path = os.path.join(BUILD, 'carte_cache.json')
+    if os.path.exists(path):
+        c = json.load(open(path))
+        if c['key'] == key: return c['pos']
+    pos = force_layout(n, edges, groups).tolist()
+    json.dump({'key': key, 'pos': pos}, open(path, 'w'))
+    return pos
 
 
 def force_layout(n, edges, groups, iters=900, seed=7):

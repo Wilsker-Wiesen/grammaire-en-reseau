@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from check_de import tags  # noqa: E402
 
 from build import TYPOS  # noqa: E402
+import pflege  # noqa: E402
 
 MOJIBAKE = {'à' + ch: chr(ord(ch.encode('cp1252')) + 0x40) for ch in '§¹Š»¢€«ˆ'}
 
@@ -37,6 +38,12 @@ def main():
     for rid, r in data['rules'].items():
         if r.get('stub'):
             continue
+        if rid in pflege.HTML:
+            html = pflege.HTML[rid][0]
+            assert tags(html) == tags(r['html']), rid
+            old = json.load(open(os.path.join(OUT, rid + '.json')))['title']
+            rules[rid] = {'title': pflege.title(rid, old, 'de'), 'html': html}; ok += 1
+            continue
         p = os.path.join(OUT, rid + '.json')
         if not os.path.exists(p):
             missing.append(rid); continue
@@ -44,6 +51,7 @@ def main():
             t = json.load(open(p))
         except ValueError:
             bad.append(rid); continue
+        t['html'] = re.sub(r'href="#/regle/([^"/]+)', lambda m: f'href="#/regle/{data["alias"].get(m.group(1), m.group(1))}', t.get('html', ''))  # zusammengeführte Seiten
         if tags(t.get('html', '')) != tags(r['html']) or not t.get('title'):
             bad.append(rid); continue
         html = t['html']
@@ -58,7 +66,9 @@ def main():
             title = r['title']  # Fehltitel des Originals : korrigierter (französischer) Titel
         title = title.replace('Übersicht (Tabelle)', 'Übersicht')
         html = html.replace('Übersicht (Tabelle)', 'Übersicht')
-        rules[rid] = {'title': title, 'html': html}
+        if rid.startswith('verbe-') or rid == 'finir': # Grundtitel ohne den französischen Zusatz
+            title = re.sub(r' \([^()]*\)$', '', title) if rid in pflege.SUFFIX else title
+        rules[rid] = {'title': pflege.title(rid, title, 'de'), 'html': html}
         ok += 1
     strings = {}
     for f in sorted(glob.glob(os.path.join(OUT, 'strings_*.json'))):

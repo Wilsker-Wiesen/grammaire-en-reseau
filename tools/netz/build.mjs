@@ -3,7 +3,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { STRANDS, CLUSTERS, SUFFIX } from './cluster.mjs';
+import { STRANDS, CLUSTERS } from './cluster.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const APP = path.join(HERE, '..', '..', 'app');
@@ -29,10 +29,7 @@ const cIdx = new Map(CLUSTERS.map((c, i) => [c.id, i])), sIdx = new Map(STRANDS.
 const nodes = rules.map((r) => {
   const c = CLUSTERS.findIndex((c) => c.re.test(r.id));
   if (c < 0) throw new Error(`Regel ohne Cluster: ${r.id} – bitte in cluster.mjs zuordnen`);
-  const de = DE.rules[r.id] || r; let tde = clean(de.title), tfr = clean(r.title);
-  const m32 = r.id.match(/grammaire-ii-32-aide-explications-(\d+)/);
-  if (m32) { tde = `Übung 32, Erklärung ${m32[1]}`; tfr = `Exercice 32, explication ${m32[1]}`; }
-  if (SUFFIX[r.id]) { tde += ` (${SUFFIX[r.id][0]})`; tfr += ` (${SUFFIX[r.id][1]})`; }
+  const de = DE.rules[r.id] || r; const tde = clean(de.title), tfr = clean(r.title);
   return { id: r.id, r, c, s: sIdx.get(CLUSTERS[c].strand), tde, tfr, xde: excerpt(de.html, de.title), xfr: excerpt(r.html, r.title) };
 });
 // verbleibende Dubletten: Themenseite und Registerseite auseinanderhalten

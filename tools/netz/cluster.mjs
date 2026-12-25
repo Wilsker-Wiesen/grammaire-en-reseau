@@ -46,29 +46,3 @@ export const CLUSTERS = [
   ['inv', 'wort', 'Unveränderliche Wörter', 'Mots invariables', /^(1-1-(28|29|3\d)-|adverbe|formation-de-l-adv|preposition|principales-prep|conjonction|locutions$|interjection)/],
   ['grund', 'wort', 'Grundbegriffe', 'Notions de base', /^(1-1-|les-grandes|les-types|mot$)/],
 ].map(([id, strand, de, fr, re]) => ({ id, strand, de, fr, re }));
-
-// Zusätze, damit gleichnamige Regeln im Netz unterscheidbar sind: [deutsch, französisch]
-export const SUFFIX = {
-  'conjugaison-a-l-imparfait-du-subjonctif': ['imparfait, Bildung', 'imparfait, formation'],
-  'conjugaison-des-verbes-reguliers-au-subjonctif-present': ['présent, regelmäßig', 'présent, réguliers'],
-  'emploi-de-l-imparfait-du-subjonctif': ['imparfait, Gebrauch', 'imparfait, emploi'],
-  'emploi-du-plus-que-parfait-du-subjonctif': ['plus-que-parfait, Gebrauch', 'plus-que-parfait, emploi'],
-  'subjonctif-apres-certains-verbes': ['nach bestimmten Verben', 'après certains verbes'],
-  'subjonctif-tableau': ['Tabelle', 'tableau'],
-  'subjonctif-emploi-du-subjonctif-dans-les-propositions-subordonnees-completives': ['in Ergänzungssätzen', 'dans les complétives'],
-  'subjonctif-apres-les-verbes-de-pensee-et-de-declaration-a-la-forme-negative-ou-interrogative-2': ['nach Denken und Sagen', 'après pensée et déclaration'],
-  'passe-simple-conjugaisons-irregulieres': ['unregelmäßig', 'irréguliers'],
-  'passe-simple-verbes-reguliers-du-1er-groupe': ['1. Gruppe', '1er groupe'],
-  'passe-simple-verbes-reguliers-du-2e-groupe-et-du-3e-groupe-en-re': ['2. und 3. Gruppe', '2e et 3e groupes'],
-  'subjonctif-verbes-marquant-la-volonte-le-doute-le-sentiment-l-ordre-le-desir': ['Wille, Zweifel, Gefühl', 'volonté, doute, sentiment'],
-  'subjonctif-apres-certaines-expressions-impersonnelles': ['unpersönliche Ausdrücke', 'expressions impersonnelles'],
-  '2-1-les-homophones': ['Homophone', 'homophones'],
-  '2-2-les-paronymes': ['Paronyme', 'paronymes'],
-  'diff-croire': ['indicatif oder subjonctif', 'indicatif ou subjonctif'],
-  'verbe-croire': ['Konjugation', 'conjugaison'], 'verbe-aller': ['Konjugation', 'conjugaison'],
-  'tableau-conjugaison-de-chantal': ['Übersicht', 'aperçu'], 'verbe-s-asseoir': ['s’asseoir', 's’asseoir'],
-  'verbe-rire': ['Konjugation', 'conjugaison'], 'vocabulaire-rire': ['Wortschatz', 'vocabulaire'],
-  'vocabulaire-rire-explication': ['Wortschatz, Erklärung', 'vocabulaire, explication'],
-  'accord-du-participe-passe-regles-generales': ['Grundregeln', 'règles générales'],
-  'accord-du-verbe-regles-generales': ['Grundregeln', 'règles générales'],
-};

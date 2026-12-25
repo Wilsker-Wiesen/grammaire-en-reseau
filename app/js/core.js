@@ -72,6 +72,15 @@
     data: blank(), remote: null, uid: null, synced: false, listeners: [],
     load() {
       try { const raw = localStorage.getItem(LS_KEY); if (raw) this.data = Object.assign(blank(), JSON.parse(raw)); } catch (e) { /* stockage indisponible */ }
+      this.moveMerged();
+    },
+    // fiches fusionnées : lecture, favori et note passent à la fiche conservée
+    moveMerged() {
+      const d = this.data;
+      for (const [a, b] of Object.entries(D.alias)) {
+        for (const k of ['read', 'fav']) if (d[k][a]) { d[k][b] = d[k][b] || d[k][a]; delete d[k][a]; }
+        if (d.notes[a]) { const n = d.notes[b] || ''; d.notes[b] = n.includes(d.notes[a]) ? n : (n ? n + '\n\n' : '') + d.notes[a]; delete d.notes[a]; }
+      }
     },
     save() {
       try { localStorage.setItem(LS_KEY, JSON.stringify(this.data)); } catch (e) { /* ignoré */ }
@@ -103,6 +112,7 @@
         const rn = n && n.exists ? JSON.parse(n.data().json || '{}') : null;
         if (rm) this.data = merge(this.data, Object.assign(blank(), rm, { notes: rn || {} }));
         else if (rn) this.data.notes = Object.assign({}, rn, this.data.notes);
+        this.moveMerged();
         this.synced = true;
         G.setSync('on');
         this.save();
@@ -327,7 +337,7 @@
     for (const s of D.sommaire) {
       if (!s.href) continue;
       const m = /#\/regle\/([^/]+)/.exec(s.href); const target = m && G.rule(m[1]);
-      if (target && fold(target.title) === fold(s.label)) continue;
+      if (target && (fold(target.title) === fold(s.label) || fold(target.title).startsWith(fold(s.label) + ' ('))) continue;
       INDEX.push({ kind: 'alias', id: s.href, title: s.label, ft: fold(s.label), text: target ? 'Voir : ' + target.title : '', fx: '', href: s.href, w: 1.1 });
     }
     return INDEX;
