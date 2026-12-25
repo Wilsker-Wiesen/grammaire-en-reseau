@@ -10,7 +10,7 @@ Französische Grammatik als Netz: Regeln, Übungen und Spiele, die aufeinander v
 
 - **728 Regeln**, thematisch (fünf große Themen mit nummerierten Abschnitten) und alphabetisch (Sommaire von A bis Z).
 - **380 Übungen** mit **5 874 Aufgaben**: Lückentexte (mit Eingabe oder Auswahlmenü), Fragebögen und Zuordnungen.
-- **4 171 Verweise** zwischen den Texten, in beide Richtungen sichtbar.
+- **4 170 Verweise** zwischen den Texten, in beide Richtungen sichtbar.
 
 ## Funktionen
 

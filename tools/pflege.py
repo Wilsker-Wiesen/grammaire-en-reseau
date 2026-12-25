@@ -144,6 +144,31 @@ def title(rid, old, lang):
 
 
 # ---------------------------------------------------------------- ersetzte Texte (gleiche HTML-Struktur in beiden Sprachen)
+def _egal(t):
+    n, d = '<a href="#/regle/1-1-02-le-nom-ou-substantif">', '<a href="#/regle/1-1-09-ladjectif">'
+    return (f'<p>{t[0].format(d=d)}</p><h3>{t[1]}</h3><p>{t[2]}</p>'
+            '<div class="center"><p><em>Sa patience n\'a d\'égal que sa gentillesse.</em></p><p><em>Ces acteurs n\'ont d\'égal que leurs modèles.</em></p></div>'
+            f'<h3>{t[3]}</h3><p>{t[4].format(n=n)}</p>'
+            f'<ul><li>{t[5]}<br/><em>Sa patience n\'a d\'égale que son courage.</em></li><li>{t[6]}<br/><em>Son courage n\'a d\'égale que sa patience.</em></li></ul>'
+            f'<div class="box t-green"><p>{t[7]}</p></div><div class="box t-blue"><p>{t[8]}</p></div>')
+
+
+_EGAL_FR = _egal([
+    'L\'expression <em>n\'avoir d\'égal que</em> signifie « n\'être égalé que par ». L\'{d}adjectif</a> <em>égal</em> peut y rester invariable ou s\'accorder.',
+    'Le plus simple : <em>égal</em> invariable', 'L\'invariabilité est l\'usage le plus fréquent, et elle est toujours correcte.',
+    'L\'accord est possible', '<em>Égal</em> peut aussi s\'accorder avec l\'un des deux {n}noms</a> comparés :',
+    'avec le nom qui précède (le sujet) :', 'avec le nom qui suit :',
+    'On évite le masculin pluriel <em>égaux</em> : on laisse alors <em>égal</em> invariable.',
+    'Fiche rédigée pour ce programme : la page d\'origine reprenait par erreur le texte d\'une autre règle.'])
+_EGAL_DE = _egal([
+    'Der Ausdruck <em>n\'avoir d\'égal que</em> bedeutet „nur von … erreicht werden“, „seinesgleichen nur in … finden“. Das {d}Adjektiv</a> <em>égal</em> kann dabei unverändert bleiben oder angeglichen werden.',
+    'Am einfachsten: <em>égal</em> unverändert', 'Die unveränderte Form ist am häufigsten und immer richtig.',
+    'Angleichung ist möglich', '<em>Égal</em> kann sich auch an eines der beiden verglichenen {n}Nomen</a> angleichen:',
+    'an das vorausgehende Nomen (das Subjekt):', 'an das folgende Nomen:',
+    'Den maskulinen Plural <em>égaux</em> vermeidet man: Dann bleibt <em>égal</em> unverändert.',
+    'Diese Regel wurde für das Programm neu geschrieben: Die ursprüngliche Seite enthielt versehentlich den Text einer anderen Regel.'])
+
+
 def _imp(t):
     g, r = (lambda s: f'<span class="c-green">{s}</span>'), (lambda s: f'<span class="c-red">{s}</span>')
     rows = [
@@ -189,5 +214,6 @@ _IMP_DE = _imp([
     'Anmerkung: <em>à mesure que</em> („in dem Maße wie“) und <em>plus (moins) … plus (moins) …</em> („je mehr/weniger … desto mehr/weniger“) bezeichnen ein unbegrenztes Fortschreiten. Sie stehen daher nicht mit dem passé simple:'])
 
 HTML = {  # Kennung -> (deutsch, französisch)
+    '4-2-21-navoir-degal-que': (_EGAL_DE, _EGAL_FR),
     'imparfait-et-passe-simple': (_IMP_DE, _IMP_FR),
 }

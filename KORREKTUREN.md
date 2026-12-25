@@ -122,6 +122,7 @@ Automatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und 
 
 ## Neu geschriebene Texte
 
+- `4-2-21-navoir-degal-que`
 - `imparfait-et-passe-simple`
 
 ## Entfernt (keine Regel)
