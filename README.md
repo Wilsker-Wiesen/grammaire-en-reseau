@@ -20,6 +20,7 @@ Französische Grammatik als Netz: Regeln, Übungen und Spiele, die aufeinander v
 - Wiederholung mit Abstand (1, 3, 7, 16, 35 Tage), Tagesziel und Serie.
 - Spiele: Redewendungs-Express (vier Spielarten, Lernkarten, Aussprache), Tagesquiz, Wettlauf gegen die Zeit, Redewendungs-Memo, Regelpfad.
 - Regelnetz: Karte aller Regeln und ihrer Querverweise.
+- Großes Netz (`netz.html`): alle 745 Regeln in 7 Hauptsträngen und 28 Clustern, stufenlos zoombar, mit Nachbarschaftsring, Wegsuche und Liste der losen Regeln. Funktioniert auch einzeln per Doppelklick.
 - Zweisprachig: Bedienung, Erklärungen und Anweisungen auf Deutsch oder Französisch (Umschalter oben); Beispiele, Übungssätze und Lösungen immer Französisch.
 - Anleitung, Fortschrittsseite, Merkliste, Notizen, Hell- und Dunkelmodus, Offline-Modus.
 
@@ -31,5 +32,6 @@ Französische Grammatik als Netz: Regeln, Übungen und Spiele, die aufeinander v
 | `tools/extract.py`, `tools/build.py` | erzeugen `app/data.js` aus dem Quellmaterial (nur lokal vorhanden) |
 | `tools/build_de.py`, `tools/check_de.py` | bauen und prüfen die deutsche Fassung (`app/data_de.js`) aus `build/de/` |
 | `tools/build_site.py` | baut `_site/` für GitHub Pages |
+| `tools/netz/build.mjs` | erzeugt `app/netz.html` aus `app/data.js` und `app/data_de.js`; Zuordnung der Cluster in `cluster.mjs`, Gestaltung in `vorlage.html` |
 | `tools/make_icons.py` | erzeugt die App-Symbole |
 | `KORREKTUREN.md` | Liste der korrigierten Tippfehler und Lösungen |

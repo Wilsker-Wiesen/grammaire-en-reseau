@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Regelnetz – Grammaire en réseau</title>
+<meta name="description" content="Alle Regeln der App Grammaire en réseau als begehbares Netz.">
+<!-- Erzeugt von tools/netz/build.mjs aus vorlage.html und den App-Daten. Nicht von Hand ändern. -->
+<style>
+:root{--bg:#f4f9f8;--panel:#ffffff;--ink:#0a2b29;--ink2:#375957;--muted:#587774;--line:#cfe3df;--soft:#e6f2f0;--acc:#0f6b64;--accink:#fff;--thread:#44706c;
+--s0:#257de0;--s1:#f47230;--s2:#00b894;--s3:#f2a600;--s4:#ee7fac;--s5:#008a17;--s6:#6a4ce2;
+--fd:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;--fu:"IBM Plex Sans","Avenir Next","Segoe UI",system-ui,sans-serif;color-scheme:light}
+:root[data-theme=dark]{--bg:#04191b;--panel:#08262a;--ink:#e2f4f1;--ink2:#b5d3cf;--muted:#86a9a5;--line:#174045;--soft:#0e3338;--acc:#6ddccd;--accink:#04191b;--thread:#8fc4bd;
+--s0:#338ced;--s1:#e76624;--s2:#00a888;--s3:#d28e05;--s4:#e24d8b;--s5:#0aac23;--s6:#9887ef;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--bg);color:var(--ink);font:15px/1.5 var(--fu);-webkit-font-smoothing:antialiased;overscroll-behavior:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;display:block}
+#c.drag{cursor:grabbing}#c.hit{cursor:pointer}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+#top{position:fixed;top:14px;left:16px;right:404px;display:flex;gap:10px;align-items:center;pointer-events:none}
+#top>*{pointer-events:auto}
+.brand{font:700 19px/1.1 var(--fd);color:var(--ink);text-decoration:none;white-space:nowrap;margin-right:6px}
+.sw{position:relative;flex:0 1 360px;min-width:0}
+#q{width:100%;height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);outline-offset:0}
+#q::placeholder{color:var(--muted)}
+#sug{position:absolute;top:46px;left:0;width:min(440px,calc(100vw - 24px));max-height:min(60vh,520px);overflow:auto;padding:6px;margin:0;list-style:none;z-index:5}
+#sug li{padding:7px 10px;border-radius:7px;cursor:pointer;display:flex;gap:10px;align-items:baseline}
+#sug li[aria-selected=true],#sug li:hover{background:var(--soft)}
+#sug small,.row small{color:var(--muted);font-size:12.5px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
+.tb{height:40px;min-width:40px;padding:0 11px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-weight:500}
+.tb:hover,.btn:hover{background:var(--soft)}
+#panel{position:fixed;top:14px;right:14px;bottom:14px;width:376px;overflow:auto;padding:20px 20px 26px;scrollbar-width:thin}
+#panel h1{font:700 23px/1.2 var(--fd);margin:0 0 6px;text-wrap:balance;overflow-wrap:anywhere}
+#panel h2{font:600 15px/1.3 var(--fu);margin:24px 0 6px}
+#panel p{margin:0 0 12px;color:var(--ink2)}
+.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:10px;font-size:13.5px;color:var(--muted)}
+.crumb button,.link{background:none;border:0;padding:0;color:var(--ink2);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;text-align:left}
+.link:hover,.crumb button:hover{color:var(--ink);text-decoration-color:currentColor}
+.fr{color:var(--muted)!important;font-style:italic}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.btn{border:1px solid var(--line);background:none;border-radius:8px;padding:7px 12px;font-weight:500;text-decoration:none;color:var(--ink)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--accink)}.btn.main:hover{filter:brightness(1.08)}
+.btn[aria-pressed=true]{background:var(--soft);border-color:var(--acc)}
+.row{display:flex;gap:9px;align-items:baseline;width:100%;padding:5px 8px;margin:0 -8px;width:calc(100% + 16px);border:0;background:none;border-radius:7px;text-align:left;color:var(--ink);text-decoration:none;line-height:1.4}
+.row:hover,.row.on{background:var(--soft)}
+.row .t{flex:1;min-width:0;overflow-wrap:anywhere}
+.row .n{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13.5px}
+.row .dot{align-self:center}
+.row .ar{color:var(--muted);width:16px;flex:none;text-align:center}
+.strand{display:flex;align-items:center;gap:4px;border-top:1px solid var(--line);padding:7px 0 3px;margin-top:6px}
+.strand .row{font-weight:600}
+.eye{border:0;background:none;border-radius:7px;padding:5px 8px;color:var(--muted);font-size:13px;white-space:nowrap}.eye:hover{background:var(--soft)}
+.off{opacity:.5}
+.kids{padding-left:18px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:4px 0 0}
+.seg button{flex:1;border:0;border-left:1px solid var(--line);background:none;padding:7px 4px;font-size:13.5px}.seg button:first-child{border:0}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--accink);font-weight:600}
+.bar{height:4px;border-radius:2px;margin-top:4px;min-width:3px}
+.hint{font-size:13.5px;color:var(--muted)!important}
+details summary{cursor:pointer;font-weight:600;margin-top:22px}
+#zoom{display:flex;gap:6px}.tb{white-space:nowrap}
+#mini{position:fixed;left:16px;bottom:16px;display:block;width:168px;height:112px;cursor:pointer}
+#here{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);padding:6px 14px;font-size:14px;color:var(--ink2);pointer-events:none;white-space:nowrap}
+#tip{position:fixed;pointer-events:none;max-width:280px;padding:8px 12px;z-index:4;line-height:1.35}
+#tip small{color:var(--muted);display:block}
+#grip{display:none}
+[hidden]{display:none!important}
+@media (max-width:820px){
+ #top{right:12px;left:12px;top:max(10px,env(safe-area-inset-top));gap:7px}.brand{display:none}.sw{flex:1}#q{font-size:16px}
+ #panel{left:0;right:0;top:auto;bottom:0;width:auto;height:44vh;border-radius:14px 14px 0 0;padding:4px 18px 24px}
+ #panel.min{height:54px;overflow:hidden}
+ #grip{display:block;width:100%;border:0;background:none;padding:12px 0 14px;min-height:44px}#grip i{display:block;width:44px;height:5px;border-radius:3px;background:var(--line);margin:auto}
+ #zoom{position:fixed;top:max(60px,calc(env(safe-area-inset-top) + 50px));left:12px}#mini,#here{display:none!important}
+}
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0"></canvas>
+<header id="top">
+  <a class="brand" id="home" href="#">Regelnetz</a>
+  <div class="sw"><input id="q" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug"><ul id="sug" class="box" role="listbox" hidden></ul></div>
+  <div id="zoom"><button class="tb" id="zin">+</button><button class="tb" id="zout">−</button><button class="tb" id="zfit"></button></div>
+  <button class="tb" id="lang"></button>
+  <button class="tb" id="theme"></button>
+</header>
+<aside id="panel" class="box"><button id="grip"><i></i></button><div id="pc"></div></aside>
+<canvas id="mini" class="box" hidden></canvas>
+<div id="here" class="box" hidden></div>
+<div id="tip" class="box" hidden></div>
+<script>
+const DATA=/*DATEN*/null;
+(() => {
+'use strict';
+// ------------------------------------------------------------------ Daten
+const S = DATA.strands, C = DATA.clusters.map((c, i) => ({ ...c, i, m: [], w: new Map() }));
+const N = DATA.nodes.map((a, k) => ({ k, id: a[0], de: a[1], fr: a[2], c: a[3], s: C[a[3]].s, x: a[4], y: a[5], xde: a[6], xfr: a[7], ex: a[8], nb: new Map(), in: 0 }));
+const BY = new Map(N.map((n) => [n.id, n]));
+N.forEach((n) => C[n.c].m.push(n));
+// Richtung aus Sicht des Knotens: 1 verweist auf, 2 wird zitiert, 3 beides
+const E = DATA.edges.map(([a, b, m]) => ({ a: N[a], b: N[b], m }));
+E.forEach((e) => { e.a.nb.set(e.b, e.m ? 3 : 1); e.b.nb.set(e.a, e.m ? 3 : 2); e.b.in++; if (e.m) e.a.in++; });
+N.forEach((n) => { n.r = 4 + Math.sqrt(n.in) * 1.9; n.deg = n.nb.size; });
+C.forEach((c) => c.m.sort((a, b) => b.deg - a.deg));
+// Fadenverlauf: innerhalb eines Clusters leicht gebogen, dazwischen durch gemeinsame „Tore“ gebündelt
+const B = new Map();
+E.forEach((e) => {
+  const A = C[e.a.c], Z = C[e.b.c]; e.same = A === Z; e.kind = e.same ? 0 : A.s === Z.s ? 1 : 2;
+  if (e.same) { const dx = e.b.x - e.a.x, dy = e.b.y - e.a.y; e.q = [e.a.x + dx / 2 - dy * .1, e.a.y + dy / 2 + dx * .1]; return; }
+  const d = Math.hypot(Z.x - A.x, Z.y - A.y), ux = (Z.x - A.x) / d, uy = (Z.y - A.y) / d;
+  e.g = [A.x + ux * A.r * 1.15, A.y + uy * A.r * 1.15, Z.x - ux * Z.r * 1.15, Z.y - uy * Z.r * 1.15];
+  const key = Math.min(A.i, Z.i) + '-' + Math.max(A.i, Z.i);
+  if (!B.has(key)) B.set(key, { a: C[Math.min(A.i, Z.i)], b: C[Math.max(A.i, Z.i)], e: [], same: A.s === Z.s });
+  B.get(key).e.push(e); A.w.set(Z, (A.w.get(Z) || 0) + 1); Z.w.set(A, (Z.w.get(A) || 0) + 1);
+});
+const BUN = [...B.values()].sort((x, y) => x.e.length - y.e.length);
+BUN.forEach((b) => { const dx = b.b.x - b.a.x, dy = b.b.y - b.a.y, d = Math.hypot(dx, dy), ux = dx / d, uy = dy / d;
+  b.p = [b.a.x + ux * b.a.r, b.a.y + uy * b.a.r, b.b.x - ux * b.b.r, b.b.y - uy * b.b.r]; b.q = [(b.p[0] + b.p[2]) / 2 - dy * .07, (b.p[1] + b.p[3]) / 2 + dx * .07]; });
+const LOOSE = N.filter((n) => !n.deg);
+// zusammenhängende Teile; alles außer dem größten ist eine Insel
+const ISLES = (() => { const seen = new Set(), out = []; for (const n of N) { if (seen.has(n) || !n.deg) continue; const c = [n]; seen.add(n); for (const x of c) for (const y of x.nb.keys()) if (!seen.has(y)) { seen.add(y); c.push(y); } out.push(c.sort((a, b) => b.deg - a.deg)); } return out.sort((a, b) => b.length - a.length).slice(1); })();
+const WB = { x0: 1e9, y0: 1e9, x1: -1e9, y1: -1e9 };
+const grow = (b, x, y, r) => { b.x0 = Math.min(b.x0, x - r); b.x1 = Math.max(b.x1, x + r); b.y0 = Math.min(b.y0, y - r); b.y1 = Math.max(b.y1, y + r); return b; };
+C.forEach((c) => grow(WB, c.x, c.y, c.r + 22)); S.forEach((s) => { grow(WB, s.x, s.y, 34); grow(WB, s.x - s.de.length * 18, s.y, 0); grow(WB, s.x + s.de.length * 18, s.y, 0); });
+
+// ------------------------------------------------------------------ Hilfen und Einstellungen
+const $ = (s) => document.querySelector(s), esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fold = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[’‘]/g, "'").replace(/ß/g, 'ss');
+const store = { get: (k) => { try { return localStorage.getItem('netz-' + k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem('netz-' + k, v); } catch { /* privat */ } } };
+const Q = new URLSearchParams(location.search);
+let lang = Q.get('lang') || store.get('lang') || 'de', theme = Q.get('theme') || store.get('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+const T = (de, fr) => (lang === 'fr' ? fr : de), tt = (n) => n[lang] || n.de, num = (v) => v.toLocaleString(lang === 'fr' ? 'fr-FR' : 'de-DE');
+const cnt = (n, a, b, c, d) => num(n) + ' ' + (n === 1 ? T(a, c) : T(b, d));
+const nR = (n) => cnt(n, 'Regel', 'Regeln', 'règle', 'règles'), nF = (n) => cnt(n, 'Verbindung', 'Verbindungen', 'lien', 'liens');
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const APP = /^https?:$/.test(location.protocol) ? './' : 'https://wilsker-wiesen.github.io/grammaire-en-reseau/';
+let col = {};
+const loadCol = () => { const g = getComputedStyle(document.documentElement), v = (x) => g.getPropertyValue(x).trim(); col = { bg: v('--bg'), ink: v('--ink'), ink2: v('--ink2'), muted: v('--muted'), line: v('--line'), thread: v('--thread'), acc: v('--acc'), s: S.map((_, i) => v('--s' + i)), fu: v('--fu'), fd: v('--fd') }; };
+const dot = (s) => `<span class="dot" style="background:var(--s${s})"></span>`;
+
+// ------------------------------------------------------------------ Zustand
+const cv = $('#c'), ctx = cv.getContext('2d'); let W = 0, H = 0, dpr = 1;
+const V = { x: 0, y: 0, s: 1 }; let s0 = 1, anim = null;
+let sel = null, clu = null, strand = -1, route = null, picking = null, hov = null, hovC = null, tug = null, ring = false, ringT = 0, ringN = 0, ringG = null, layer = +(store.get('layer') || 0);
+const off = new Set();
+const X = (x) => (x - V.x) * V.s + W / 2, Y = (y) => (y - V.y) * V.s + H / 2;
+const narrow = () => W <= 820;
+const area = () => narrow() ? { x: 0, y: 108, w: W, h: H - 108 - ($('#panel').classList.contains('min') ? 54 : H * .44) } : { x: 0, y: 62, w: W - 392, h: H - 74 };
+const vis = (n) => !off.has(n.s);
+const smooth = (a, b, v) => { v = Math.max(0, Math.min(1, (v - a) / (b - a))); return v * v * (3 - 2 * v); };
+const px = (n) => (ringT && ringG && ringG.has(n) ? n.x + (ringG.get(n).x - n.x) * ringT : n.x), py = (n) => (ringT && ringG && ringG.has(n) ? n.y + (ringG.get(n).y - n.y) * ringT : n.y);
+
+let queued = false; const draw = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
+function frame(now) {
+  queued = false;
+  if (anim) {
+    const u = calm ? 1 : Math.min(1, (now - (anim.t0 ??= now)) / anim.ms), e = u < .5 ? 4 * u ** 3 : 1 - (-2 * u + 2) ** 3 / 2, f = anim.from, t = anim.to;
+    V.s = Math.exp(Math.log(f.s) + (Math.log(t.s) - Math.log(f.s)) * e);
+    // Mittelpunkt so führen, dass Zoomen und Verschieben gleichzeitig enden
+    const g = Math.abs(t.s - f.s) < 1e-6 * f.s ? e : (1 / V.s - 1 / f.s) / (1 / t.s - 1 / f.s); V.x = f.x + (t.x - f.x) * g; V.y = f.y + (t.y - f.y) * g;
+    if (u >= 1) anim = null;
+  }
+  const goal = ring && sel ? 1 : 0;
+  if (ringT !== goal) { const dt = Math.min(60, now - (ringN || now - 16)); ringN = now; ringT = calm ? goal : goal ? Math.min(1, ringT + dt / 550) : Math.max(0, ringT - dt / 300); if (!ringT) ringG = null; if (ringT === goal) ringN = 0; }
+  paint(); if (anim || ringT !== (ring && sel ? 1 : 0)) draw();
+}
+function fly(x, y, s, ms = 750) { s = Math.max(s0 * .6, Math.min(12, s)); const a = area(); anim = { from: { ...V }, to: { s, x: x - (a.x + a.w / 2 - W / 2) / s, y: y - (a.y + a.h / 2 - H / 2) / s }, ms }; draw(); }
+const fitS = (b, pad = 24) => { const a = area(); return Math.min((a.w - pad * 2) / (b.x1 - b.x0), (a.h - pad * 2) / (b.y1 - b.y0)); };
+const flyBox = (b, max = 5, pad) => fly((b.x0 + b.x1) / 2, (b.y0 + b.y1) / 2, Math.min(max, fitS(b, pad)));
+const nb0 = () => ({ x0: 1e9, y0: 1e9, x1: -1e9, y1: -1e9 });
+
+// ------------------------------------------------------------------ Zeichnen
+let boxes = [];
+const free = (b) => { for (const o of boxes) if (b[2] > o[0] && b[0] < o[2] && b[3] > o[1] && b[1] < o[3]) return false; return true; };
+function text(t, x, y, font, color, size, force, align = 'center') {
+  ctx.font = font; const w = ctx.measureText(t).width, l = align === 'center' ? x - w / 2 : x, b = [l - 4, y - size * .62, l + w + 4, y + size * .62];
+  if (!force && !free(b)) return false; boxes.push(b);
+  ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = Math.max(3, size * .28); ctx.strokeStyle = col.bg; ctx.strokeText(t, l, y); ctx.fillStyle = color; ctx.fillText(t, l, y); return true;
+}
+const wrapC = new Map();
+function wrap(t) { if (wrapC.has(t)) return wrapC.get(t); const out = ['']; for (const w of t.split(' ')) { const l = out[out.length - 1]; if ((l + ' ' + w).length > 24 && l) out.push(w); else out[out.length - 1] = l ? l + ' ' + w : w; } if (out.length > 3) { out.length = 3; out[2] += ' …'; } wrapC.set(t, out); return out; }
+function trace(e) {
+  const ax = px(e.a), ay = py(e.a), bx = px(e.b), by = py(e.b); ctx.moveTo(X(ax), Y(ay));
+  if (ringT > 0 && ringG && (ringG.has(e.a) || ringG.has(e.b))) { ctx.quadraticCurveTo(X((ax + bx) / 2 * .7 + sel.x * .3), Y((ay + by) / 2 * .7 + sel.y * .3), X(bx), Y(by)); return; }
+  if (e.same) ctx.quadraticCurveTo(X(e.q[0]), Y(e.q[1]), X(bx), Y(by)); else ctx.bezierCurveTo(X(e.g[0]), Y(e.g[1]), X(e.g[2]), Y(e.g[3]), X(bx), Y(by));
+}
+function paint() {
+  const k = V.s / s0; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = col.bg; ctx.fillRect(0, 0, W, H); boxes = [];
+  const far = 1 - smooth(1.5, 2.8, k), foc = sel || (k >= 1.5 ? hov : null), focC = !foc && (hovC || clu);
+  const lit = route ? new Set(route) : foc ? new Set([foc, ...foc.nb.keys()]) : null;
+  const back = lit ? (ringT ? 1 - ringT * .82 : 1) : 1, dark = theme === 'dark';
+  const onC = (c) => !off.has(c.s) && (strand < 0 || strand === c.s || far < .3);
+
+  // Clusterflächen
+  for (const c of C) { if (off.has(c.s)) continue; const x = X(c.x), y = Y(c.y), r = c.r * V.s; if (x + r < 0 || x - r > W || y + r < 0 || y - r > H) continue;
+    const hot = focC === c; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fillStyle = col.s[c.s]; ctx.globalAlpha = (hot ? .2 : dark ? .1 : .085) * (onC(c) ? 1 : .35) * back; ctx.fill();
+    ctx.strokeStyle = col.s[c.s]; ctx.globalAlpha = (hot ? .95 : .34) * (onC(c) ? 1 : .35) * back; ctx.lineWidth = hot ? 2 : 1; ctx.stroke(); }
+
+  // Hauptstränge und gebündelte Querverbindungen (Fernsicht)
+  if (far > 0) for (const b of BUN) {
+    if (off.has(b.a.s) || off.has(b.b.s) || (layer === 1 && !b.same) || (layer === 2 && b.same)) continue;
+    const hot = focC && (b.a === focC || b.b === focC), n = b.e.length; if (!b.same && n < 3 && !hot) continue;
+    let al = b.same ? .62 : Math.min(.5, .1 + n * .012); if (focC) al = hot ? .9 : .06; if (strand >= 0 && b.a.s !== strand && b.b.s !== strand) al *= .15;
+    if (lit) al *= .2 * back; const w = Math.min(b.same ? 15 : 10, .8 + Math.sqrt(n) * (b.same ? 1.35 : .8)) * Math.max(.6, Math.min(2, k)) * Math.min(1, W / 1100);
+    if (b.same) ctx.strokeStyle = col.s[b.a.s]; else { const g = ctx.createLinearGradient(X(b.p[0]), Y(b.p[1]), X(b.p[2]), Y(b.p[3])); g.addColorStop(0, col.s[b.a.s]); g.addColorStop(1, col.s[b.b.s]); ctx.strokeStyle = g; }
+    ctx.globalAlpha = al * far; ctx.lineWidth = w; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(X(b.p[0]), Y(b.p[1])); ctx.quadraticCurveTo(X(b.q[0]), Y(b.q[1]), X(b.p[2]), Y(b.p[3])); ctx.stroke();
+  }
+  ctx.lineCap = 'butt';
+
+  // einzelne Fäden
+  const dim = (lit ? .22 : 1) * back, tc = lit || k < 1.5 ? null : clu || (k > 2.6 ? hereC : null); // im Cluster: fremde Durchläufer zurücknehmen
+  const batch = (test, al) => { for (const own of tc ? [true, false] : [null]) { ctx.globalAlpha = al * (own === false ? .16 : 1); ctx.beginPath(); for (const e of E) if (test(e) && (own === null || own === (e.a.c === tc.i || e.b.c === tc.i))) trace(e); ctx.stroke(); } };
+  for (let s = 0; s < S.length; s++) { if (off.has(s)) continue; ctx.strokeStyle = col.s[s];
+    for (const kind of [0, 1]) { if (layer === 2 && kind === 1) continue; ctx.lineWidth = Math.min(1.5, .55 + k * .1); batch((e) => e.kind === kind && e.a.s === s, (kind ? .1 + .28 * (1 - far) : .34 + .16 * (1 - far)) * dim * (focC && k < 1.5 ? .6 : 1)); } }
+  if (layer !== 1) { ctx.strokeStyle = col.thread; ctx.lineWidth = Math.min(1.3, .5 + k * .08); batch((e) => e.kind === 2 && vis(e.a) && vis(e.b), (.05 + (tc ? .4 : .2) * (1 - far)) * dim); }
+
+  // Knoten
+  const nr = (n) => Math.max(1.3, n.r * Math.min(V.s, .55 + V.s * .42));
+  for (let s = 0; s < S.length; s++) { if (off.has(s)) continue; ctx.fillStyle = col.s[s];
+    for (const n of N) { if (n.s !== s || (lit && lit.has(n))) continue; const x = X(n.x), y = Y(n.y), r = nr(n); if (x < -r || x > W + r || y < -r || y > H + r) continue;
+      ctx.globalAlpha = (lit ? .28 : strand >= 0 && strand !== s ? .25 : 1) * back; ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
+      if (n.deg) ctx.fill(); else { ctx.lineWidth = 1.4; ctx.strokeStyle = col.s[s]; ctx.stroke(); } } }
+
+  // hervorgehobene Regel, ihre Fäden, ihre Nachbarn
+  if (lit) {
+    ctx.globalAlpha = 1;
+    if (foc && !route) {
+      if (ringT > 0 && ringG) { ctx.globalAlpha = .22 * ringT; ctx.strokeStyle = col.thread; ctx.lineWidth = 1; for (const f of [.34, .67, 1]) { ctx.beginPath(); ctx.arc(X(sel.x), Y(sel.y), ringG.R * V.s * f, 0, 7); ctx.stroke(); }
+        ctx.globalAlpha = .3 * ringT; ctx.beginPath(); for (const e of E) if (e.a !== foc && e.b !== foc && lit.has(e.a) && lit.has(e.b) && vis(e.a) && vis(e.b)) trace(e); ctx.stroke(); }
+      for (const e of E) { if (e.a !== foc && e.b !== foc) continue; const o = e.a === foc ? e.b : e.a; if (!vis(o)) continue; ctx.globalAlpha = tug && tug !== o ? .25 : .9; ctx.strokeStyle = col.s[o.s]; ctx.lineWidth = tug === o ? 4 : 1.7; ctx.setLineDash(!e.m && e.b === foc ? [5, 4] : []); ctx.beginPath(); trace(e); ctx.stroke(); }
+      ctx.setLineDash([]);
+    }
+    if (route) { ctx.strokeStyle = col.acc; ctx.lineWidth = 4; ctx.globalAlpha = 1; ctx.beginPath(); for (let i = 1; i < route.length; i++) trace(E.find((e) => (e.a === route[i] && e.b === route[i - 1]) || (e.b === route[i] && e.a === route[i - 1]))); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+    for (const n of lit) { if (!vis(n) && n !== foc && !route) continue; const x = X(px(n)), y = Y(py(n)), r = Math.max(n === foc ? 8 : 4, Math.min(ringT ? 9 : 40, nr(n))); ctx.beginPath(); ctx.arc(x, y, r + 2, 0, 7); ctx.fillStyle = col.bg; ctx.fill(); ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fillStyle = col.s[n.s]; ctx.fill();
+      if (n === foc || n === tug) { ctx.beginPath(); ctx.arc(x, y, r + 5, 0, 7); ctx.strokeStyle = col.ink; ctx.lineWidth = 2; ctx.stroke(); } }
+  }
+
+  // ---------------- Beschriftung, das Wichtigste zuerst
+  const label = (n, force, size = 12.5) => { const x = X(px(n)), y = Y(py(n)); if (x < -120 || x > W + 120 || y < -20 || y > H + 40) return; const L = wrap(tt(n)), bold = n === foc, r = Math.max(4, nr(n)) + (bold ? 8 : 4); ctx.font = `${bold ? 700 : 500} ${size}px ${col.fu}`;
+    const w = Math.max(...L.map((l) => ctx.measureText(l).width)), h = L.length * size * 1.18; let b = null;
+    for (const [bx, by] of [[x - w / 2, y + r], [x - w / 2, y - r - h], [x + r, y - h / 2], [x - r - w, y - h / 2]]) { const q = [bx - 3, by, bx + w + 3, by + h]; if (free(q)) { b = q; break; } }
+    if (!b) { if (!force) return; b = [x - w / 2 - 3, y + r, x + w / 2 + 3, y + r + h]; }
+    boxes.push(b); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 4; ctx.strokeStyle = col.bg; ctx.fillStyle = col.ink;
+    L.forEach((l, i) => { const ly = b[1] + (i + .5) * size * 1.18, lx = (b[0] + b[2]) / 2; ctx.strokeText(l, lx, ly); ctx.fillText(l, lx, ly); }); };
+
+  if (lit && ringT > .6 && ringG) {
+    ctx.globalAlpha = (ringT - .6) / .4; label(sel, true, 15); const cx = X(sel.x), cy = Y(sel.y), fs = ringG.fs; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    for (const [n, g] of ringG) { if (n === sel) continue; const hot = n === tug || n === hov, a = g.a, flip = Math.cos(a) < 0, R = ringG.R * V.s + 14; let t = tt(n); if (t.length > 31) t = t.slice(0, 29) + '…';
+      ctx.save(); ctx.translate(cx + Math.cos(a) * R, cy + Math.sin(a) * R); ctx.rotate(flip ? a + Math.PI : a); ctx.textAlign = flip ? 'right' : 'left'; ctx.font = `${hot ? 700 : 500} ${hot ? Math.max(13, fs) : fs}px ${col.fu}`; ctx.lineWidth = 3; ctx.strokeStyle = col.bg; ctx.strokeText(t, 0, 0); ctx.fillStyle = hot ? col.acc : col.ink; ctx.fillText(t, 0, 0); ctx.restore(); }
+    ctx.globalAlpha = 1;
+  } else {
+    if (route) route.forEach((n) => label(n, true, 14));
+    else if (foc) { label(foc, true, 14.5); if (tug) label(tug, true, 14); [...foc.nb.keys()].sort((a, b) => b.deg - a.deg).forEach((n) => vis(n) && label(n, false)); }
+    if (!lit) {
+      // Hauptstränge
+      const a = 1 - smooth(1.8, 2.6, k); if (a > 0) S.forEach((s, i) => { if (off.has(i)) return; const size = Math.max(narrow() ? 12 : 19, Math.min(46, 58 * V.s)); ctx.globalAlpha = a * (strand >= 0 && strand !== i ? .3 : 1); ctx.font = `800 ${size}px ${col.fd}`; const w = ctx.measureText(tt(s)).width, lx = k < 1.1 ? Math.max(w / 2 + 6, Math.min(W - w / 2 - 6, X(s.x))) : X(s.x), f = ctx.font, y0 = Y(s.y), ly = [y0, y0 - size * 1.7, y0 + size * 1.7].find((y) => text(tt(s), lx, y, f, col.ink, size)) ?? y0; ctx.fillStyle = col.s[i]; ctx.fillRect(lx - w / 2, ly + size * .62, w, Math.max(2, size * .1)); });
+      ctx.globalAlpha = 1;
+    }
+    // Cluster
+    if ((!lit || !ringT) && !(narrow() && k < 1.5)) for (const c of [...C].sort((a, b) => (b === focC) - (a === focC) || b.m.length - a.m.length)) { if (off.has(c.s)) continue; const y = Y(c.y - c.r); const size = Math.max(narrow() ? 10 : 12, Math.min(24, 23 * V.s)); if (k > 5) continue;
+      ctx.globalAlpha = (lit ? .4 : 1) * (strand >= 0 && strand !== c.s && far > .3 ? .35 : 1); const f = `600 ${size}px ${col.fu}`, x = X(c.x); if (x < -200 || x > W + 200) continue;
+      text(tt(c), x, y - size * .75, f, col.ink, size) || text(tt(c), x, Y(c.y + c.r) + size * .85, f, col.ink, size) || text(tt(c), x, Y(c.y), f, col.ink, size, focC === c); }
+    ctx.globalAlpha = 1;
+    // Regeln, je näher desto mehr
+    if (!lit && k > 1.45) { const min = k > 4.2 ? 0 : k > 3 ? 3 : k > 2.2 ? 9 : 20; for (const n of ORD) { if (n.deg < min) break; if (vis(n)) label(n, false, Math.min(14, 11.5 + k * .25)); } }
+  }
+  ctx.globalAlpha = 1; hud(k);
+}
+const ORD = [...N].sort((a, b) => b.deg - a.deg);
+
+// Standortanzeige und Übersichtskärtchen
+const mini = $('#mini'), mx = mini.getContext('2d'); let hereC = null;
+const ms = () => { const s = Math.min(160 / (WB.x1 - WB.x0), 104 / (WB.y1 - WB.y0)); return { s, x: 84 - (WB.x0 + WB.x1) / 2 * s, y: 56 - (WB.y0 + WB.y1) / 2 * s }; };
+function hud(k) {
+  const show = k > 1.5 && !narrow(); if (mini.hidden === show) mini.hidden = !show; const a = area(), wx = V.x + (a.x + a.w / 2 - W / 2) / V.s, wy = V.y + (a.y + a.h / 2 - H / 2) / V.s;
+  const c = show && !ringT ? C.find((c) => !off.has(c.s) && Math.hypot(c.x - wx, c.y - wy) < c.r + 20) : null;
+  if (c !== hereC) { hereC = c; const h = $('#here'); h.hidden = !c; if (c) h.innerHTML = `${dot(c.s)} ${esc(tt(S[c.s]))} › ${esc(tt(c))}`; }
+  if (!show) return; const m = ms(); mx.setTransform(2, 0, 0, 2, 0, 0); mx.clearRect(0, 0, 168, 112);
+  for (const c of C) { if (off.has(c.s)) continue; mx.fillStyle = col.s[c.s]; mx.globalAlpha = .75; mx.beginPath(); mx.arc(c.x * m.s + m.x, c.y * m.s + m.y, c.r * m.s, 0, 7); mx.fill(); }
+  mx.globalAlpha = 1; mx.strokeStyle = col.ink; mx.lineWidth = 1.5; mx.strokeRect((wx - a.w / 2 / V.s) * m.s + m.x, (wy - a.h / 2 / V.s) * m.s + m.y, a.w / V.s * m.s, a.h / V.s * m.s);
+}
+mini.width = 336; mini.height = 224;
+mini.onclick = (ev) => { const b = mini.getBoundingClientRect(), m = ms(); fly((ev.clientX - b.left - m.x) / m.s, (ev.clientY - b.top - m.y) / m.s, V.s); };
+
+// ------------------------------------------------------------------ Fäden einholen: Nachbarn als Ring um die Regel
+function pullIn() {
+  const nb = [...sel.nb.keys()].filter(vis).sort((a, b) => a.s - b.s || a.c - b.c || b.deg - a.deg), a = area(), R = Math.max(70, Math.min(a.w, a.h) / 2 - (narrow() ? 105 : 215));
+  const groups = new Set(nb.map((n) => n.s)).size, gap = groups > 1 ? 1.2 : 0, step = 6.2832 / (nb.length + gap * groups), s = Math.max(1, s0 * 2);
+  ringG = new Map([[sel, { x: sel.x, y: sel.y, a: 0 }]]); ringG.R = R / s; ringG.fs = Math.max(8, Math.min(13, step * R * .95));
+  let t = -Math.PI / 2, last = -1; for (const n of nb) { if (last >= 0 && n.s !== last) t += step * gap; last = n.s; ringG.set(n, { x: sel.x + Math.cos(t) * R / s, y: sel.y + Math.sin(t) * R / s, a: Math.atan2(Math.sin(t), Math.cos(t)) }); t += step; }
+  fly(sel.x, sel.y, s);
+}
+const setRing = (on) => { ring = on; store.set('ring', on ? 1 : 0); if (on) pullIn(); else frameSel(); draw(); };
+const frameSel = () => { const b = grow(nb0(), sel.x, sel.y, 60); [...sel.nb.keys()].filter(vis).forEach((n) => grow(b, n.x, n.y, 40)); const s = Math.max(fitS(b, 40), s0 * 1.6); if (s > fitS(b, 40)) fly(sel.x, sel.y, s); else flyBox(b, 2.4, 40); };
+
+// ------------------------------------------------------------------ Navigation über die Adresse, damit „Zurück“ funktioniert
+const go = (h) => { if ('#' + h === location.hash || (!h && !location.hash)) apply(); else location.hash = h; };
+function apply(first) {
+  const h = decodeURIComponent(location.hash.slice(1)), [t, v, z] = h.split('='); sel = clu = route = hov = hovC = tug = null; strand = -1; ringT = ringN = 0; ringG = null; $('#tip').hidden = true;
+  if (t === 'regel' && BY.has(v)) { sel = BY.get(v); off.delete(sel.s); if (ring && sel.deg) pullIn(); else frameSel(); }
+  else if (t === 'cluster' && C[v]) { clu = C[v]; off.delete(clu.s); flyBox(grow(nb0(), clu.x, clu.y, clu.r + 20), 4); }
+  else if (t === 'strang' && S[v]) { strand = +v; off.delete(strand); const b = nb0(); C.filter((c) => c.s === strand).forEach((c) => grow(b, c.x, c.y, c.r + 30)); flyBox(b, s0 * 2.2); }
+  else if (t === 'weg' && BY.has(v) && BY.has(z)) { route = way(BY.get(v), BY.get(z)); if (route) { route.forEach((n) => off.delete(n.s)); const b = nb0(); route.forEach((n) => grow(b, n.x, n.y, 60)); flyBox(b, 3, 40); } else { render([BY.get(v), BY.get(z)]); draw(); return; } }
+  else { if (picking) picking = null; flyBox(WB, 9, narrow() ? 8 : 16); }
+  if (first) { anim && Object.assign(V, anim.to); anim = null; }
+  render(); $('#panel').scrollTop = 0; if (!first && t) $('#panel').classList.remove('min'); draw();
+}
+function way(a, b) { const p = new Map([[a, null]]), q = [a]; while (q.length) { const n = q.shift(); if (n === b) { const r = []; for (let x = b; x; x = p.get(x)) r.unshift(x); return r; } for (const m of [...n.nb.keys()].sort((x, y) => x.deg - y.deg)) if (!p.has(m)) { p.set(m, n); q.push(m); } } return null; }
+const open = (n) => { if (picking && n !== picking) { const f = picking; picking = null; go('weg=' + f.id + '=' + n.id); } else go('regel=' + n.id); };
+
+// ------------------------------------------------------------------ Seitenleiste
+const rRow = (n, extra = '', ar = '') => `<button class="row" data-n="${n.k}">${ar ? `<span class="ar" title="${ar[1]}">${ar[0]}</span>` : ''}${dot(n.s)}<span class="t">${esc(tt(n))}</span>${extra !== '' ? `<span class="n">${extra}</span>` : ''}</button>`;
+const crumb = (s, c) => `<nav class="crumb"><button data-home>${T('Ganzes Netz', 'Tout le réseau')}</button>›${dot(s)}<button data-s="${s}">${esc(tt(S[s]))}</button>${c ? `›<button data-c="${c.i}">${esc(tt(c))}</button>` : ''}</nav>`;
+const cRow = (c) => `<button class="row" data-c="${c.i}"><span class="t">${esc(tt(c))}</span><span class="n">${num(c.m.length)}</span></button>`;
+const DIR = () => ({ 1: ['→', T('verweist auf', 'renvoie à')], 2: ['←', T('wird erwähnt in', 'citée par')], 3: ['↔', T('verweisen aufeinander', 'renvoi mutuel')] });
+function render(noway) {
+  let h = '';
+  if (noway) h = `<nav class="crumb"><button data-home>${T('Ganzes Netz', 'Tout le réseau')}</button></nav><h1>${T('Kein Weg gefunden', 'Aucun chemin')}</h1><p>${T('Zwischen diesen beiden Regeln gibt es keine Kette von Verweisen. Mindestens eine von ihnen liegt auf einer Insel.', 'Aucune chaîne de renvois ne relie ces deux règles. L’une au moins se trouve sur un îlot.')}</p>${noway.map((n) => rRow(n)).join('')}`;
+  else if (route) h = `<nav class="crumb"><button data-home>${T('Ganzes Netz', 'Tout le réseau')}</button></nav><h1>${T('Kürzester Weg', 'Chemin le plus court')}</h1><p>${T(`In ${cnt(route.length - 1, 'Schritt', 'Schritten', '', '')} von der ersten zur letzten Regel.`, `${cnt(route.length - 1, '', '', 'étape', 'étapes')} de la première à la dernière règle.`)}</p>${route.map((n, i) => rRow(n, '', [i + 1, ''])).join('')}`;
+  else if (sel) {
+    const n = sel, by = S.map((_, s) => [...n.nb].filter(([m]) => m.s === s).sort((a, b) => b[0].deg - a[0].deg)), D = DIR();
+    const order = S.map((_, i) => i).filter((i) => by[i].length).sort((a, b) => (b === n.s) - (a === n.s) || by[b].length - by[a].length);
+    h = crumb(n.s, C[n.c]) + `<h1>${esc(tt(n))}</h1>${n.de !== n.fr ? `<p class="fr" lang="${T('fr', 'de')}">${esc(T(n.fr, n.de))}</p>` : ''}<p>${esc(T(n.xde, n.xfr))}</p>
+    <div class="btns"><a class="btn main" href="${APP}#/regle/${n.id}" target="_blank" rel="noopener">${T('Regel in der App lesen', 'Lire dans l’appli')}</a>${n.deg ? `<button class="btn" data-ring aria-pressed="${ring}">${T('Fäden einholen', 'Rassembler les fils')}</button><button class="btn" data-way>${T('Weg zu …', 'Chemin vers…')}</button>` : ''}</div>
+    ${picking ? `<p class="hint">${T('Jetzt die Zielregel anklicken oder oben suchen.', 'Choisissez la règle d’arrivée sur la carte ou par la recherche.')} <button class="link" data-nopick>${T('Abbrechen', 'Annuler')}</button></p>` : ''}
+    ${n.deg ? order.map((s) => `<h2>${s === n.s ? T(`Im selben Strang: ${tt(S[s])}`, `Même branche : ${tt(S[s])}`) : T(`Querverbindungen zu ${tt(S[s])}`, `Vers ${tt(S[s])}`)} <span style="color:var(--muted);font-weight:400">${by[s].length}</span></h2>${by[s].map(([m, d]) => rRow(m, '', D[d])).join('')}`).join('') : `<h2>${T('Noch lose', 'Isolée')}</h2><p>${T('Keine andere Regel verweist hierher, und diese Regel verweist auf keine andere.', 'Aucune règle n’y renvoie et elle ne renvoie à aucune autre.')}</p>`}
+    ${n.ex.length ? `<details ${n.ex.length < 7 ? 'open' : ''}><summary>${cnt(n.ex.length, 'Übung', 'Übungen', 'exercice', 'exercices')}</summary>${n.ex.map((i) => { const e = DATA.exs[i]; return `<a class="row" href="${APP}#/exercice/${e[0]}" target="_blank" rel="noopener"><span class="t">${esc(T(e[1], e[2]))}</span><span class="n">${cnt(e[3], 'Aufgabe', 'Aufgaben', 'question', 'questions')}</span></a>`; }).join('')}</details>` : ''}`;
+  } else if (clu) {
+    const w = [...clu.w].sort((a, b) => b[1] - a[1]), max = w.length ? w[0][1] : 1;
+    h = crumb(clu.s) + `<h1>${esc(tt(clu))}</h1><p>${T(`${nR(clu.m.length)}, durch ${nF(E.filter((e) => e.same && e.a.c === clu.i).length)} untereinander verknüpft.`, `${nR(clu.m.length)}, ${nF(E.filter((e) => e.same && e.a.c === clu.i).length)} internes.`)}</p>
+    ${w.length ? `<h2>${T('Fäden zu anderen Clustern', 'Fils vers d’autres groupes')}</h2>${w.slice(0, 8).map(([c, n]) => `<button class="row" data-b="${c.i}">${dot(c.s)}<span class="t">${esc(tt(c))}<span class="bar" style="display:block;width:${n / max * 100}%;background:var(--s${c.s})"></span></span><span class="n">${num(n)}</span></button><div class="kids" id="b${c.i}" hidden></div>`).join('')}${w.length > 8 ? `<p class="hint">${T(`Dazu ${w.length - 8} schwächer verbundene Cluster.`, `Et ${w.length - 8} autres groupes, plus faiblement liés.`)}</p>` : ''}` : ''}
+    <h2>${T('Regeln, die am besten vernetzten zuerst', 'Règles, les plus reliées d’abord')}</h2>${clu.m.map((n) => rRow(n, num(n.deg))).join('')}`;
+  } else if (strand >= 0) {
+    const cs = C.filter((c) => c.s === strand), x = S.map((_, i) => E.filter((e) => e.kind === 2 && ((e.a.s === strand && e.b.s === i) || (e.b.s === strand && e.a.s === i))).length);
+    h = `<nav class="crumb"><button data-home>${T('Ganzes Netz', 'Tout le réseau')}</button></nav><h1>${esc(tt(S[strand]))}</h1><p>${T(`${nR(cs.reduce((q, c) => q + c.m.length, 0))} in ${cs.length} Clustern.`, `${nR(cs.reduce((q, c) => q + c.m.length, 0))} en ${cs.length} groupes.`)}</p><h2>Cluster</h2>${cs.map(cRow).join('')}
+    <h2>${T('Querverbindungen zu', 'Liens vers')}</h2>${x.map((n, i) => [n, i]).filter((a) => a[0]).sort((a, b) => b[0] - a[0]).map(([n, i]) => `<button class="row" data-s="${i}">${dot(i)}<span class="t">${esc(tt(S[i]))}</span><span class="n">${num(n)}</span></button>`).join('')}`;
+  } else {
+    h = `<h1>${T('Das ganze Netz', 'Tout le réseau')}</h1><p>${T(`${nR(N.length)}, ${nF(E.length)}, ${S.length} Hauptstränge mit ${C.length} Clustern. Ein Klick auf einen Cluster führt hinein, Mausrad oder zwei Finger zoomen.`, `${nR(N.length)}, ${nF(E.length)}, ${S.length} branches et ${C.length} groupes. Cliquez sur un groupe pour y entrer ; molette ou deux doigts pour zoomer.`)}</p>
+    <div class="seg" role="group" aria-label="${T('Welche Verbindungen', 'Quels liens')}">${[T('Alle Fäden', 'Tous les fils'), T('Hauptstränge', 'Branches'), T('Querfäden', 'Transversaux')].map((t, i) => `<button data-l="${i}" aria-pressed="${layer === i}">${t}</button>`).join('')}</div>
+    ${S.map((s, i) => `<div class="strand ${off.has(i) ? 'off' : ''}"><button class="row" data-s="${i}">${dot(i)}<span class="t">${esc(tt(s))}</span><span class="n">${num(N.filter((n) => n.s === i).length)}</span></button><button class="eye" data-o="${i}" aria-pressed="${off.has(i)}">${off.has(i) ? T('einblenden', 'afficher') : T('ausblenden', 'masquer')}</button></div><div class="kids ${off.has(i) ? 'off' : ''}">${C.filter((c) => c.s === i).map(cRow).join('')}</div>`).join('')}
+    <h2>${T('Die größten Knotenpunkte', 'Les plus grands carrefours')}</h2>${[...N].sort((a, b) => b.in - a.in).slice(0, 10).map((n) => rRow(n, num(n.in))).join('')}<p class="hint" style="margin-top:6px">${T('Zahl der Regeln, die darauf verweisen. Sie bestimmt auch die Größe der Punkte.', 'Nombre de règles qui y renvoient ; il fixe aussi la taille des points.')}</p>
+    ${ISLES.length ? `<details><summary>${T(`${num(ISLES.length)} Inseln ohne Faden zum Hauptnetz`, `${num(ISLES.length)} îlots coupés du réseau principal`)}</summary><p class="hint">${T('Diese Regeln verweisen nur untereinander.', 'Ces règles ne renvoient que les unes aux autres.')}</p>${ISLES.map((c) => `<h2>${esc(tt(C[c[0].c]))}, ${nR(c.length)}</h2>${c.map((n) => rRow(n)).join('')}`).join('')}</details>` : ''}
+    <details><summary>${T(`${num(LOOSE.length)} lose Regeln ohne Verbindung`, `${num(LOOSE.length)} règles isolées`)}</summary><p class="hint">${T('Auf der Karte als leere Kreise gezeichnet.', 'Dessinées en cercles vides.')}</p>${LOOSE.map((n) => rRow(n)).join('')}</details>`;
+  }
+  $('#pc').innerHTML = h;
+}
+const pc = $('#pc');
+pc.addEventListener('click', (ev) => {
+  const b = ev.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (d.n) open(N[d.n]); else if (d.c) go('cluster=' + d.c); else if (d.s) go('strang=' + d.s); else if ('home' in d) go('');
+  else if (d.l) { layer = +d.l; store.set('layer', layer); render(); draw(); } else if (d.o) { const i = +d.o; off.has(i) ? off.delete(i) : off.add(i); render(); draw(); }
+  else if ('ring' in d) { setRing(!ring); render(); } else if ('way' in d) { picking = sel; render(); $('#q').focus(); } else if ('nopick' in d) { picking = null; render(); }
+  else if (d.b) { const box = $('#b' + d.b); if (!box.innerHTML) box.innerHTML = B.get(Math.min(clu.i, d.b) + '-' + Math.max(clu.i, d.b)).e.map((e) => { const [x, y, r] = e.a.c === clu.i ? [e.a, e.b, e.m ? '↔' : '→'] : [e.b, e.a, e.m ? '↔' : '←']; return `<div class="row"><span class="t"><button class="link" data-n="${x.k}">${esc(tt(x))}</button> ${r} <button class="link" data-n="${y.k}">${esc(tt(y))}</button></span></div>`; }).join(''); box.hidden = !box.hidden; b.classList.toggle('on', !box.hidden); }
+});
+pc.addEventListener('pointerover', (ev) => { const b = ev.target.closest('[data-n],[data-c]'); const n = b && b.dataset.n && sel ? N[b.dataset.n] : null, c = b && b.dataset.c && !sel ? C[b.dataset.c] : null; const t = n && sel.nb.has(n) ? n : null; if (t !== tug || c !== hovC) { tug = t; hovC = c; draw(); } });
+pc.addEventListener('pointerleave', () => { tug = hovC = null; draw(); });
+
+// ------------------------------------------------------------------ Suche
+const q = $('#q'), sug = $('#sug'); let hits = [], cur = 0;
+const FT = N.map((n) => fold(n.de + ' | ' + n.fr));
+function find() {
+  const w = fold(q.value.trim()).split(/\s+/).filter(Boolean); if (!w.length) { sug.hidden = true; hits = []; q.setAttribute('aria-expanded', false); return; }
+  const cs = picking ? [] : C.filter((c) => w.every((x) => fold(c.de + ' ' + c.fr).includes(x))).slice(0, 4);
+  const score = (n) => { const a = fold(n.de), b = fold(n.fr), s = w.join(' '); return (a === s || b === s ? 1000 : a.startsWith(s) || b.startsWith(s) ? 400 : (' ' + a + ' ' + b).includes(' ' + s) ? 200 : 0) + n.deg; };
+  const ns = N.filter((n) => w.every((x) => FT[n.k].includes(x))).sort((a, b) => score(b) - score(a)); hits = [...cs, ...ns.slice(0, 40)]; cur = 0;
+  sug.innerHTML = hits.length ? hits.map((x, i) => `<li role="option" id="o${i}" data-i="${i}" aria-selected="${i === cur}">${dot(x.s)}<span>${esc(tt(x))} <small>${x.m ? 'Cluster, ' + nR(x.m.length) : esc(tt(C[x.c]))}</small></span></li>`).join('') : `<li>${T('Nichts gefunden', 'Aucun résultat')}</li>`; sug.hidden = false; q.setAttribute('aria-expanded', true);
+}
+const take = (x) => { if (!x) return; q.value = ''; sug.hidden = true; hits = []; q.blur(); x.m ? go('cluster=' + x.i) : open(x); };
+q.oninput = find; q.onfocus = find; q.onblur = () => setTimeout(() => { sug.hidden = true; }, 150);
+q.onkeydown = (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); take(hits[cur]); } else if (ev.key === 'Escape') { q.value = ''; find(); q.blur(); ev.stopPropagation(); } else if (/Arrow(Up|Down)/.test(ev.key) && hits.length) { ev.preventDefault(); cur = (cur + (ev.key === 'ArrowDown' ? 1 : -1) + hits.length) % hits.length; [...sug.children].forEach((l, i) => l.setAttribute('aria-selected', i === cur)); sug.children[cur].scrollIntoView({ block: 'nearest' }); q.setAttribute('aria-activedescendant', 'o' + cur); } };
+sug.addEventListener('pointerdown', (ev) => { const l = ev.target.closest('[data-i]'); if (l) { ev.preventDefault(); } }); sug.onclick = (ev) => { const l = ev.target.closest('[data-i]'); if (l) take(hits[l.dataset.i]); };
+
+// ------------------------------------------------------------------ Maus, Finger, Tastatur
+function hitN(x, y) {
+  if (ringT > .9 && ringG) { const dx = x - X(sel.x), dy = y - Y(sel.y), d = Math.hypot(dx, dy), R = ringG.R * V.s; if (d < 16) return sel; if (d < R - 14 || d > R + 210) return null; const a = Math.atan2(dy, dx); let b = null, m = 14 / R; for (const [n, g] of ringG) { if (n === sel) continue; let q = Math.abs(a - g.a); q = Math.min(q, 6.2832 - q); if (q < m) { m = q; b = n; } } return b; }
+  if (V.s / s0 < 1.5 && !sel && !route) return null; let b = null, m = 1e9; const lit = sel ? new Set([sel, ...sel.nb.keys()]) : null, coarse = narrow() ? 16 : 9;
+  for (const n of N) { if (!vis(n)) continue; const d = Math.hypot(X(n.x) - x, Y(n.y) - y) - n.r * V.s * .6 - (lit && lit.has(n) ? 6 : 0); if (d < coarse && d < m) { m = d; b = n; } } return b;
+}
+const hitC = (x, y) => C.find((c) => !off.has(c.s) && Math.hypot(X(c.x) - x, Y(c.y) - y) < c.r * V.s + 4) || null;
+const hitS = (x, y) => (V.s / s0 < 1.9 && !sel && !route ? S.findIndex((s, i) => !off.has(i) && Math.abs(X(s.x) - x) < tt(s).length * 17 * V.s + 10 && Math.abs(Y(s.y) - y) < 32 * V.s + 6) : -1);
+const P = new Map(); let drag = null, pinch = null; const tip = $('#tip');
+const zoomAt = (x, y, s) => { s = Math.max(s0 * .6, Math.min(12, s)); anim = null; const wx = V.x + (x - W / 2) / V.s, wy = V.y + (y - H / 2) / V.s; V.s = s; V.x = wx - (x - W / 2) / s; V.y = wy - (y - H / 2) / s; draw(); };
+cv.onpointerdown = (ev) => { cv.setPointerCapture(ev.pointerId); P.set(ev.pointerId, [ev.clientX, ev.clientY]); anim = null; tip.hidden = true; if (P.size === 1) drag = { x: ev.clientX, y: ev.clientY, vx: V.x, vy: V.y, m: false }; else { drag = null; const [a, b] = [...P.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), s: V.s, mx: (a[0] + b[0]) / 2, my: (a[1] + b[1]) / 2 }; } };
+cv.onpointermove = (ev) => {
+  const x = ev.clientX, y = ev.clientY; if (P.has(ev.pointerId)) P.set(ev.pointerId, [x, y]);
+  if (pinch && P.size > 1) { const [a, b] = [...P.values()], nx = (a[0] + b[0]) / 2, ny = (a[1] + b[1]) / 2; V.x -= (nx - pinch.mx) / V.s; V.y -= (ny - pinch.my) / V.s; pinch.mx = nx; pinch.my = ny; zoomAt(nx, ny, pinch.s * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d); return; }
+  if (drag) { const dx = x - drag.x, dy = y - drag.y; if (!drag.m && Math.hypot(dx, dy) > 5) { drag.m = true; cv.classList.add('drag'); } if (drag.m) { V.x = drag.vx - dx / V.s; V.y = drag.vy - dy / V.s; draw(); } return; }
+  if (ev.pointerType === 'touch') return;
+  const n = hitN(x, y), c = !n && !sel && !route && V.s / s0 < 2.2 ? hitC(x, y) : null; cv.classList.toggle('hit', !!(n || c || hitS(x, y) >= 0));
+  if (n !== hov || c !== hovC) { hov = n; hovC = c; tug = sel && n && sel.nb.has(n) ? n : null; draw(); }
+  const o = n || c; tip.hidden = !o; if (o) { tip.innerHTML = `<b>${esc(tt(o))}</b><small>${n ? `${esc(tt(C[n.c]))}, ${nF(n.deg)}` : `${nR(c.m.length)}, ${nF([...c.w.values()].reduce((a, b) => a + b, 0))} ${T('nach außen', 'vers l’extérieur')}`}</small>`; tip.style.left = Math.min(x + 16, W - 300) + 'px'; tip.style.top = Math.min(y + 16, H - 90) + 'px'; }
+};
+cv.onpointerup = cv.onpointercancel = (ev) => {
+  P.delete(ev.pointerId); cv.classList.remove('drag'); if (pinch) { if (P.size < 2) pinch = null; drag = null; return; } const d = drag; drag = null; if (!d || d.m || ev.type === 'pointercancel') return;
+  const x = ev.clientX, y = ev.clientY, n = hitN(x, y); if (n) { if (n !== sel) open(n); return; }
+  if (picking) return; if (sel || route) { if (sel) go('cluster=' + sel.c); else go(''); return; } const s = hitS(x, y); if (s >= 0) return go('strang=' + s);
+  const c = hitC(x, y); if (c && c !== clu) go('cluster=' + c.i); else if (!c && (clu || strand >= 0)) go('');
+};
+cv.onpointerleave = () => { if (hov || hovC) { hov = hovC = tug = null; draw(); } tip.hidden = true; };
+cv.addEventListener('wheel', (ev) => { ev.preventDefault(); tip.hidden = true; zoomAt(ev.clientX, ev.clientY, V.s * Math.exp(-Math.max(-60, Math.min(60, ev.deltaMode ? ev.deltaY * 20 : ev.deltaY)) * (ev.ctrlKey ? .012 : .0045))); }, { passive: false });
+cv.ondblclick = (ev) => { if (!hitN(ev.clientX, ev.clientY)) fly(V.x + (ev.clientX - W / 2) / V.s, V.y + (ev.clientY - H / 2) / V.s, V.s * 1.8, 350); };
+const step = (f) => { const a = area(); fly(V.x + (a.x + a.w / 2 - W / 2) / V.s, V.y + (a.y + a.h / 2 - H / 2) / V.s, V.s * f, 260); };
+$('#zin').onclick = () => step(1.6); $('#zout').onclick = () => step(1 / 1.6); $('#zfit').onclick = () => go(''); $('#home').onclick = (ev) => { ev.preventDefault(); go(''); };
+$('#grip').onclick = () => $('#panel').classList.toggle('min');
+addEventListener('keydown', (ev) => {
+  if ((ev.key === '/' || (ev.key === 'k' && (ev.metaKey || ev.ctrlKey))) && document.activeElement !== q) { ev.preventDefault(); q.focus(); return; }
+  if (/INPUT/.test(document.activeElement.tagName) || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+  if (ev.key === 'Escape') { if (picking) { picking = null; render(); } else if (sel) go('cluster=' + sel.c); else go(''); } else if (ev.key === '+') step(1.6); else if (ev.key === '-') step(1 / 1.6); else if (ev.key === '0') go('');
+  else if (document.activeElement === cv && ev.key.startsWith('Arrow')) { ev.preventDefault(); const d = 90 / V.s; anim = null; if (ev.key === 'ArrowLeft') V.x -= d; if (ev.key === 'ArrowRight') V.x += d; if (ev.key === 'ArrowUp') V.y -= d; if (ev.key === 'ArrowDown') V.y += d; draw(); }
+});
+
+// ------------------------------------------------------------------ Sprache, Farben, Größe
+function ui() {
+  document.documentElement.dataset.theme = theme; document.documentElement.lang = lang; loadCol();
+  $('#lang').textContent = lang === 'de' ? 'FR' : 'DE'; $('#lang').title = T('Version française', 'Deutsche Fassung'); $('#theme').textContent = theme === 'dark' ? T('Hell', 'Clair') : T('Dunkel', 'Sombre'); $('#home').textContent = T('Regelnetz', 'Réseau des règles');
+  q.placeholder = T('Regel oder Cluster suchen', 'Chercher une règle ou un groupe'); q.setAttribute('aria-label', q.placeholder); $('#zfit').textContent = T('Ganzes Netz', 'Tout voir'); $('#zin').setAttribute('aria-label', T('Vergrößern', 'Agrandir')); $('#zout').setAttribute('aria-label', T('Verkleinern', 'Réduire')); $('#grip').setAttribute('aria-label', T('Leiste auf- oder zuklappen', 'Ouvrir ou fermer le volet'));
+  cv.setAttribute('aria-label', T('Karte des Regelnetzes. Alle Inhalte stehen auch als Listen in der Seitenleiste.', 'Carte du réseau. Tout le contenu figure aussi en listes dans le volet.')); hereC = undefined;
+}
+$('#lang').onclick = () => { lang = lang === 'de' ? 'fr' : 'de'; store.set('lang', lang); ui(); render(); draw(); };
+$('#theme').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; store.set('theme', theme); ui(); draw(); };
+function size() { const k = W ? V.s / s0 : 0; W = innerWidth; H = innerHeight; dpr = Math.min(2, devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr; s0 = fitS(WB, narrow() ? 8 : 16); if (k) V.s = s0 * k; }
+addEventListener('resize', () => { size(); apply(true); });
+addEventListener('hashchange', () => apply());
+ring = store.get('ring') === '1'; ui(); size(); apply(true); if (document.fonts) document.fonts.ready.then(draw);
+})();
+</script>
+</body>
+</html>

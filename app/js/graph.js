@@ -101,6 +101,10 @@
     c.addEventListener('click', (ev) => { const k = hit(ev); if (k >= 0) G.go('#/regle/' + neigh[k].id); else G.go('#/carte?f=' + id); });
   };
 
+  // Großes Netz (netz.html) : seulement là où la page est servie à côté de l'app, pas dans l'artefact Claude
+  const BIG = /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+  const bigUrl = (id) => `netz.html?lang=${G.lang}&theme=${G.isDark() ? 'dark' : 'light'}${id ? '#regel=' + id : ''}`;
+
   // ------------------------------------------------------------------ carte complète
   G.views.carte = function (rt) {
     const focusId = rt.q.get('f');
@@ -108,7 +112,7 @@
       <p class="lead">${G.T(`${plural(N.length, 'fiche')} et ${plural(D.graph.edges.length, 'renvoi')}. Les fiches proches se citent souvent ; la taille d’un point dit combien de fiches y renvoient. Faites glisser pour vous déplacer, molette ou pincement pour zoomer.`, `${plural(N.length, 'fiche')} mit Querverweisen und ${plural(D.graph.edges.length, 'renvoi')} (Regeln ohne Verweise sind hier nicht dargestellt). Fiches, die nah beieinander liegen, verweisen oft aufeinander; die Größe eines Punktes zeigt, wie viele Fiches auf ihn verweisen. Ziehen zum Verschieben, Mausrad oder zwei Finger zum Zoomen.`)}</p></div>
       <div class="map-wrap" id="mw"><canvas id="map" aria-label="Carte interactive des fiches de grammaire"></canvas>
         <div class="map-tools"><label class="filter">${ICON.search}<input id="mq" type="search" placeholder="Trouver une fiche sur la carte…" autocomplete="off"></label>
-          <button class="btn small" id="mread" title="Mettre en évidence les fiches lues">${ICON.check} Mes lectures</button><button class="btn small" id="mreset">Recentrer</button></div>
+          <button class="btn small" id="mread" title="Mettre en évidence les fiches lues">${ICON.check} Mes lectures</button><button class="btn small" id="mreset">Recentrer</button>${BIG ? `<a class="btn small primary" id="mbig" href="${bigUrl(focusId)}" target="_blank" rel="noopener">${ICON.open} ${G.T('Grand réseau', 'Großes Netz')}</a>` : ''}</div>
         <div class="map-legend" id="mleg">${D.themes.map((t, i) => `<button data-th="${i}"><i style="background:var(${themeVar(i)})"></i>${esc(G.tx(t.title))}</button>`).join('')}<button data-th="-1"><i style="background:var(--map-x)"></i>${G.T('Fiches du sommaire', 'Fiches aus dem Register')}</button></div>
         <div class="map-card" id="mcard" hidden></div>
         <div class="peek" id="mpeek" hidden style="pointer-events:none"></div>
@@ -208,7 +212,7 @@
       pk.hidden = false; pk.style.position = 'absolute'; pk.style.left = Math.min(p[0] + 16, w - 340) + 'px'; pk.style.top = Math.min(p[1] + 16, H - 110) + 'px';
     }
     function select(k) {
-      sel = k; const card = $('#mcard', el); $('#mpeek', el).hidden = true;
+      sel = k; const card = $('#mcard', el); if (BIG) $('#mbig', el).href = bigUrl(k >= 0 ? N[k].id : ''); $('#mpeek', el).hidden = true;
       if (k < 0) { card.hidden = true; draw(); return; }
       const n = N[k]; const r = G.rule(n.id);
       card.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center"><span class="eyebrow">${r.th ? esc(G.tx(D.themes[r.th[0]].title)) : G.T('Sommaire', 'Register')}</span><button class="icon-btn" style="width:30px;height:30px" data-x aria-label="Fermer">${ICON.close}</button></div>
