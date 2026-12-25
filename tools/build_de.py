@@ -17,6 +17,7 @@ from check_de import tags  # noqa: E402
 
 from build import TYPOS  # noqa: E402
 import lektorat
+import uebungen
 import pflege  # noqa: E402
 
 MOJIBAKE = {'à' + ch: chr(ord(ch.encode('cp1252')) + 0x40) for ch in '§¹Š»¢€«ˆ'}
@@ -54,6 +55,7 @@ def main():
         except ValueError:
             bad.append(rid); continue
         t['html'] = re.sub(r'href="#/regle/([^"/]+)', lambda m: f'href="#/regle/{data["alias"].get(m.group(1), m.group(1))}', t.get('html', ''))  # zusammengeführte Seiten
+        t['html'] = uebungen.links(t['html'], data.get('exAlias', {})).replace('>Grammaire II-33-aide.htm<', '>Weiter mit Übung 33<')
         if tags(t.get('html', '')) != tags(r['html']) or not t.get('title'):
             bad.append(rid); continue
         html = t['html']
@@ -62,6 +64,7 @@ def main():
         html = html.replace('dans répétée. mon café', 'dans mon café')
         for a, b in TYPOS:  # dieselben Korrekturen in den französischen Beispielen der deutschen Fassung
             html = html.replace(a, b)
+        html = re.sub(r'>[Ll]ocutions(\d)\.htm<', r'>Zur Übung: Wendungen \1<', lektorat.ueberall(html))
         title = t['title'].strip()
         # Verbseiten heißen in beiden Sprachen nach dem französischen Infinitiv
         if not title or title.startswith(('Inhalt', 'Sommaire', 'Register')) or rid.startswith('verbe-') or rid == 'finir':
@@ -103,7 +106,7 @@ def main():
         from html import escape
         rows = ''.join(f'<tr><td><p class="center">{i}</p></td><td>« {escape(expr)} »</td><td>{escape(v["de"])} <a href="{v["src"]}">Quelle</a></td></tr>'
                        for i, (expr, v) in enumerate(extra.items(), 41))
-        rules['locutions3-explications'] = {'title': 'Bedeutung der Wendungen 3', 'html': '<p><a href="#/exercice/locutions3">locutions3.htm</a></p><div class="box t-blue"><p>Ergänzte Bedeutungen: Die ursprüngliche Seite enthielt versehentlich die Wendungen aus Teil 2.</p></div><table class="tbl"><tr><td class="t-orange" colspan="2"><p class="center">Wendungen</p></td><td class="t-orange"><p class="center">Bedeutung</p></td></tr>' + rows + '</table>'}
+        rules['locutions3-explications'] = {'title': 'Bedeutung der Wendungen 3', 'html': '<p><a href="#/exercice/locutions3">Zur Übung: Wendungen 3</a></p><div class="box t-blue"><p>Ergänzte Bedeutungen: Die ursprüngliche Seite enthielt versehentlich die Wendungen aus Teil 2.</p></div><table class="tbl"><tr><td class="t-orange" colspan="2"><p class="center">Wendungen</p></td><td class="t-orange"><p class="center">Bedeutung</p></td></tr>' + rows + '</table>'}
     js = 'window.GRAMMAIRE_DE=' + json.dumps({'rules': rules, 'str': strings, 'meanings': meanings}, ensure_ascii=False, separators=(',', ':')) + ';\n'
     open(os.path.join(ROOT, 'app', 'data_de.js'), 'w', encoding='utf-8').write(js)
     print(f'data_de.js : {ok} Fiches übernommen, {len(bad)} wegen Strukturabweichung ausgelassen, {len(missing)} fehlen ; {len(strings)} Bezeichnungen ; {len(js) / 1e6:.2f} MB')

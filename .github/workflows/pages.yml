@@ -25,6 +25,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Inhalte prüfen (Verweise, Lücken, Lösungen, Rechtschreibung)
+        run: node tools/pruefen.mjs
       - name: Seite zusammenstellen
         # app/index.html ist ohne Dokumentrahmen geschrieben (für Claude-Artifacts);
         # das Skript ergänzt Doctype, App-Kopfzeilen und eine neue Version für das Offline-Modul.

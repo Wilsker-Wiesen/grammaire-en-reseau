@@ -44,6 +44,14 @@ def replace(html, alt, neu, alle=False):
     return ''.join(toks), len(hits)
 
 
+def ueberall(html):
+    """œ statt oe (nur im sichtbaren Text) und Dateinamen als Linktext – für beide Sprachen gleich."""
+    t = re.split(r'(<[^>]+>)', html)
+    for i in range(0, len(t), 2):
+        t[i] = re.sub(r'oe(?=u|il)', 'œ', t[i]); t[i] = re.sub(r'O[eE](?=u|il|U|IL)', 'Œ', t[i])
+    return ''.join(t)
+
+
 def titel(t):
     for a, b in L['titel']:
         if t and a in t: t = t.replace(a, b).strip()
@@ -109,7 +117,13 @@ def anwenden(rules, exercises):
         if not n or (n > 1 and not alle): errs.append((k, alt, n))
     for r in rules.values():  # « la forme » ist feminin
         r['html'] = re.sub(r'1<sup>er ?</sup> ?forme', '1<sup>re</sup> forme', r['html']).replace('1er forme', '1re forme')
+        r['html'] = re.sub(r'>[Ll]ocutions(\d)\.htm<', r'>Vers l’exercice : locutions \1<', ueberall(r['html'])).replace('>Grammaire II-33-aide.htm<', '>Suite : exercice 33<')
     for e in exercises.values():
+        for f in ('body', 'reading', 'subtitle', 'instructions'):
+            if e.get(f): e[f] = ueberall(e[f])
+        for g in e.get('gaps', []):
+            for f in ('a', 'opts'):
+                if g.get(f): g[f] = [ueberall(x) for x in g[f]]
         for f in ('title', 'subtitle', 'instructions'):
             if e.get(f): e[f] = titel(e[f])
     return errs

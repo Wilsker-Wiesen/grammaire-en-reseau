@@ -273,7 +273,7 @@
         <div class="section-title"><h2>Par notion</h2></div>
         <div class="chips">${D.collections[0].groups.map((g, i) => `<a class="btn small" href="#/exercices/themes?g=${i}">${esc(G.tx(g.title))} <span class="num" style="color:var(--muted)">${g.items.length}</span></a>`).join('')}</div>`);
     }
-    const c = D.collections.find((x) => x.id === cid); if (!c) return V.notfound(rt);
+    const c = D.collections.find((x) => x.id === cid); if (!c) return V.exercices(Object.assign({}, rt, { parts: ['exercices'] })); // collection supprimée
     const gsel = rt.q.get('g');
     const filter = rt.q.get('etat') || 'tous';
     const groups = gsel != null ? [c.groups[+gsel]].filter(Boolean) : c.groups;
@@ -399,6 +399,7 @@
       <div class="about prose">
         <p>Grammaire en réseau est un programme de Jan Wilsker-Wiesen, réalisé avec Claude. Il réunit des fiches de règles, des exercices et des jeux de grammaire française, reliés entre eux : chaque règle renvoie aux notions qu'elle suppose et aux exercices qui l'entraînent.</p>
         <p>Ce programme compte de façon anonyme combien de fois il est ouvert – sans cookies, sans adresse IP, sans identifiant d’appareil.</p>
+        <p>L’orthographe traditionnelle et celle de 1990 sont toutes deux acceptées. Les polices Bricolage Grotesque, IBM Plex et Source Serif sont libres (SIL Open Font License) et fournies avec le programme.</p>
         <h2>Comment travailler</h2>
         <ul>
           <li><strong>Lire</strong> : partez d'un thème ou du sommaire. Les liens soulignés mènent aux notions voisines ; survolez-les pour un aperçu.</li>
@@ -422,6 +423,7 @@
       <div class="about prose">
         <p>Grammaire en réseau ist ein Programm von Jan Wilsker-Wiesen, erstellt mit Claude. Es vereint Regeln, Übungen und Spiele zur französischen Grammatik und verknüpft sie miteinander: Jede Regel verweist auf die Begriffe, die sie voraussetzt, und auf die Übungen, mit denen du sie trainierst.</p>
         <p>Das Programm zählt anonym, wie oft es gestartet wird – ohne Cookies, ohne IP-Adresse, ohne Gerätekennung.</p>
+        <p>Die alte und die neue französische Rechtschreibung (1990) gelten beide als richtig. Die Schriften Bricolage Grotesque, IBM Plex und Source Serif sind frei (SIL Open Font License) und werden mit dem Programm ausgeliefert.</p>
         <p>Die Erklärungen sind auf Deutsch, alle Beispiele, Übungssätze und Lösungen bleiben auf Französisch. Über „Mein Fortschritt“ → „Sprache“ oder den Sprachknopf oben lässt sich jederzeit auf die französische Fassung umschalten.</p>
         <h2>So arbeitest du damit</h2>
         <ul>

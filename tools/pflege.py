@@ -7,6 +7,8 @@ _PENSEE = 'apres-les-verbes-de-pensee-et-de-declaration-a-la-forme-negative-ou-i
 
 # Doppelseite -> bleibende Seite. Alte Adressen, Übungen, Verweise und gespeicherter Fortschritt ziehen um.
 MERGE = {
+    'vocabulaire-rire': 'vocabulaire-rire-explication', 'vocabulaire-courir': 'vocabulaire-courir-aide',
+    'tableau-conjugaison-de-chantal-modele': 'tableau-conjugaison-de-chantal-2',
     'temps-de-l-indicatif-notions-de-base-2': 'temps-de-l-indicatif-notions-de-base',
     'temps-de-l-indicatif-notions-de-base-3': 'temps-de-l-indicatif-notions-de-base',
     'tps-indicatif-notions': 'temps-de-l-indicatif-notions-de-base',
@@ -72,9 +74,8 @@ PAIRS = [
     ('pluriel-des-noms-cas-particuliers', 'le-pluriel-des-noms-simples'),
     ('pronoms-caracteristiques', 'pronoms-definition'), ('quelque', 'adjectifs-indefinis'), ('dictionnaire-genre-3', 'genre'),
     ('tableau-conjugaison-de-chantal', 'verbe-aller'), ('tableau-conjugaison-de-chantal-2', 'conjugaison-verbes-en-er'),
-    ('tableau-conjugaison-de-chantal-2', 'tableau-conjugaison-de-chantal-modele'), ('tableau-conjugaison-de-chantal-modele', 'conjugaison-verbes-en-er'),
-    ('vocabulaire-courir', 'vocabulaire-courir-aide'), ('vocabulaire-courir', 'verbe-courir'), ('vocabulaire-courir-aide', 'verbe-courir'),
-    ('vocabulaire-rire', 'vocabulaire-rire-explication'), ('vocabulaire-rire', 'verbe-rire'), ('vocabulaire-rire-explication', 'verbe-rire'),
+    ('vocabulaire-courir-aide', 'verbe-courir'),
+    ('vocabulaire-rire-explication', 'verbe-rire'),
     ('locutions1-explications', '1-1-33-la-locution'), ('locutions2-explications', '1-1-33-la-locution'), ('locutions3-explications', '1-1-33-la-locution'),
     # aus der zusammengeführten Doppelseite übernommen
     ('groupe-nominal', 'epithete'),
@@ -119,15 +120,16 @@ SUFFIX = {
     'accord-du-verbe-regles-generales': ('Grundregeln', 'règles générales'),
     'diff-croire': ('indicatif oder subjonctif', 'indicatif ou subjonctif'), 'verbe-croire': ('Konjugation', 'conjugaison'),
     'pronoms-possessifs-categories': ('Arten', 'catégories'),
-    'verbe-rire': ('Konjugation', 'conjugaison'), 'vocabulaire-rire': ('Wortschatz', 'vocabulaire'),
-    'vocabulaire-rire-explication': ('Wortschatz, Erklärung', 'vocabulaire, explication'),
+    'verbe-rire': ('Konjugation', 'conjugaison'),
 }
 
 # ganz neue Titel: Kennung -> (deutsch, französisch)
 TITLE = {
-    'tableau-conjugaison-de-chantal': ('Konjugationstabelle: aller', 'Tableau de conjugaison : aller'),
-    'tableau-conjugaison-de-chantal-2': ('Konjugationstabelle: céder', 'Tableau de conjugaison : céder'),
-    'tableau-conjugaison-de-chantal-modele': ('Konjugationstabelle: céder (Vorlage zum Ausfüllen)', 'Tableau de conjugaison : céder (modèle à remplir)'),
+    'tableau-conjugaison-de-chantal': ('Konjugationstabelle: aller, s’asseoir, avoir, battre', 'Tableau de conjugaison : aller, s’asseoir, avoir, battre'),
+    'tableau-conjugaison-de-chantal-2': ('Konjugationstabelle: céder, conduire, être, jeter', 'Tableau de conjugaison : céder, conduire, être, jeter'),
+    'vocabulaire-rire-explication': ('Rire: Wendungen und Sprichwörter', 'Rire : locutions et proverbes'),
+    'vocabulaire-courir-aide': ('Courir: Wendungen und Sprichwörter', 'Courir : locutions et proverbes'),
+    'accord-du-participe-passe-avec-la-particule-l': ('Angleichung des participe passé mit dem Pronomen „l’“', 'Accord du participe passé avec le pronom « l’ »'),
     'temps-de-l-indicatif-notions-de-base': ('Die Zeiten des indicatif – Grundlagen', 'Les temps de l’indicatif – notions de base'),
     'pluriel-des-noms-composes': ('Plural der zusammengesetzten Nomen', 'Pluriel des noms composés'),
     'verbe-s-asseoir': ('S’asseoir', 'S’asseoir'),
@@ -213,7 +215,47 @@ _IMP_DE = _imp([
      ('unbegrenzte Wiederholung', 'einmalig, begrenzt'), ('unbegrenzte Wiederholung; Gewohnheit', 'begrenzte Wiederholung; abgeschlossenes Ganzes')],
     'Anmerkung: <em>à mesure que</em> („in dem Maße wie“) und <em>plus (moins) … plus (moins) …</em> („je mehr/weniger … desto mehr/weniger“) bezeichnen ein unbegrenztes Fortschreiten. Sie stehen daher nicht mit dem passé simple:'])
 
+def _konj(verben):
+    zeit = ('imparfait indicatif', 'futur indicatif', 'passé simple', 'passé composé', 'présent subjonctif', 'présent indicatif')
+    out = ''
+    for name, *f in verben:
+        z = [f'<td>({t}) {x}</td>' for t, x in zip(zeit, f)]
+        out += (f'<table class="tbl"><tr><td class="t-orange" colspan="2"><p class="center">{name}</p></td></tr>'
+                + ''.join(f'<tr>{z[i]}{z[i + 1]}</tr>' for i in (0, 2, 4)) + '</table>')
+    return out
+
+
+_CHANTAL_1 = _konj([
+    ('Aller', 'j\'allais', 'tu iras', 'il alla', 'nous sommes allés', 'que vous alliez', 'ils vont'),
+    ('S\'asseoir', 'je m\'asseyais / je m\'assoyais', 'tu t\'assiéras / tu t\'assoiras', 'il s\'assit', 'nous nous sommes assis', 'que vous vous asseyiez / que vous vous assoyiez', 'ils s\'asseyent / ils s\'assoient'),
+    ('Avoir', 'j\'avais', 'tu auras', 'il eut', 'nous avons eu', 'que vous ayez', 'ils ont'),
+    ('Battre', 'je battais', 'tu battras', 'il battit', 'nous avons battu', 'que vous battiez', 'ils battent')])
+_CHANTAL_2 = _konj([
+    ('Céder', 'je cédais', 'tu céderas / tu cèderas', 'il céda', 'nous avons cédé', 'que vous cédiez', 'ils cèdent'),
+    ('Conduire', 'je conduisais', 'tu conduiras', 'il conduisit', 'nous avons conduit', 'que vous conduisiez', 'ils conduisent'),
+    ('Être', 'j\'étais', 'tu seras', 'il fut', 'nous avons été', 'que vous soyez', 'ils sont'),
+    ('Jeter', 'je jetais', 'tu jetteras', 'il jeta', 'nous avons jeté', 'que vous jetiez', 'ils jettent')])
+
+# Wörterliste mit eigenen, kurzen Erklärungen (vorher aus einem Wörterbuch übernommen)
+_GENRE3 = [
+    ('un haltère', 'barre avec un poids à chaque bout, pour se muscler', 'Hantel'), ('une omoplate', 'os plat en haut du dos, derrière l\'épaule', 'Schulterblatt'),
+    ('une moustiquaire', 'voile qui protège des moustiques', 'Moskitonetz'), ('un pore', 'tout petit trou de la peau', 'Pore'),
+    ('un emplâtre', 'pansement épais qui colle à la peau', 'Heilpflaster, Umschlag'), ('une équerre', 'outil pour tracer des angles droits', 'Zeichendreieck, Winkel'),
+    ('un insigne', 'signe porté pour montrer un grade ou une fonction', 'Abzeichen'), ('un caramel', 'sucre fondu et bruni ; bonbon', 'Karamell'),
+    ('un astérisque', 'signe en forme d\'étoile : *', 'Sternchen'), ('un en-tête', 'texte placé en haut d\'une page ou d\'une lettre', 'Briefkopf, Kopfzeile'),
+    ('une écritoire', 'petit coffret qui contient de quoi écrire', 'Schreibkästchen'), ('un ovale', 'forme arrondie et allongée, comme un œuf', 'Oval'),
+    ('une épithète', 'adjectif placé à côté du nom, sans verbe ; mot qui qualifie quelqu\'un ou quelque chose', 'attributives Adjektiv; Beiwort'), ('une orbite', 'cavité osseuse où se trouve l\'œil ; trajectoire d\'une planète', 'Augenhöhle; Umlaufbahn'),
+    ('une atmosphère', 'couche d\'air qui entoure la Terre ; ambiance', 'Atmosphäre; Stimmung'), ('un chrysanthème', 'fleur d\'automne, souvent déposée sur les tombes', 'Chrysantheme'),
+    ('une amnistie', 'loi qui efface des condamnations', 'Amnestie'), ('un élastique', 'lien en caoutchouc qui s\'étire', 'Gummiband'),
+    ('une oasis', 'endroit du désert où il y a de l\'eau et des plantes', 'Oase'), ('un rail', 'barre d\'acier sur laquelle roulent les trains', 'Schiene')]
+def _genre3(i, titel):
+    return (f'<p><a href="#/exercice/genre-3">{titel}</a></p><table class="tbl">'
+            + ''.join(f'<tr><td><strong>{w[0]}</strong></td><td>{w[i]}</td></tr>' for w in _GENRE3) + '</table>')
+
+
 HTML = {  # Kennung -> (deutsch, französisch)
+    'tableau-conjugaison-de-chantal': (_CHANTAL_1, _CHANTAL_1), 'tableau-conjugaison-de-chantal-2': (_CHANTAL_2, _CHANTAL_2),
+    'dictionnaire-genre-3': (_genre3(2, 'Zur Übung'), _genre3(1, 'Vers l\'exercice')),
     '4-2-21-navoir-degal-que': (_EGAL_DE, _EGAL_FR),
     'imparfait-et-passe-simple': (_IMP_DE, _IMP_FR),
 }

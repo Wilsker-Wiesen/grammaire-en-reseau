@@ -108,12 +108,12 @@
   }
   const helpLabel = (x) => { const m = /#\/regle\/([^/]+)/.exec(x.href); return m ? G.ruleTitle(m[1]) : G.tx(x.label); };
   const HOWTO_DE = {
-    cloze: 'Fülle die Lücken aus und klicke auf <b>Prüfen</b> (Strg Enter). <b>Enter</b> springt zur nächsten Lücke. <b>Tipp</b> zeigt den nächsten Buchstaben in der aktiven Lücke. Jeder Fehler und jeder Tipp kostet Punkte.',
+    cloze: 'Fülle die Lücken aus und klicke auf <b>Prüfen</b> (Strg Enter). <b>Enter</b> springt zur nächsten Lücke. <b>Tipp</b> zeigt den nächsten Buchstaben in der aktiven Lücke. Jeder Fehler und jeder Tipp kostet Punkte. Alte und neue Rechtschreibung (1990) gelten beide.',
     quiz: 'Wähle die richtige Antwort. Eine richtige erste Antwort bringt alle Punkte; jeder weitere Versuch kostet welche.',
     match: 'Klicke auf den Anfang einer Wendung, dann auf ihr Ende. Gefundene Paare werden grün.',
   };
   const HOWTO = {
-    cloze: 'Remplissez les lacunes puis cliquez sur <b>Vérifier</b> (Ctrl Entrée). <b>Entrée</b> passe à la lacune suivante. <b>Indice</b> révèle la lettre suivante dans la lacune active. Chaque erreur et chaque indice coûtent des points.',
+    cloze: 'Remplissez les lacunes puis cliquez sur <b>Vérifier</b> (Ctrl Entrée). <b>Entrée</b> passe à la lacune suivante. <b>Indice</b> révèle la lettre suivante dans la lacune active. Chaque erreur et chaque indice coûtent des points. L’orthographe traditionnelle et celle de 1990 sont toutes deux acceptées.',
     quiz: 'Choisissez la bonne réponse. Une première réponse juste rapporte tous les points ; chaque essai supplémentaire en coûte.',
     match: 'Cliquez sur le début d’une expression, puis sur sa fin. Les paires trouvées se fixent en vert.',
   };
@@ -139,16 +139,18 @@
   }
 
   // ------------------------------------------------------------------ texte à compléter
-  function runCloze(e, zone) {
-    const st = e.gaps.map(() => ({ tries: 0, hints: 0, ok: false, shown: false, last: '', wrong: [] }));
+  function runCloze(e, zone, reprise) {
+    const st = reprise ? reprise.st : e.gaps.map(() => ({ tries: 0, hints: 0, ok: false, shown: false, last: '', wrong: [] }));
+    const aideDispo = e.gaps.some((g) => g.h), aide = aideDispo && !!S.data.prefs.menus;
+    const optsOf = (g) => g.opts || (aide ? g.h : null);
     const width = (g) => { const L = Math.max(...g.a.map((a) => a.length), 3); return Math.min(32, Math.ceil((L + 2) / 4) * 4); };
-    const allOpts = e.gaps.some((g) => g.opts);
-    zone.innerHTML = `<div class="ex-paper">
+    const allOpts = e.gaps.some((g) => optsOf(g));
+    zone.innerHTML = `${aideDispo ? `<label class="menu-aide"><input type="checkbox" id="menus" ${aide ? 'checked' : ''}><span><b>${G.T('Avec menus déroulants', 'Mit Auswahlhilfe')}</b> ${G.T('choisir la réponse dans une liste', 'Antworten aus einer Liste wählen')}</span></label>` : ''}<div class="ex-paper">
       ${e.wordList && e.wordList.length && !allOpts ? `<div class="wordbank" aria-label="Mots à placer">${e.wordList.map((w) => `<span>${esc(w)}</span>`).join('')}</div>` : ''}
       <div class="cloze" id="cloze">${e.body.replace(/<gap data-i="(\d+)"><\/gap>/g, (m, i) => {
         const g = e.gaps[i];
-        const input = g.opts
-          ? `<select data-i="${i}" aria-label="${G.T('Lacune', 'Lücke')} ${+i + 1}"><option value=""></option>${g.opts.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`
+        const input = optsOf(g)
+          ? `<select data-i="${i}" aria-label="${G.T('Lacune', 'Lücke')} ${+i + 1}"><option value=""></option>${optsOf(g).map((o) => `<option>${esc(o)}</option>`).join('')}</select>`
           : `<input data-i="${i}" data-acc type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${G.T('Lacune', 'Lücke')} ${+i + 1}" style="width:${width(g)}ch">`;
         return `<span class="gap" id="gap-${i}">${input}${g.clue ? `<button class="clue" type="button" title="${esc(g.clue)}" aria-label="${G.T('Indice :', 'Hinweis:')} ${esc(g.clue)}">?</button>` : ''}</span>`;
       })}</div></div>
@@ -183,7 +185,7 @@
       return Math.round((s / st.length) * 100);
     }
     const reviewKey = (i) => `c:${e.id}:${i}`;
-    let counted = false;
+    let counted = !!(reprise && reprise.counted);
     function check() {
       if (done) return;
       if (!counted) { counted = true; S.markDay(1); }
@@ -255,6 +257,18 @@
       fields.forEach((f) => { const i = +f.dataset.i; if (!st[i].ok) { st[i].shown = true; st[i].ok = true; if (f.value.trim() && !st[i].wrong.length) st[i].wrong.push(f.value.trim()); setVal(f, f.tagName === 'SELECT' ? e.gaps[i].a[0] : e.gaps[i].a.join(' / ')); lock(f, 'shown'); } });
       end();
     };
+    const mn = $('#menus', zone);
+    if (mn) mn.onchange = () => {
+      if (done) { mn.checked = aide; return; }
+      const vals = fields.map((f) => f.value);
+      S.data.prefs.menus = mn.checked; S.save();
+      runCloze(e, zone, { st, counted, vals });
+      $('#menus', zone).focus();
+    };
+    if (reprise) {
+      fields.forEach((f, k) => { setVal(f, reprise.vals[k]); const x = st[f.dataset.i]; if (x.ok) lock(f, x.shown ? 'shown' : 'ok'); });
+      if (counted) $('#sc', zone).textContent = score() + ' %';
+    }
     updFilled();
   }
 

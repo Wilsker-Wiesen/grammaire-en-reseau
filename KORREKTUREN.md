@@ -113,6 +113,7 @@ Automatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und 
 | `regles-generales-de-l-accord-de-l-adjectif` | `accord-de-l-adjectif-regles-generales` |
 | `subjonctif-apres-les-verbes-de-pensee-et-de-declaration-a-la-forme-negative-ou-interrogative-2` | `subjonctif-apres-les-verbes-de-pensee-et-de-declaration-a-la-forme-negative-ou-interrogative` |
 | `subjonctif-on-emploie-le-mode-subjonctif` | `on-emploie-le-mode-subjonctif` |
+| `tableau-conjugaison-de-chantal-modele` | `tableau-conjugaison-de-chantal-2` |
 | `temps-de-l-indicatif-notions-de-base-2` | `temps-de-l-indicatif-notions-de-base` |
 | `temps-de-l-indicatif-notions-de-base-3` | `temps-de-l-indicatif-notions-de-base` |
 | `tout-accord` | `4-2-38-tout` |
@@ -120,9 +121,14 @@ Automatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und 
 | `valeurs-de-l-imparfait-2` | `principales-valeurs-de-l-imparfait` |
 | `valeurs-de-l-imparfait-2-2` | `principales-valeurs-de-l-imparfait` |
 | `valeurs-du-futur-simple` | `principales-valeurs-du-futur-simple` |
+| `vocabulaire-courir` | `vocabulaire-courir-aide` |
+| `vocabulaire-rire` | `vocabulaire-rire-explication` |
 
 ## Neu geschriebene Texte
 
+- `tableau-conjugaison-de-chantal`
+- `tableau-conjugaison-de-chantal-2`
+- `dictionnaire-genre-3`
 - `4-2-21-navoir-degal-que`
 - `imparfait-et-passe-simple`
 
@@ -132,6 +138,6 @@ Automatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und 
 
 ## Lektorat
 
-277 Stellen in Übungen und 171 in französischen Regeltexten, einzeln aufgeführt in `tools/lektorat.json`. Die deutschen Regeltexte sind direkt in `build/de/out/` berichtigt.
+277 Stellen in Übungen und 571 in französischen Regeltexten, einzeln aufgeführt in `tools/lektorat.json`. Die deutschen Regeltexte sind direkt in `build/de/out/` berichtigt.
 
-Dazu 82 ergänzte Querverweise und eindeutige Titel, siehe `tools/pflege.py`.
+Dazu 76 ergänzte Querverweise und eindeutige Titel, siehe `tools/pflege.py`.

@@ -57,7 +57,9 @@
     if (!r || G.lang !== 'de' || !G.DE || !G.DE.rules[r.id]) return r;
     return deCache[r.id] || (deCache[r.id] = Object.assign({}, r, G.DE.rules[r.id], { frTitle: r.title }));
   };
-  G.ex = (id) => D.exercises[id];
+  const exA = D.exAlias || {};
+  G.exId = (id) => (exA[id] ? exA[id][0] : id);
+  G.ex = (id) => D.exercises[G.exId(id)];
   G.ruleTitle = (id) => (G.rule(id) || {}).title || id;
   G.exTitle = (e) => (strip(G.tx(e.title)) || e.file) + (e.type === 'cloze' && e.gaps.some((g) => g.opts) ? G.T(' (avec menu)', ' (mit Auswahlmenü)') : '');
   const THEME_COLORS = ['var(--map-0)', 'var(--map-1)', 'var(--map-2)', 'var(--map-3)', 'var(--map-4)'];
@@ -80,6 +82,22 @@
       for (const [a, b] of Object.entries(D.alias)) {
         for (const k of ['read', 'fav']) if (d[k][a]) { d[k][b] = d[k][b] || d[k][a]; delete d[k][a]; }
         if (d.notes[a]) { const n = d.notes[b] || ''; d.notes[b] = n.includes(d.notes[a]) ? n : (n ? n + '\n\n' : '') + d.notes[a]; delete d.notes[a]; }
+      }
+      // exercices réunis : le meilleur résultat et les lacunes « à revoir » suivent l'exercice conservé
+      for (const [a, [b, same]] of Object.entries(D.exAlias || {})) {
+        const x = d.ex[a], y = d.ex[b];
+        if (x) { d.ex[b] = y ? { best: Math.max(x.best, y.best), last: y.ts > x.ts ? y.last : x.last, tries: x.tries + y.tries, ts: Math.max(x.ts, y.ts) } : x; delete d.ex[a]; }
+        if (!same) continue;
+        for (const k of Object.keys(d.review)) {
+          const r = d.review[k]; if (r.ex !== a) continue;
+          const k2 = k.replace(`:${a}:`, `:${b}:`); if (!d.review[k2]) d.review[k2] = Object.assign({}, r, { ex: b }); delete d.review[k];
+        }
+      }
+      // exercices retirés ou modifiés : ne pas proposer une lacune qui n'existe plus
+      for (const [k, r] of Object.entries(d.review)) {
+        if (!r.ex) continue;
+        const e = D.exercises[r.ex];
+        if (!e || (r.t === 'c' && !(e.gaps || [])[r.i]) || (r.t === 'q' && !(e.questions || [])[r.i])) delete d.review[k];
       }
     },
     save() {
@@ -514,9 +532,33 @@
     t = t.replace(/[«»"“”]/g, '"').replace(/\s*\.$/, '');
     return cs ? t : t.toLowerCase();
   };
+  // Orthographe de 1990 : chaque mot est ramené à sa forme rectifiée ; les deux graphies sont donc acceptées.
+  const NOUV = Object.fromEntries(('oignon ognon,oignons ognons,nénuphar nénufar,nénuphars nénufars,événement évènement,événements évènements,réglementaire règlementaire,réglementaires règlementaires,réglementation règlementation,crémerie crèmerie,crémeries crèmeries,céleri cèleri,céleris cèleris,sécheresse sècheresse,sécheresses sècheresses,allégement allègement,allégrement allègrement,abrégement abrègement,empiétement empiètement,relais relai,imbécillité imbécilité,imbécillités imbécilités,combatif combattif,combative combattive,combativité combattivité,chariot charriot,chariots charriots,'
+    + 'asseoir assoir,rasseoir rassoir,surseoir sursoir,douceâtre douçâtre,joaillier joailler,quincaillier quincailler,serpillière serpillère,groseillier groseiller,persiflage persifflage,boursoufler boursouffler,boursouflé boursoufflé,interpeller interpeler,interpellé interpelé,aiguë aigüe,aiguës aigües,ambiguë ambigüe,ambiguës ambigües,exiguë exigüe,contiguë contigüe,ambiguïté ambigüité,ambiguïtés ambigüités,exiguïté exigüité,gageure gageüre,arguer argüer,'
+    + 'week-end weekend,week-ends weekends,porte-monnaie portemonnaie,porte-monnaies portemonnaies,mille-pattes millepatte,croque-monsieur croquemonsieur,tire-bouchon tirebouchon,contre-attaque contrattaque,entre-temps entretemps,extra-terrestre extraterrestre,pique-nique piquenique,pique-niques piqueniques,'
+    + 'révolver révolver,revolver révolver,maximums maximums,maxima maximums,minima minimums,matches matchs,sandwiches sandwichs,après-midis après-midis').split(',').map((x) => x.split(' ')));
+  const SANS_CIRC = /^(dû|crû|crûs|crût|crûmes|crûtes|crûrent|croîs|croît|mûr|sûr|jeûn(e|es|ent|er|é|ons|ez|ait|aient))$/;
+  const PASSE = /([^a]îmes|[^a]îtes|ûmes|ûtes|înmes|întes|înt|(^|[^ao])[îû]t)$/;                       // passé simple et imparfait du subjonctif : l'accent reste
+  const NOMS = /^(abîmes?|gît|gîtes?|flûtes?|croûtes?|voûtes?|joûtes?|affûts?|fûts|coûtes|goûtes|dégoûtes)$/; // …sauf dans ces mots
+  const FUTUR = /é(ch|gn|gu|qu|[bcdfgptv][rl]|[bcdfgjklmnprstvz])er(ai|as|a|ons|ez|ont|ais|ait|ions|iez|aient)$/;
+  const DOUBLE = /^(re)?(nivel|épel|renouvel|chancel|ensorcel|amoncel|morcel|ruissel|harcel|martel|feuillet|cliquet|empaquet|épousset|voltig)(l|t)(e|es|ent|er(?:ai|as|a|ons|ez|ont|ais|ait|ions|iez|aient))$/;
+  const NB = 'un une deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize vingt vingts trente quarante cinquante soixante cent cents mille'.split(' ').join('|');
+  const NOMBRES = new RegExp(`(^|[^\\p{L}])((?:${NB})(?:[ -](?:et[ -])?(?:${NB}))+)(?![\\p{L}])`, 'gu');
+  G.rectifie = function (mot) {
+    const w = mot.toLowerCase();
+    if (NOUV[w]) return NOUV[w];
+    let r = w;
+    if (/[îû]/.test(w) && !SANS_CIRC.test(w) && (NOMS.test(w) || !PASSE.test(w))) r = r.replace(/î/g, 'i').replace(/û/g, 'u');
+    if (FUTUR.test(r) && !/^(re)?défer/.test(r)) r = r.replace(FUTUR, 'è$1er$2');
+    r = r.replace(DOUBLE, (m, re, st, d, fin) => (re || '') + st.replace(/e([lt])$/, 'è$1') + fin);
+    return r;
+  };
+  const rectifieTout = (t) => t.toLowerCase().replace(NOMBRES, (m, a, n) => a + n.replace(/ /g, '-')).replace(/[\p{L}]+(?:-[\p{L}]+)*/gu, (m) => (NOUV[m] ? NOUV[m] : m.split('-').map(G.rectifie).join('-')));
   G.isCorrect = function (val, answers, cs) {
     const v = G.normAnswer(val, cs);
     if (!v) return false;
-    return answers.some((a) => G.normAnswer(a, cs) === v || (/^\s*x+\s*$/i.test(a) && /^(x+|-|—|0|ø|∅)$/i.test(v)));
+    // majuscules exigées : elles doivent aussi correspondre dans la graphie de 1990
+    const caps = (t) => (cs ? t.replace(/[^\p{L}]/gu, '').replace(/\p{Ll}/gu, 'a').replace(/\p{Lu}/gu, 'A').replace(/(.)\1+/g, '$1') : '');
+    return answers.some((a) => G.normAnswer(a, cs) === v || (rectifieTout(G.normAnswer(a, cs)) === rectifieTout(v) && caps(G.normAnswer(a, cs)) === caps(v)) || (/^\s*x+\s*$/i.test(a) && /^(x+|-|—|0|ø|∅)$/i.test(v)));
   };
 })();

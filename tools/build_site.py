@@ -52,7 +52,19 @@ head = f"""<!doctype html>
 register = """
 <script>
 // Fonctionne aussi sans Internet après la première visite
-if('serviceWorker' in navigator&&!/^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname)){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}
+if('serviceWorker' in navigator&&!/^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname)){
+  const connu=!!navigator.serviceWorker.controller;let vu=Date.now();
+  window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(r=>{
+    // programme resté ouvert longtemps : chercher une nouvelle version au retour (au plus une fois par heure)
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-vu>36e5){vu=Date.now();r.update().catch(()=>{})}})
+  }).catch(()=>{})});
+  navigator.serviceWorker.addEventListener('controllerchange',async()=>{
+    if(!connu||(await caches.keys()).includes('grammaire-__VERSION__')||document.getElementById('maj'))return;
+    const de=document.documentElement.lang==='de',b=document.createElement('div');b.id='maj';b.className='maj';b.setAttribute('role','status');
+    b.innerHTML='<span>'+(de?'Neue Version verfügbar.':'Nouvelle version disponible.')+'</span><button type="button" class="btn">'+(de?'Neu laden':'Recharger')+'</button><button type="button" class="maj-x" aria-label="'+(de?'Später':'Plus tard')+'">×</button>';
+    b.children[1].onclick=()=>location.reload();b.children[2].onclick=()=>b.remove();document.body.append(b)
+  })
+}
 </script>
 </body>
 </html>
@@ -61,9 +73,9 @@ if('serviceWorker' in navigator&&!/^(localhost|127\\.0\\.0\\.1)$/.test(location.
 if SITE.exists():
     shutil.rmtree(SITE)
 shutil.copytree(APP, SITE, ignore=shutil.ignore_patterns("index.html", "sw.js", ".DS_Store"))
-page = head + body.rstrip() + register
+page = head + body.rstrip() + register.replace('__VERSION__', VERSION)
 # Versionskennung an Skripte und Stylesheet hängen, damit Browser keine alte Fassung weiterverwenden
-page = re.sub(r'(src|href)="((?:js/[^"]+\.js)|data\.js|styles\.css)"', lambda m: f'{m.group(1)}="{m.group(2)}?v={VERSION}"', page)
+page = re.sub(r'(src|href)="((?:js/[^"]+\.js)|data\.js|styles\.css|fonts/fonts\.css)"', lambda m: f'{m.group(1)}="{m.group(2)}?v={VERSION}"', page)
 (SITE / "index.html").write_text(page, encoding="utf-8")
 # alle Dateien für den Offline-Betrieb vormerken
 files = ["./", "index.html"] + sorted(

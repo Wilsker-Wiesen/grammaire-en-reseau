@@ -6,6 +6,7 @@ import os, re, json, shutil, hashlib, collections, unicodedata
 from html import escape as html_esc
 import numpy as np
 import lektorat
+import uebungen
 import pflege
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..'))
@@ -207,6 +208,15 @@ def main():
         for it in c['items']: it['desc'] = lektorat.titel(it['desc'])
     for key in ('coursI', 'coursII', 'textes', 'locutions'):
         for it in nav[key]: it['desc'] = lektorat.titel(it['desc'])
+    # fremde Texte, Doppelungen, unvollständige Übungen (tools/uebungen.py)
+    ex_alias = uebungen.anwenden(exercises, nav)
+    for r in rules.values(): r['html'] = uebungen.links(r['html'], ex_alias)
+    for e in exercises.values():
+        for key in ('body', 'instructions', 'subtitle', 'reading'):
+            if e.get(key): e[key] = uebungen.links(e[key], ex_alias)
+        nl = [dict(h, href=uebungen.links(h['href'], ex_alias)) for h in e.pop('nav', [])]
+        nl = [h for h in nl if not h['href'].startswith('#/exercice/') or h['href'].split('/')[2] in exercises and h['href'].split('/')[2] != e['id']]
+        if nl: e['nav'] = nl
 
     def fix_href(h):
         m = re.match(r'#/regle/([^/]+)(.*)', h or '')
@@ -293,10 +303,8 @@ def main():
 
     def strip_num(desc):
         return re.sub(r'^(GrammII\.\d+\s*(Grammaire)?\s*)', '', desc).strip()
-    add_col('cours-2', 'Cours de grammaire II', 'Les exercices du second cours, avec leurs variantes « aide » (menu déroulant).',
+    add_col('cours-2', 'Cours de grammaire II', 'Les exercices du second cours, dans leur ordre de progression.',
             [('Cours II', [dict(i, desc=strip_num(i['desc'])) for i in nav['coursII']])])
-    add_col('textes', 'Textes à trous', 'Des textes complets à compléter, en trois niveaux : avec menu, avec vocabulaire, sans aide.',
-            [('Textes', nav['textes'])])
     add_col('locutions', 'Expressions et locutions', 'Retrouvez la fin des expressions françaises, puis lisez leur signification.',
             [('Locutions', nav['locutions'])])
     # exercices hors index
@@ -386,7 +394,7 @@ def main():
     if 'locutions3-explications' in rules:
         rows = ''.join(f'<tr><td><p class="center">{i}</p></td><td>« {html_esc(expr)} »</td><td>{html_esc(v["fr"])} <a href="{v["src"]}">source</a></td></tr>'
                        for i, (expr, v) in enumerate(extra.items(), 41))
-        rules['locutions3-explications']['html'] = ('<p><a href="#/exercice/locutions3">locutions3.htm</a></p><div class="box t-blue"><p>Significations ajoutées : '
+        rules['locutions3-explications']['html'] = ('<p><a href="#/exercice/locutions3">Vers l’exercice : locutions 3</a></p><div class="box t-blue"><p>Significations ajoutées : '
             'la page d’origine reprenait par erreur les locutions de la série 2.</p></div><table class="tbl"><tr><td class="t-orange" colspan="2"><p class="center">Expressions, locutions</p></td>'
             '<td class="t-orange"><p class="center">Significations</p></td></tr>' + rows + '</table>')
         rules['locutions3-explications']['added'] = True
@@ -397,7 +405,7 @@ def main():
         'version': 1,
         'rules': rules, 'exercises': exercises,
         'themes': nav['themes'], 'sommaire': nav['sommaire'],
-        'collections': collections_, 'graph': graph, 'alias': alias, 'meanings': meanings,
+        'collections': collections_, 'graph': graph, 'alias': alias, 'exAlias': ex_alias, 'meanings': meanings,
         'stats': {'rules': sum(1 for r in rules.values() if not r.get('stub')), 'exercises': len(exercises),
                   'items': sum(e['n'] for e in exercises.values()),
                   'links': sum(len(v) for v in out_r.values()) + sum(len(v) for v in ex_rules.values())},
@@ -407,7 +415,8 @@ def main():
     js = 'window.GRAMMAIRE=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
     open(os.path.join(APP, 'data.js'), 'w', encoding='utf-8').write(js)
     if os.path.isdir(os.path.join(BUILD, 'assets')):
-        shutil.copytree(os.path.join(BUILD, 'assets'), os.path.join(APP, 'assets'), dirs_exist_ok=True)
+        shutil.copytree(os.path.join(BUILD, 'assets'), os.path.join(APP, 'assets'), dirs_exist_ok=True,
+                        ignore=shutil.ignore_patterns(*uebungen.BILDER_ENTFERNT))
     with open(os.path.join(ROOT, 'KORREKTUREN.md'), 'w', encoding='utf-8') as fh:
         fh.write('# Korrekturen\n\nAutomatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und zusammengeführte Doppelseiten im Quellmaterial.\n\n')
         fh.write('## Tippfehler\n\n| Korrektur | Vorkommen |\n|---|---|\n')

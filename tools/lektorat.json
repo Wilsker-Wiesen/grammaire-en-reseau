@@ -1,2644 +1,4644 @@
 {
-"uebungen": [
-[
-"accordez-le-participe-passe-1",
-null,
-"ma classe tel que",
-"ma classe telle que"
-],
-[
-"pp-1",
-null,
-"ma classe tel que",
-"ma classe telle que"
-],
-[
-"exopp1",
-null,
-"ma classe tel que",
-"ma classe telle que"
-],
-[
-"accordez-le-participe-passe-2",
-3,
-"donnée",
-"donné/donnée"
-],
-[
-"pp-2",
-3,
-"donnée",
-"donné/donnée"
-],
-[
-"adjectifs-possessifs-3",
-1,
-"ma",
-"ses"
-],
-[
-"adjectifs-possessifs-3",
-null,
-"je couvrais de baiser",
-"je couvrais de baisers"
-],
-[
-"adjectifs-possessifs-1",
-null,
-"Nons avons",
-"Nous avons"
-],
-[
-"adjectifs-possessifs-2",
-null,
-"responabilités",
-"responsabilités"
-],
-[
-"adjectifs-feminin-1",
-null,
-"par endroit.",
-"par endroits."
-],
-[
-"adjectifs-feminin-3",
-null,
-"vous redonner des couleurs",
-"va vous redonner des couleurs"
-],
-[
-"adverbes-1",
-3,
-"confidemment",
-"confidemment/confidentiellement"
-],
-[
-"adverbes-4",
-null,
-"se dit-t-il",
-"se dit-il"
-],
-[
-"adverbes-4",
-null,
-"et vidée entière",
-"et vidé entière"
-],
-[
-"adverbes-4",
-null,
-"masque Hittite",
-"masque hittite"
-],
-[
-"articles-5",
-null,
-"En la circonstances",
-"En la circonstance"
-],
-[
-"articles-6",
-null,
-"voiles d'or jetées",
-"voiles d'or jetés"
-],
-[
-"articles-8",
-null,
-"l']] ombre d'un soucis",
-"l']] ombre d'un souci"
-],
-[
-"completez-le-texte-ects",
-null,
-"qu’elle qu’en soit",
-"quelle qu’en soit"
-],
-[
-"completez-le-texte-ects-menu",
-null,
-"qu’elle qu’en soit",
-"quelle qu’en soit"
-],
-[
-"concordance-2",
-5,
-"étais parti",
-"étais parti/étais partie"
-],
-[
-"concordance-2",
-3,
-"serions arrivés",
-"serions arrivés/serions arrivées"
-],
-[
-"concordance-2",
-8,
-"aurait complètement brûlé",
-"aurait complètement brûlé/aurait brûlé complètement"
-],
-[
-"concordance-3",
-null,
-"]] commencé plus tôt.3",
-"]] commencer plus tôt.3"
-],
-[
-"concordance-3",
-null,
-"lotterie",
-"loterie"
-],
-[
-"conditionnel-1",
-null,
-"que vous là (ÊTRE) [[seriez]] à",
-"que vous (ÊTRE) [[seriez]] là à"
-],
-[
-"conditionnel-1",
-null,
-"dégats",
-"dégâts"
-],
-[
-"conditionnel-1",
-1,
-"auraient préféré",
-"auraient préféré/préféreraient/préfèreraient"
-],
-[
-"conditionnel-2",
-null,
-"réprésentait",
-"représentait"
-],
-[
-"conjugaison-imparfait-3",
-null,
-"je (avoir)",
-"j’(avoir)"
-],
-[
-"imparfait-conjugaison-4",
-null,
-"je (avoir)",
-"j’(avoir)"
-],
-[
-"conjugaison-imparfait-3",
-null,
-"Les français",
-"Les Français"
-],
-[
-"imparfait-conjugaison-4",
-null,
-"Les français",
-"Les Français"
-],
-[
-"conjugaison-present-indicatif-6",
-null,
-"(investit)",
-"(investir)"
-],
-[
-"conjugaison-present-indicatif-mix-1",
-null,
-"Elles (passer) ",
-"Elles (passer - futur simple) "
-],
-[
-"conjugaison-present-indicatif-mix-1",
-null,
-"elle (se trahir)",
-"elles (se trahir)"
-],
-[
-"conjugaison-present-indicatif-mix-1",
-null,
-"on se (demande si elles (sont folles",
-"on se demande si elles sont folles"
-],
-[
-"conjugaison-present-futur-imperatif-1",
-20,
-"compléterai/complèterons",
-"compléterai/complèterai"
-],
-[
-"conjugaison-present-futur-imperatif-1",
-38,
-"célébrerai",
-"célébrerai/célèbrerai"
-],
-[
-"conjugaison-present-futur-imperatif-1",
-39,
-"célébrerons",
-"célébrerons/célèbrerons"
-],
-[
-"conjugaison-futur-3",
-3,
-"serons",
-"seront"
-],
-[
-"conjugaison-futur-5",
-null,
-"(ÊTRE) [[seront]] ne pas de retour",
-"(ne pas ÊTRE) [[ne seront pas]] de retour"
-],
-[
-"conjugaison-futur-5",
-null,
-"jespère",
-"j'espère"
-],
-[
-"conjugaison-futur-6",
-null,
-"forêt Cévennol",
-"forêt cévenole"
-],
-[
-"conjugaison-futur-7",
-1,
-"seront terminés",
-"auront été terminés/seront terminés"
-],
-[
-"conjugaison-futur-anterieur-2",
-4,
-"seront arrivés",
-"serez arrivés"
-],
-[
-"conjugaison-futur-anterieur-2",
-11,
-"auront mangé",
-"aurons mangé"
-],
-[
-"conjugaison-futur-anterieur-2",
-5,
-"me serai levé",
-"me serai levé/me serai levée"
-],
-[
-"futur-simple-futur-anterieur-1",
-7,
-"auront collaboré",
-"auront collaboré/aura collaboré"
-],
-[
-"conjugaison-repetition-1",
-5,
-"plains",
-"te plains"
-],
-[
-"conjugaison-repetition-1",
-null,
-"ont (peindre, indicatif présent)",
-"ont (peindre, participe passé)"
-],
-[
-"conjugaison-repetition-2",
-6,
-"vaincs",
-"me vaincs"
-],
-[
-"conjugaison-repetition-2",
-null,
-"[[vends]] la peau de l‘ours",
-"[[vends]] pas la peau de l‘ours"
-],
-[
-"determinants-1",
-null,
-"(centre, cendres)",
-"(cendre, cendres)"
-],
-[
-"determinants-2",
-null,
-"six cent hommes",
-"six cents hommes"
-],
-[
-"grammaire-ii-11",
-8,
-"répondit",
-"répondis"
-],
-[
-"grammaire-ii-11-aide",
-8,
-"répondit",
-"répondis"
-],
-[
-"grammaire-ii-11",
-null,
-"(relâche)",
-"(relâcher)"
-],
-[
-"grammaire-ii-11-aide",
-null,
-"(relâche)",
-"(relâcher)"
-],
-[
-"grammaire-ii-12",
-null,
-"(voire)",
-"(voir)"
-],
-[
-"grammaire-ii-12-aide",
-null,
-"(voire)",
-"(voir)"
-],
-[
-"grammaire-ii-12",
-null,
-"(fais)",
-"(faire)"
-],
-[
-"grammaire-ii-12-aide",
-null,
-"(fais)",
-"(faire)"
-],
-[
-"grammaire-ii-13",
-null,
-"ria Rire 1",
-"rit Rire 3"
-],
-[
-"grammaire-ii-13-aide",
-null,
-"ria Rire 1",
-"rit Rire 3"
-],
-[
-"grammaire-ii-13",
-null,
-"Réjouir 3",
-"Réjouir 2"
-],
-[
-"grammaire-ii-13-aide",
-null,
-"Réjouir 3",
-"Réjouir 2"
-],
-[
-"grammaire-ii-15",
-4,
-"fonça",
-"foncèrent"
-],
-[
-"grammaire-ii-15-aide",
-4,
-"fonça",
-"foncèrent"
-],
-[
-"grammaire-ii-15",
-null,
-"Un ruisseau [[sortit]]",
-"Un ruisseau (sortir, 3) [[sortit]]"
-],
-[
-"grammaire-ii-15-aide",
-null,
-"Un ruisseau [[sortit]]",
-"Un ruisseau (sortir, 3) [[sortit]]"
-],
-[
-"grammaire-ii-14",
-null,
-"Cacique [[sauta]]",
-"Cacique (sauter) [[sauta]]"
-],
-[
-"grammaire-ii-14-aide",
-null,
-"Cacique [[sauta]]",
-"Cacique (sauter) [[sauta]]"
-],
-[
-"grammaire-ii-16",
-3,
-"comme-ci, comme-ça",
-"comme ci comme ça/comme ci, comme ça"
-],
-[
-"pronoms-demonstratifs-3",
-3,
-"comme-ci, comme-ça",
-"comme ci comme ça/comme ci, comme ça"
-],
-[
-"grammaire-ii-18",
-7,
-"interrogatif/relatif",
-"interrogatif"
-],
-[
-"grammaire-ii-20",
-null,
-"téléfim",
-"téléfilm"
-],
-[
-"pronoms-indefinis-1",
-null,
-"téléfim",
-"téléfilm"
-],
-[
-"pronoms-indefinis-1-aide",
-null,
-"téléfim",
-"téléfilm"
-],
-[
-"grammaire-ii-21",
-7,
-"autrui/relatif",
-"autrui"
-],
-[
-"grammaire-ii-21",
-9,
-"aucune",
-"aucune/nulle"
-],
-[
-"grammaire-ii-21",
-null,
-"à [[nulle]] pareille",
-"à [[nulle]] autre pareille"
-],
-[
-"pronoms-indefinis-5",
-null,
-"à [[nulle]] pareille",
-"à [[nulle]] autre pareille"
-],
-[
-"pronoms-indefinis-5-aide",
-null,
-"à [[nulle]] pareille",
-"à [[nulle]] autre pareille"
-],
-[
-"grammaire-ii-22",
-8,
-"avec lesquelles",
-"avec lesquelles/avec qui"
-],
-[
-"pronoms-11",
-8,
-"avec lesquelles",
-"avec lesquelles/avec qui"
-],
-[
-"grammaire-ii-24",
-null,
-"(améliorer) s’[[amélioreraient/seraient améliorées]]",
-"(améliorer) [[s’amélioreraient/seraient améliorées]]"
-],
-[
-"grammaire-ii-24-aide",
-null,
-"(améliorer) s’[[amélioreraient/seraient améliorées]]",
-"(améliorer) [[s’amélioreraient/seraient améliorées]]"
-],
-[
-"grammaire-ii-24",
-null,
-"Quand bien même, il",
-"Quand bien même il"
-],
-[
-"grammaire-ii-24-aide",
-null,
-"Quand bien même, il",
-"Quand bien même il"
-],
-[
-"grammaire-ii-24",
-11,
-"sauriez",
-"sauriez/saviez"
-],
-[
-"grammaire-ii-24-aide",
-11,
-"sauriez",
-"sauriez/saviez"
-],
-[
-"grammaire-ii-24-aide",
-null,
-"]] / par nous",
-"]] par nous"
-],
-[
-"grammaire-ii-25",
-8,
-"ailleurs",
-"ailleurs/autre part"
-],
-[
-"grammaire-ii-25-aide",
-8,
-"ailleurs",
-"ailleurs/autre part"
-],
-[
-"pronoms-indefinis-4",
-8,
-"ailleurs",
-"ailleurs/autre part"
-],
-[
-"pronoms-indefinis-4-aide",
-8,
-"ailleurs",
-"ailleurs/autre part"
-],
-[
-"grammaire-ii-25",
-10,
-"n'importe où",
-"n'importe où/partout"
-],
-[
-"grammaire-ii-25-aide",
-10,
-"n'importe où",
-"n'importe où/partout"
-],
-[
-"pronoms-indefinis-4",
-10,
-"n'importe où",
-"n'importe où/partout"
-],
-[
-"pronoms-indefinis-4-aide",
-10,
-"n'importe où",
-"n'importe où/partout"
-],
-[
-"grammaire-ii-26",
-8,
-"jusqu'à/aussi longtemps qu'",
-"jusqu'à"
-],
-[
-"grammaire-ii-26-aide",
-8,
-"jusqu'à/aussi longtemps qu'",
-"jusqu'à"
-],
-[
-"grammaire-ii-28",
-14,
-"avons lu",
-"avez lu"
-],
-[
-"grammaire-ii-28",
-13,
-"êtes parvenu/êtes parvenues/êtes parvenus",
-"êtes parvenu/êtes parvenue/êtes parvenues/êtes parvenus"
-],
-[
-"grammaire-ii-28b",
-13,
-"êtes parvenu/êtes parvenues/êtes parvenus",
-"êtes parvenu/êtes parvenue/êtes parvenues/êtes parvenus"
-],
-[
-"grammaire-ii-28b-aide",
-13,
-"êtes parvenu/êtes parvenues/êtes parvenus",
-"êtes parvenu/êtes parvenue/êtes parvenues/êtes parvenus"
-],
-[
-"grammaire-ii-29",
-null,
-"pommes de pins",
-"pommes de pin"
-],
-[
-"grammaire-ii-29-aide",
-null,
-"pommes de pins",
-"pommes de pin"
-],
-[
-"grammaire-ii-30",
-8,
-"présentent",
-"présentent/aient présenté"
-],
-[
-"grammaire-ii-30-aide",
-8,
-"présentent",
-"présentent/aient présenté"
-],
-[
-"subjonctif-1",
-8,
-"présentent",
-"présentent/aient présenté"
-],
-[
-"grammaire-ii-32",
-null,
-"Comme disait Baudelaire",
-"Comme disait Musset"
-],
-[
-"grammaire-ii-32-aide",
-null,
-"Comme disait Baudelaire",
-"Comme disait Musset"
-],
-[
-"subjonctif-3",
-null,
-"Comme disait Baudelaire",
-"Comme disait Musset"
-],
-[
-"grammaire-ii-32",
-null,
-"qu'il y (AVOIR)",
-"qu'on (AVOIR)"
-],
-[
-"grammaire-ii-32-aide",
-null,
-"qu'il y (AVOIR)",
-"qu'on (AVOIR)"
-],
-[
-"subjonctif-3",
-null,
-"qu'il y (AVOIR)",
-"qu'on (AVOIR)"
-],
-[
-"grammaire-ii-32",
-null,
-"en cas d'un mauvais",
-"en cas de mauvais"
-],
-[
-"grammaire-ii-32-aide",
-null,
-"en cas d'un mauvais",
-"en cas de mauvais"
-],
-[
-"subjonctif-3",
-null,
-"en cas d'un mauvais",
-"en cas de mauvais"
-],
-[
-"grammaire-ii-34",
-15,
-"soyez obligé",
-"soyez obligé/soyez obligée/soyez obligés/soyez obligées"
-],
-[
-"grammaire-ii-34-aide",
-15,
-"soyez obligé",
-"soyez obligé/soyez obligée/soyez obligés/soyez obligées"
-],
-[
-"subjonctif-indicatif-1",
-15,
-"soyez obligé",
-"soyez obligé/soyez obligée/soyez obligés/soyez obligées"
-],
-[
-"grammaire-ii-35",
-null,
-"j'(aime)",
-"j'(aimer)"
-],
-[
-"grammaire-ii-35-aide",
-null,
-"j'(aime)",
-"j'(aimer)"
-],
-[
-"subjonctif-indicatif-2",
-null,
-"j'(aime)",
-"j'(aimer)"
-],
-[
-"grammaire-ii-36",
-null,
-"Faut-il que (aller)",
-"Faut-il que j'(aller)"
-],
-[
-"grammaire-ii-36-aide",
-null,
-"Faut-il que (aller)",
-"Faut-il que j'(aller)"
-],
-[
-"subjonctif-indicatif-3",
-null,
-"Faut-il que (aller)",
-"Faut-il que j'(aller)"
-],
-[
-"grammaire-ii-36",
-null,
-"Je déteste qu'on (interrompre)",
-"Je déteste qu'on m'(interrompre)"
-],
-[
-"grammaire-ii-36-aide",
-null,
-"Je déteste qu'on (interrompre)",
-"Je déteste qu'on m'(interrompre)"
-],
-[
-"subjonctif-indicatif-3",
-null,
-"Je déteste qu'on (interrompre)",
-"Je déteste qu'on m'(interrompre)"
-],
-[
-"grammaire-ii-36",
-6,
-"est/déjà à",
-"est"
-],
-[
-"grammaire-ii-36-aide",
-6,
-"est/déjà à",
-"est"
-],
-[
-"subjonctif-indicatif-3",
-16,
-"soit",
-"sois"
-],
-[
-"grammaire-ii-5-aide",
-12,
-"recousut",
-"recousit"
-],
-[
-"grammaire-ii-8",
-null,
-"nous [[trinquâmes]]",
-"nous (trinquer) [[trinquâmes]]"
-],
-[
-"grammaire-ii-8-aide",
-null,
-"nous [[trinquâmes]]",
-"nous (trinquer) [[trinquâmes]]"
-],
-[
-"grammaire-ii-8",
-null,
-"la [[complimenta]]",
-"la (complimenter) [[complimenta]]"
-],
-[
-"grammaire-ii-8-aide",
-null,
-"la [[complimenta]]",
-"la (complimenter) [[complimenta]]"
-],
-[
-"i-1",
-null,
-"commencent [[à]]",
-"commence [[à]]"
-],
-[
-"i-7",
-2,
-"finals",
-"finals/finaux"
-],
-[
-"i-7",
-5,
-"banals",
-"banaux"
-],
-[
-"i-7",
-null,
-"un moulin ---",
-"un moulin banal ---"
-],
-[
-"i-9-adjectif-possessif",
-null,
-"femme femme",
-"femme"
-],
-[
-"i-9-adjectif-possessif-2",
-null,
-"femme femme",
-"femme"
-],
-[
-"i-13-mettez-a-la-forme-negative",
-8,
-"Nous ne lisons ni romans ni livres",
-"Nous ne lisons ni romans ni livres d'histoire/Nous ne lisons ni romans ni livres"
-],
-[
-"i-13-mettez-a-la-forme-negative-corr",
-8,
-"Nous ne lisons ni romans ni livres",
-"Nous ne lisons ni romans ni livres d'histoire/Nous ne lisons ni romans ni livres"
-],
-[
-"i-16-ajoutez-le-terme-qui-manque",
-null,
-"nous nous sommes fixés quelques",
-"nous nous sommes fixé quelques"
-],
-[
-"i-25-terminez-les-phrases",
-3,
-"j‘ai été bien déçu",
-"j‘ai été bien déçu/j‘ai été bien déçue"
-],
-[
-"i-25-terminez-les-phrases",
-4,
-"nous nous sommes bien amusés",
-"nous nous sommes bien amusés/nous nous sommes bien amusées"
-],
-[
-"i-30-mettez-chaque-ou-chacun",
-null,
-"chose sa place",
-"chose à sa place"
-],
-[
-"i-31-repondez-aux-questions",
-8,
-"ce train en arrive",
-"ce train en arrive/il en arrive"
-],
-[
-"i-31-repondez-aux-questions",
-9,
-"ce train n‘en arrive pas",
-"ce train n‘en arrive pas/il n‘en arrive pas"
-],
-[
-"i-31-repondez-aux-questions",
-14,
-"Ce train en arrive-t-il",
-"Ce train en arrive-t-il/En arrive-t-il"
-],
-[
-"i-31-repondez-aux-questions",
-null,
-"(servez vous de l'inversion !! ()",
-"(servez-vous de l'inversion !)"
-],
-[
-"i-38-mettez-a-la-forme-negative-affirmative",
-8,
-"Enferme-toi/Assois-toi",
-"Enferme-toi"
-],
-[
-"i-5",
-null,
-"1 mars",
-"1er mars"
-],
-[
-"infinitif-passe-1",
-0,
-"Je suis désolée de ne pas avoir réussi ma mayonnaise",
-"Je suis désolée de ne pas avoir réussi ma mayonnaise/Je suis désolée de n'avoir pas réussi ma mayonnaise"
-],
-[
-"infinitif-passe-1",
-1,
-"Elle est très déçue de n'avoir pas été sélectionnée",
-"Elle est très déçue de n'avoir pas été sélectionnée/Elle est très déçue de ne pas avoir été sélectionnée"
-],
-[
-"infinitif-passe-1",
-8,
-"Il est horriblement vexé de n'avoir pas été invité",
-"Il est horriblement vexé de n'avoir pas été invité/Il est horriblement vexé de ne pas avoir été invité"
-],
-[
-"meme-1",
-null,
-"Ies [[",
-"les [["
-],
-[
-"passe-compose-imparfait-1",
-null,
-"mes week-end ",
-"mes week-ends "
-],
-[
-"passe-compose-imparfait-1",
-null,
-"avant hier",
-"avant-hier"
-],
-[
-"passe-compose-imparfait-3",
-2,
-"a appellé",
-"a appelé"
-],
-[
-"passe-compose-imparfait-3",
-13,
-"montait",
-"montait/a monté"
-],
-[
-"passe-compose-imparfait-4",
-null,
-"conte de fée ",
-"conte de fées "
-],
-[
-"pluriel-12",
-null,
-"ils n’avait plus",
-"ils n’avaient plus"
-],
-[
-"pluriel-9",
-18,
-"aulx",
-"aulx/ails"
-],
-[
-"pluriel-adjectifs-1",
-null,
-"Ce sont ma principale",
-"C’est ma principale"
-],
-[
-"prepositions-1",
-null,
-"faute [[de]] ne pas avoir été évaluée",
-"faute [[d']]avoir été évaluée"
-],
-[
-"pronoms-2",
-0,
-"nous",
-"nous/moi"
-],
-[
-"pronoms-2",
-3,
-"eux/lui",
-"eux/lui/elle/elles"
-],
-[
-"pronoms-demonstratifs-2",
-4,
-"ça/ceci",
-"ça/cela/ceci"
-],
-[
-"pronoms-relatifs-4",
-null,
-"prèfère",
-"préfère"
-],
-[
-"pronoms-relatifs-5",
-null,
-"tu te rappelles des sandwichs",
-"tu te rappelles les sandwichs"
-],
-[
-"pronoms-relatifs-7",
-null,
-"à London",
-"à Londres"
-],
-[
-"remplacement-nom-par-verbe-au-subjonctif-1",
-0,
-"Je suis heureux qu'il parte/Je suis heureux qu'elle parte",
-"Je suis heureux qu'il parte/Je suis heureux qu'elle parte/Je suis heureux qu'il soit parti/Je suis heureux qu'elle soit partie"
-],
-[
-"remplacement-nom-par-verbe-au-subjonctif-1",
-2,
-"J'ai peur qu'il fasse mauvais temps",
-"J'ai peur qu'il fasse mauvais temps/J'ai peur qu'il ne fasse mauvais temps/J'ai peur qu'il fasse mauvais/J'ai peur qu'il ne fasse mauvais"
-],
-[
-"remplacement-nom-par-verbe-au-subjonctif-1",
-4,
-"Je suis surpris que le temps soit beau",
-"Je suis surpris que le temps soit beau/Je suis surpris qu'il fasse beau"
-],
-[
-"subjonctif-11",
-null,
-"nous (parler) de cette",
-"nous (parler) [[parlions]] de cette"
-],
-[
-"subjonctif-16",
-null,
-"que tu (pouvoir) te",
-"que tu (pouvoir) [[puisses]] te"
-],
-[
-"subjonctif-passe-2",
-null,
-"qu'elle (être) son",
-"qu'elle (être) [[ait été]] son"
-],
-[
-"subjonctif-13",
-null,
-"Bien qu'il faudrait",
-"Bien qu'il faille"
-],
-[
-"subjonctif-14",
-2,
-"s'implifie",
-"simplifie"
-],
-[
-"subjonctif-14",
-9,
-"incitions",
-"initiions"
-],
-[
-"subjonctif-16",
-2,
-"soit",
-"sois"
-],
-[
-"subjonctif-16",
-null,
-"dis-le moi",
-"dis-le-moi"
-],
-[
-"subjonctif-17",
-6,
-"preniez",
-"prenions"
-],
-[
-"subjonctif-17",
-null,
-"On s'étonnent",
-"On s'étonne"
-],
-[
-"subjonctif-17",
-null,
-"aussi que c'est un Canadien",
-"aussi savoir que c'est un Canadien"
-],
-[
-"subjonctif-18",
-null,
-"pourcentage des famille ",
-"pourcentage des familles "
-],
-[
-"subjonctif-18",
-null,
-"durable des société ",
-"durable des sociétés "
-],
-[
-"subjonctif-21",
-null,
-"propable",
-"probable"
-],
-[
-"subjonctif-23",
-null,
-"la personne qu'il l'a fait",
-"la personne qui l'a fait"
-],
-[
-"subjonctif-indicatif-14",
-null,
-"la personne qu'il l'a fait",
-"la personne qui l'a fait"
-],
-[
-"subjonctif-23",
-6,
-"soit provoquée",
-"soit provoquée/soient provoqués"
-],
-[
-"subjonctif-indicatif-14",
-6,
-"soit provoquée",
-"soit provoquée/soient provoqués"
-],
-[
-"subjonctif-23",
-13,
-"faudrait",
-"faudrait/faut/faudra"
-],
-[
-"subjonctif-indicatif-14",
-13,
-"faudrait",
-"faudrait/faut/faudra"
-],
-[
-"subjonctif-23",
-17,
-"doit",
-"doit/devrait"
-],
-[
-"subjonctif-indicatif-14",
-17,
-"doit",
-"doit/devrait"
-],
-[
-"subjonctif-5",
-null,
-"(PARTIR) [[puisse]]",
-"(POUVOIR) [[puisse]]"
-],
-[
-"subjonctif-8",
-null,
-"([[oublier]]) oublies",
-"(oublier) [[oublies]]"
-],
-[
-"subjonctif-9",
-null,
-"Va-t-en",
-"Va-t’en"
-],
-[
-"subjonctif-indicatif-4",
-8,
-"soit",
-"sois"
-],
-[
-"subjonctif-indicatif-4",
-null,
-"examen final. (venir)",
-"examen final."
-],
-[
-"subjonctif-indicatif-7",
-1,
-"fait",
-"fasse/fait"
-],
-[
-"subjonctif-indicatif-8",
-5,
-"fait",
-"fasse/fait"
-],
-[
-"subjonctif-indicatif-7",
-4,
-"mente",
-"mente/ment"
-],
-[
-"subjonctif-indicatif-8",
-8,
-"mente",
-"mente/ment"
-],
-[
-"subjonctif-indicatif-8",
-7,
-"soit",
-"soit/est"
-],
-[
-"subjonctif-indicatif-8",
-3,
-"ait",
-"ait/a"
-],
-[
-"subjonctif-indicatif-8",
-1,
-"ait pu",
-"ait pu/puisse"
-],
-[
-"subjonctif-indicatif-7",
-6,
-"sont",
-"sont/seront"
-],
-[
-"subjonctif-indicatif-8",
-10,
-"sont",
-"sont/seront"
-],
-[
-"subjonctif-indicatif-9",
-4,
-"partiez",
-"partions"
-],
-[
-"subjonctif-indicatif-15",
-5,
-"fait",
-"se fait"
-],
-[
-"subjonctif-passe-1",
-0,
-"Nous en sommes très heureux que vous ayez décidé de vous marier",
-"Nous sommes très heureux que vous ayez décidé de vous marier"
-],
-[
-"subjonctif-passe-1",
-2,
-"Nous en sommes fiers que vous ayez gagné ce concours",
-"Nous sommes fiers que vous ayez gagné ce concours"
-],
-[
-"subjonctif-passe-1",
-5,
-"Il est furieux qu'elle lui ai dit ses quatre vérités",
-"Il est furieux qu'elle lui ait dit ses quatre vérités"
-],
-[
-"subjonctif-passe-1",
-7,
-"Ses parents étaient furieux qu'elle soit arrivée encore en retard",
-"Ses parents étaient furieux qu'elle soit arrivée encore en retard/Ses parents étaient furieux qu'elle soit encore arrivée en retard"
-],
-[
-"subjonctif-passe-2",
-0,
-"se soit",
-"se soit assuré"
-],
-[
-"subjonctif-passe-2",
-null,
-"16 d'expérience",
-"16 ans d'expérience"
-],
-[
-"subjonctif-present-passe-1",
-null,
-"il ne nous ont pas",
-"il ne nous a pas"
-],
-[
-"subjonctif-present-passe-2",
-7,
-"ayez voulu",
-"vouliez/ayez voulu"
-],
-[
-"subjonctif-present-passe-2",
-0,
-"aient compris",
-"aient compris/comprennent"
-],
-[
-"subjonctif-present-passe-2",
-3,
-"aient travaillé",
-"aient travaillé/travaillent"
-],
-[
-"tableau-conjugaison-3",
-9,
-"sommes morts",
-"sommes morts/sommes mortes"
-],
-[
-"tableau-conjugaison-3",
-15,
-"sommes nés",
-"sommes nés/sommes nées"
-],
-[
-"tableau-conjugaison-4",
-9,
-"nous sommes plaints",
-"nous sommes plaints/nous sommes plaintes"
-],
-[
-"tableau-conjugaison-4",
-21,
-"avons résolu/avons résous",
-"avons résolu"
-],
-[
-"tableau-conjugaison-4",
-null,
-"que vous révolviez",
-"que vous résolviez"
-],
-[
-"tout-2",
-15,
-"tout",
-"tout/toute"
-],
-[
-"tout-4",
-4,
-"tout à coup",
-"tout à coup/tout d'un coup"
-],
-[
-"vocabulaire-comment-s-appelle-2",
-10,
-"l'oculiste/l'ophtamologiste/l'ophtamologue",
-"l'oculiste/l'ophtalmologiste/l'ophtalmologue"
-],
-[
-"vocabulaire-singulier-pluriel-1",
-6,
-"oeufs",
-"oeufs/oeuf"
-],
-[
-"vocabulaire-singulier-pluriel-1",
-null,
-"Des coup de",
-"Des coups de"
-],
-[
-"vocabulaire-nom-adjectif-1",
-null,
-"laisse moi",
-"laisse-moi"
-],
-[
-"vocabulaire-nom-adjectif-1",
-null,
-"S'il-te-plaît",
-"S'il te plaît"
-],
-[
-"confais-1",
-9,
-"ait/nous sommes tues",
-"ait"
-],
-[
-"confais-1",
-17,
-"êtes/montés/montées/montée",
-"êtes"
-],
-[
-"genre-3",
-null,
-"chrisanthème",
-"chrysanthème"
-],
-[
-"genre-4",
-null,
-"indefinissable",
-"indéfinissable"
-],
-[
-"pronoms-possessifs-1",
-null,
-"que je te prêtes",
-"que je te prête"
-],
-[
-"pronoms-possessifs-1-aide",
-null,
-"que je te prêtes",
-"que je te prête"
-],
-[
-"transformez-subjonctif-infinitif-deux-constructions-1",
-0,
-"Je trouve détestable qu'il ait comme ça",
-"Je trouve détestable qu'il ait agi comme ça"
-],
-[
-"transformez-subjonctif-infinitif-deux-constructions-1-2",
-0,
-"Je trouve détestable qu'il ait comme ça",
-"Je trouve détestable qu'il ait agi comme ça"
-],
-[
-"transformez-subjonctif-infinitif-deux-constructions-1",
-15,
-"Tu le trouves gentil de t'avoir offert des fleurs",
-"Tu le trouves gentil de t'offrir des fleurs/Tu le trouves gentil de t'avoir offert des fleurs"
-],
-[
-"transformez-subjonctif-infinitif-deux-constructions-1-2",
-15,
-"Tu le trouves gentil de t'avoir offert des fleurs",
-"Tu le trouves gentil de t'offrir des fleurs/Tu le trouves gentil de t'avoir offert des fleurs"
-],
-[
-"transformez-subjonctif-infinitif-deux-constructions-1",
-null,
-"2) Il offre des fleurs, tu",
-"2) Il t'offre des fleurs, tu"
-],
-[
-"transformez-subjonctif-infinitif-deux-constructions-1-2",
-null,
-"2) Il offre des fleurs, tu",
-"2) Il t'offre des fleurs, tu"
-],
-[
-"transformez-subjonctif-infinitif-deux-constructions-1",
-17,
-"Nous trouvons sympathique de tenir souvent compagnie à sa grand-mère",
-"Nous la trouvons sympathique de tenir souvent compagnie à sa grand-mère"
-],
-[
-"transformez-subjonctif-infinitif-deux-constructions-1-2",
-17,
-"Nous trouvons sympathique de tenir souvent compagnie à sa grand-mère",
-"Nous la trouvons sympathique de tenir souvent compagnie à sa grand-mère"
-],
-[
-"subjonctif-7",
-null,
-"respecté les code de circulation",
-"respecté le code de la route"
-],
-[
-"subjonctif-7",
-null,
-"]] les code de circulation",
-"]] le code de la route"
-],
-[
-"grammaire-ii-31",
-null,
-"Il est très probable qu'ils",
-"Il est peu probable qu'ils"
-],
-[
-"grammaire-ii-31-aide",
-null,
-"Il est très probable qu'ils",
-"Il est peu probable qu'ils"
-],
-[
-"subjonctif-2",
-null,
-"Il est très probable qu'ils",
-"Il est peu probable qu'ils"
-]
-],
-"fragen": [
-[
-"concordance-4",
-10,
-"pensait",
-{
-"t": "pensais"
-}
-],
-[
-"concordance-4",
-11,
-"croyez",
-{
-"ok": true
-}
-],
-[
-"concordance-4",
-7,
-"ait",
-{
-"ok": true
-}
-],
-[
-"concordance-4",
-3,
-"veux",
-{
-"t": "veut"
-}
-],
-[
-"concordance-5",
-10,
-"pensait",
-{
-"t": "pensais"
-}
-],
-[
-"concordance-5",
-11,
-"croyez",
-{
-"ok": true
-}
-],
-[
-"concordance-5",
-7,
-"ait",
-{
-"ok": true
-}
-],
-[
-"concordance-5",
-3,
-"veux",
-{
-"t": "veut"
-}
-],
-[
-"accord-du-verbe-1",
-2,
-"a été blessée / ont été blessées",
-{
-"ok": true
-}
-],
-[
-"meme-explication-1",
-0,
-null,
-{
-"alt": "toute entière",
-"neu": "tout entière"
-}
-],
-[
-"meme-explication-1",
-1,
-"ADVERBE",
-{
-"fb": "Explications: adverbe devant le nom commun cousins, précédé de l'article défini les"
-}
-],
-[
-"meme-explication-1",
-5,
-"ADVERBE/ADJECTIF INDÉFINI",
-{
-"ok": false
-}
-],
-[
-"meme-explication-1",
-6,
-"ADVERBE/ADJECTIF INDÉFINI",
-{
-"fb": "Explications: même (adverbe) = aussi ; mêmes (adjectif) = eux-mêmes"
-}
-],
-[
-"meme-explication-1",
-6,
-"ADJECTIF INDÉFINI",
-{
-"ok": true,
-"fb": "Explications: mêmes, au pluriel, s'accorde avec cheveux : adjectif, sens de eux-mêmes"
-}
-],
-[
-"meme-explication-1",
-6,
-"ADVERBE",
-{
-"fb": ""
-}
-],
-[
-"pluriel-2-cm",
-9,
-"-au",
-{
-"ok": false
-}
-],
-[
-"subjonctif-cm-1",
-8,
-null,
-{
-"alt": "prenion la",
-"neu": "prenions la"
-}
-]
-],
-"regeln": [
-[
-"1-1-17-les-temps",
-"imparfait (que j'eusse chanté)",
-"plus-que-parfait (que j'eusse chanté)"
-],
-[
-"1-1-17-les-temps",
-"passé 2e forme (j'eus chanté)",
-"passé 2e forme (j'eusse chanté)"
-],
-[
-"nouvelle-orthographe",
-"vingtetunmillesixcentdeux, quatrecentième, unmillioncent",
-"vingt-et-un-mille-six-cent-deux, quatre-centième, un-million-cent"
-],
-[
-"nouvelle-orthographe",
-"quaranteetun tiers",
-"quarante-et-un tiers"
-],
-[
-"nouvelle-orthographe",
-"millecentvingt septièmes",
-"mille-cent-vingt septièmes"
-],
-[
-"nouvelle-orthographe",
-"millecent vingtseptièmes",
-"mille-cent vingt-septièmes"
-],
-[
-"nouvelle-orthographe",
-"mille centvingtseptièmes",
-"mille cent-vingt-septièmes"
-],
-[
-"nouvelle-orthographe",
-"millecentvingtseptième (1127e)",
-"mille-cent-vingt-septième (1127e)"
-],
-[
-"nouvelle-orthographe",
-"extrautérin",
-"extra-utérin"
-],
-[
-"nouvelle-orthographe",
-"grécoromain",
-"gréco-romain"
-],
-[
-"nouvelle-orthographe",
-">xxxex. :",
-"ex. :"
-],
-[
-"nouvelle-orthographe",
-"pour l écriture",
-"pour l'écriture"
-],
-[
-"1-1-04-le-determinant-definition",
-"avec un déterminant le",
-"avec le déterminant la"
-],
-[
-"1-1-29-la-preposition",
-"(de introduit le nom question)",
-"(sur introduit le nom question)"
-],
-[
-"1-1-06-larticle",
-"Devant les prépositions de et à",
-"Après les prépositions de et à"
-],
-[
-"subjonctif-conjonctions-suivies-du-subjonctif",
-"pour antant que",
-"pour autant que"
-],
-[
-"1-1-10-le-pronom",
-"états-Unis",
-"États-Unis"
-],
-[
-"1-1-10-le-pronom",
-"“ soit représenter",
-"– soit représenter"
-],
-[
-"1-1-10-le-pronom",
-"“ soit désigner",
-"– soit désigner"
-],
-[
-"temps-de-l-indicatif-notions-de-base",
-"que votre me surprend",
-"que votre remarque me surprend"
-],
-[
-"temps-de-l-indicatif-notions-de-base",
-"une remarque ou remarque une question",
-"une remarque ou une question"
-],
-[
-"temps-de-l-indicatif-notions-de-base",
-"après un si après un si de condition",
-"après un si de condition"
-],
-[
-"temps-de-l-indicatif-notions-de-base",
-"la réalité,entre",
-"la réalité, entre"
-],
-[
-"principales-valeurs-de-l-imparfait",
-"la réalité,entre",
-"la réalité, entre"
-],
-[
-"types-dadjectifs-et-de-locutions-adjectives",
-"les adjectif possessif",
-"les adjectifs possessifs"
-],
-[
-"complements-definition",
-"les complément circonstanciel",
-"les compléments circonstanciels"
-],
-[
-"complements-tableau",
-"les complément circonstanciel",
-"les compléments circonstanciels"
-],
-[
-"groupe-nominal",
-"des complément de nom",
-"des compléments de nom"
-],
-[
-"la-proposition-subordonnee",
-"les relative :",
-"les relatives :"
-],
-[
-"1-3-03-le-complement-dobjet",
-"certaines proposition COI",
-"certaines propositions COI"
-],
-[
-"1-3-03-le-complement-dobjet",
-"à prendre une décision",
-"à prendre sa décision"
-],
-[
-"genre",
-"(balancier,",
-"(balancier),"
-],
-[
-"que-indicatif-ou-subjonctif",
-"Lorsque une phrase",
-"Lorsqu'une phrase"
-],
-[
-"apposition-substantif-epithete",
-"un épithète avec",
-"une épithète avec"
-],
-[
-"1-3-04-lattribut",
-"; vert est épithète",
-"; verts est épithète"
-],
-[
-"1-1-11-le-pronom-personnel",
-"le retirer jusqu'au",
-"le retirer jusqu'au 30 juin."
-],
-[
-"1-1-27-les-verbes-pronominaux",
-"ils s'emploient toujours avec un",
-"ils s'emploient toujours avec un pronom réfléchi"
-],
-[
-"imperatif",
-"des 2e et 3e groupe forment",
-"des 2e et 3e groupes forment"
-],
-[
-"passe-simple-conjugaisons-irregulieres",
-"excepté le verbe voir",
-"excepté les verbes voir et asseoir"
-],
-[
-"epithete",
-"collectif ou prédomine",
-"collectif où prédomine"
-],
-[
-"epithete",
-"aux genres des noms",
-"au genre des noms"
-],
-[
-"pronoms-indefinis",
-"nul(e)s",
-"nul(le)s"
-],
-[
-"personnes-grammaticales",
-"qu'un personne",
-"qu'une personne"
-],
-[
-"verbes-transitifs-et-intransitifs",
-"d'objet´sera",
-"d'objet sera"
-],
-[
-"locutions-conjonctives-et-mode",
-"propositions subordonnée d'après",
-"propositions subordonnées d'après"
-],
-[
-"locutions",
-"Le mode de ses subordonnées",
-"Le mode de ces subordonnées"
-],
-[
-"conjugaison",
-"est régulière (sans exceptions)",
-"est régulière (sauf envoyer et renvoyer au futur et au conditionnel : j'enverrai)"
-],
-[
-"pronoms-interrogatifs",
-"Le pronom indéfini sert à désigner de façon vague des êtres ou des choses dont l'idée est exprimée ou non dans le contexte.",
-""
-],
-[
-"1-2-04-la-proposition-relative",
-"en tout hâte",
-"en toute hâte"
-],
-[
-"principales-valeurs-du-present-de-l-indicatif",
-"après un si après un si de condition",
-"après un si de condition"
-],
-[
-"accord-du-verbe-avec-plusieurs-sujets",
-"impressionne ces proches",
-"impressionne ses proches"
-],
-[
-"adverbes-de-negation",
-"À dieu ne plaise",
-"À Dieu ne plaise"
-],
-[
-"la-proposition-conditionnelle",
-"les temps des proposition se",
-"les temps des propositions se"
-],
-[
-"la-proposition-conditionnelle",
-"par diverses conjonction ou",
-"par diverses conjonctions ou"
-],
-[
-"la-proposition-temporelle",
-"dont elle dépend à lieu",
-"dont elle dépend a lieu"
-],
-[
-"la-proposition-temporelle",
-"Je fermerais la porte une fois que vous serez",
-"Je fermerai la porte une fois que vous serez"
-],
-[
-"la-proposition-temporelle",
-"est à indicatif",
-"est à l'indicatif"
-],
-[
-"articles-contractes",
-"\"le\" et les\"",
-"\"le\" et \"les\""
-],
-[
-"adverbes-types-especes",
-"Du point du vue",
-"Du point de vue"
-],
-[
-"principales-valeurs-du-futur-simple",
-"mon sang froid",
-"mon sang-froid"
-],
-[
-"principales-valeurs-du-futur-simple",
-"que votre me surprend",
-"que votre remarque me surprend"
-],
-[
-"principales-valeurs-du-futur-simple",
-"une remarque ou remarque une question",
-"une remarque ou une question"
-],
-[
-"principales-valeurs-du-futur-simple",
-"Qui vivra, verra",
-"Qui vivra verra"
-],
-[
-"1-1-20-le-subjonctif",
-"soit que soit que",
-"soit que... soit que"
-],
-[
-"adjectifs-numeraux",
-"quatre-vingt trois",
-"quatre-vingt-trois"
-],
-[
-"adjectifs-numeraux",
-"soixante onze",
-"soixante et onze"
-],
-[
-"adjectifs-numeraux",
-"De même quand ils sont utilisés en tant qu'ordinal - pour centième et vingtième",
-"Ils restent en revanche invariables quand ils sont utilisés en tant qu'ordinal - pour centième et vingtième"
-],
-[
-"adjectifs-numeraux",
-"l'un et l'autre plus petit que",
-"l'un et l'autre plus petits que"
-],
-[
-"comparatifs",
-"Trois adjectif ont",
-"Trois adjectifs ont"
-],
-[
-"la-proposition-causale",
-"j'irais au bois",
-"j'irai au bois"
-],
-[
-"la-proposition-circonstancielle",
-"bien que tu ne l'aies pas pardonné",
-"bien que tu ne lui aies pas pardonné"
-],
-[
-"la-proposition-comparative",
-"et le verbe \"pouvoir\"",
-"et les verbes \"pouvoir, savoir\""
-],
-[
-"la-proposition-concessive",
-"La position de la finale est libre",
-"La position de la concessive est libre"
-],
-[
-"la-proposition-concessive",
-"de proposition adversatives",
-"de propositions adversatives"
-],
-[
-"la-proposition-concessive",
-"et que je l'ai averti",
-"et que je l'aie averti"
-],
-[
-"sujet-apparent-sujet-reel",
-"ils la refusent",
-"ils le refusent"
-],
-[
-"accord-de-l-adjectif-regles-generales",
-"fréquemment entre parenthèses",
-"fréquemment entre virgules"
-],
-[
-"accord-de-l-adjectif-regles-generales",
-"un technicien ou technicienne",
-"un technicien ou une technicienne"
-],
-[
-"accord-de-l-adjectif-regles-generales",
-"etc., restent invariables",
-"etc., restent invariables (sauf rose, mauve, fauve, pourpre, écarlate, incarnat)"
-],
-[
-"tout",
-"devant un adjectif commençant par une consonne",
-"devant un adjectif féminin commençant par une consonne"
-],
-[
-"1-1-07-le-possessif",
-"Mon livre, le tien",
-"Mon livre, le mien"
-],
-[
-"1-1-07-le-possessif",
-"Ton livre, le mien",
-"Ton livre, le tien"
-],
-[
-"liste-mots-nouvelle-orthographe",
-"des des duplicatas",
-"des duplicatas"
-],
-[
-"liste-mots-nouvelle-orthographe",
-"des des erratas",
-"des erratas"
-],
-[
-"verbe-traire",
-"vous trayez\n ils trayaient",
-"vous trayiez\n ils trayaient"
-],
-[
-"verbe-traire",
-"que vous trayez",
-"que vous trayiez"
-],
-[
-"verbe-choir",
-"cgvu",
-"chu"
-],
-[
-"verbe-choir",
-"qu'il/elle chut",
-"qu'il/elle chût"
-],
-[
-"verbe-croire",
-"nous crumes",
-"nous crûmes"
-],
-[
-"verbe-croire",
-"vous crutes",
-"vous crûtes"
-],
-[
-"verbe-boire",
-"bvu",
-"bu"
-],
-[
-"verbe-nuire",
-"nluisez",
-"nuisez"
-],
-[
-"verbe-nuire",
-"nluise",
-"nuise"
-],
-[
-"verbe-nuire",
-"nluiraient",
-"nuiraient"
-],
-[
-"verbe-nuire",
-"nlui",
-"nui"
-],
-[
-"verbe-courir",
-"je mourrai...",
-"je courrai..."
-],
-[
-"verbe-croitre",
-"recoître",
-"recroître"
-],
-[
-"verbe-faillir",
-"j'ai failli de réussir",
-"j'ai failli réussir"
-],
-[
-"verbe-aller",
-"tu va, il va",
-"tu vas, il va"
-],
-[
-"verbe-aller",
-"va-y",
-"vas-y"
-],
-[
-"verbe-peindre",
-"asteindre",
-"astreindre"
-],
-[
-"verbe-peindre",
-"enfeindre",
-"enfreindre"
-],
-[
-"verbe-prendre",
-"comprendre, dépendre, désapprendre",
-"comprendre, désapprendre"
-],
-[
-"verbe-rendre",
-"pendre, apprendre, dépendre",
-"pendre, dépendre"
-],
-[
-"verbe-rendre",
-"torde, détordre",
-"tordre, détordre"
-],
-[
-"verbe-vouloir",
-"pronon adverbial",
-"pronom adverbial"
-],
-[
-"verbe-paitre",
-"du subjonctif, du subjonctif,",
-"du subjonctif,"
-],
-[
-"verbe-repaitre",
-"du subjonctif, du subjonctif,",
-"du subjonctif,"
-],
-[
-"feminin-des-adjectifs",
-"par \"teur\" et qui correspondent à un participe présent",
-"par \"teur\" et qui ne correspondent pas à un participe présent"
-],
-[
-"feminin-des-adjectifs",
-"se fait sur ses formes anciennes",
-"se fait sur ces formes anciennes"
-],
-[
-"2-1-49-hote-hotesse",
-"Quand il signifie « personne qui reçoit »",
-"Quand il signifie « personne qui est reçue »"
-],
-[
-"6-3-02-la-formation-du-feminin",
-"peuvent entre en jeu",
-"peuvent entrer en jeu"
-],
-[
-"4-1-04-accord-de-lattrubut",
-"du nombre celle du nombre",
-"du nombre"
-],
-[
-"verbes-les-3-groupes",
-"peuvent êtres classés",
-"peuvent être classés"
-],
-[
-"verbes-les-3-groupes",
-"tressalllir",
-"tressaillir"
-],
-[
-"3-1-51-si-conjonction",
-"et que cela vous fait plaisir",
-"et que cela vous fasse plaisir"
-],
-[
-"3-1-51-si-conjonction",
-"subordonnées interrogative indirecte",
-"subordonnées interrogatives indirectes"
-],
-[
-"3-1-38-mieux",
-"on fait précéder l'adjectif de l'adverbe plus",
-"on fait précéder l'adverbe de l'adverbe plus"
-],
-[
-"1-1-14-la-conjugaison",
-"aux présent de",
-"aux présents de"
-],
-[
-"accord-de-dit-cru-du-pu-su",
-"ces choses là",
-"ces choses-là"
-],
-[
-"5-4-01-les-accents",
-"Les accents sur le e change la",
-"Les accents sur le e changent la"
-],
-[
-"4-2-08-de-suivi-dun-nom-au-singulier-ou-au-pluriel",
-"Un carte de",
-"Une carte de"
-],
-[
-"pluriel-des-adjectifs",
-"\"Banal\" à une forme",
-"\"Banal\" a une forme"
-],
-[
-"pluriel-des-adjectifs",
-"four banaux, moulin banaux",
-"fours banaux, moulins banaux"
-],
-[
-"1-3-01-les-fonctions",
-"leurs petits enfants est",
-"leurs petits-enfants est"
-],
-[
-"groupe-pronominal",
-"les pronom interrogatifs",
-"les pronoms interrogatifs"
-],
-[
-"ordre-des-pronoms-personnels",
-"pronom personnell complément",
-"pronom personnel complément"
-],
-[
-"3-1-22-des-de",
-"contituent",
-"constituent"
-],
-[
-"emploi-du-plus-que-parfait-du-subjonctif",
-"repidement",
-"rapidement"
-],
-[
-"subjonctif-apres-certains-verbes",
-"viennens",
-"viennes"
-],
-[
-"liste-des-verbes-du-2-groupe",
-"refléchir",
-"réfléchir"
-],
-[
-"liste-des-verbes-du-2-groupe",
-"vrombrir",
-"vrombir"
-],
-[
-"groupe-verbal",
-"adjectivall",
-"adjectival"
-],
-[
-"verbes-defectifs-principaux",
-"L'intru a",
-"L'intrus a"
-],
-[
-"principales-prepositions-et-locutions-prepositives",
-"enface de",
-"en face de"
-],
-[
-"principales-prepositions-et-locutions-prepositives",
-"en A!gérie",
-"en Algérie"
-],
-[
-"principales-prepositions-et-locutions-prepositives",
-"aurour de",
-"autour de"
-],
-[
-"principales-prepositions-et-locutions-prepositives",
-"donne le livre à Rerre",
-"donne le livre à Pierre"
-],
-[
-"liste-de-noms-composes-courants",
-"abat-jourxxx",
-"abat-jour"
-],
-[
-"verbe-aller",
-"tuallais",
-"tu allais"
-],
-[
-"verbe-aller",
-"tuiras",
-"tu iras"
-],
-[
-"1-2-01-la-phrase",
-"àgauche",
-"à gauche"
-],
-[
-"1-2-01-la-phrase",
-"àdroite",
-"à droite"
-],
-[
-"temps-de-l-indicatif-notions-de-base",
-"degrés centigrade.",
-"degrés centigrades."
-],
-[
-"principales-valeurs-du-present-de-l-indicatif",
-"degrés centigrade.",
-"degrés centigrades."
-],
-[
-"adjectifs-demonstratifs",
-"aspiré(ce",
-"aspiré (ce"
-],
-[
-"expletif",
-"Les pronom personnels",
-"Les pronoms personnels"
-],
-[
-"expletif",
-"certaines subordonnée de",
-"certaines subordonnées de"
-],
-[
-"verbes-les-3-groupes",
-"au gérondif est: pâlissant",
-"au gérondif est : en pâlissant"
-],
-[
-"accord-de-l-adjectif-possessif",
-"ré ciprocité ,",
-"réciprocité,"
-],
-[
-"verbes-defectifs-principaux",
-"Eclore",
-"Éclore"
-],
-[
-"verbe-clore",
-"Eclore",
-"Éclore"
-],
-[
-"5-2-01-la-majuscule-dans-les-noms-propres",
-"Thallys",
-"Thalys"
-],
-[
-"verbes-defectifs-principaux",
-"langue littérair.",
-"langue littéraire."
-],
-[
-"conjugaison-du-subjonctif-passe",
-"que je sois allé</td>",
-"que je sois allé(e)</td>"
-],
-[
-"verbe-rendre",
-"<td><p class=\"center\"><strong>Futur simple</strong></p></td> <td><p class=\"center\"><strong>Futur antérieur</strong></p></td> </tr> <tr> <td>je rendis<br/> tu rendis<br/> il rendit<br/> nous rendîmes<br/> vous rendîtes<br/> ils rendirent</td>",
-"<td><p class=\"center\"><strong>Futur simple</strong></p></td> <td><p class=\"center\"><strong>Futur antérieur</strong></p></td> </tr> <tr> <td>je rendrai<br/> tu rendras<br/> il rendra<br/> nous rendrons<br/> vous rendrez<br/> ils rendront</td>"
-],
-[
-"verbe-rendre",
-"<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je rendis<br/> tu rendis<br/> il rendit<br/> nous rendîmes<br/> vous rendîtes<br/> ils rendirent</td> <td>j'avais rendu<br/> tu avais rendu<br/> il avait rendu<br/> nous avions rendu<br/> vous aviez rendu<br/> ils avaient rendu</td>",
-"<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je rendis<br/> tu rendis<br/> il rendit<br/> nous rendîmes<br/> vous rendîtes<br/> ils rendirent</td> <td>j'eus rendu<br/> tu eus rendu<br/> il eut rendu<br/> nous eûmes rendu<br/> vous eûtes rendu<br/> ils eurent rendu</td>"
-],
-[
-"verbe-prendre",
-"<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je pris<br/> tu pris<br/> il prit<br/> nous prîmes<br/> vous prîtes<br/> ils prirent</td> <td>j'avais pris<br/> tu avais pris<br/> il avait pris<br/> nous avions pris<br/> vous aviez pris<br/> ils avaient pris</td>",
-"<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je pris<br/> tu pris<br/> il prit<br/> nous prîmes<br/> vous prîtes<br/> ils prirent</td> <td>j'eus pris<br/> tu eus pris<br/> il eut pris<br/> nous eûmes pris<br/> vous eûtes pris<br/> ils eurent pris</td>"
-],
-[
-"verbe-confire",
-"<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je confis<br/> tu confis<br/> il confit<br/> nous confîmes<br/> vous confîtes<br/> ils confirent</td> <td>j'ai confit<br/> tu as confit<br/> il a confit<br/> nous avons confit<br/> vous avez confit<br/> ils ont confit</td>",
-"<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je confis<br/> tu confis<br/> il confit<br/> nous confîmes<br/> vous confîtes<br/> ils confirent</td> <td>j'eus confit<br/> tu eus confit<br/> il eut confit<br/> nous eûmes confit<br/> vous eûtes confit<br/> ils eurent confit</td>"
-],
-[
-"verbe-courir",
-"<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je courus<br/> tu courus<br/> il courut<br/> nous courûmes<br/> vous courûtes<br/> ils coururent</td> <td>j'aurai couru<br/> tu auras couru<br/> il aura couru<br/> nous aurons couru<br/> vous aurez couru<br/> ils auront couru</td>",
-"<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je courus<br/> tu courus<br/> il courut<br/> nous courûmes<br/> vous courûtes<br/> ils coururent</td> <td>j'eus couru<br/> tu eus couru<br/> il eut couru<br/> nous eûmes couru<br/> vous eûtes couru<br/> ils eurent couru</td>"
-],
-[
-"verbe-paraitre",
-"<td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td>je paraissais<br/> tu paraissais<br/> il paraissait<br/> nous paraissions<br/> vous paraissiez<br/> ils paraissaient</td> <td>j'ai paru<br/> tu as paru<br/> il a paru<br/> nous avons paru<br/> vous avez paru<br/> ils ont paru</td>",
-"<td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td>je paraissais<br/> tu paraissais<br/> il paraissait<br/> nous paraissions<br/> vous paraissiez<br/> ils paraissaient</td> <td>j'avais paru<br/> tu avais paru<br/> il avait paru<br/> nous avions paru<br/> vous aviez paru<br/> ils avaient paru</td>"
-],
-[
-"verbe-traire",
-"<td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td></td> <td>que j' aie trait<br/> que tu aies trait<br/> qu' il ait trait<br/> que nous ayons trait<br/> que vous ayez trait<br/> qu' ils aient trait</td>",
-"<td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td></td> <td>que j' eusse trait<br/> que tu eusses trait<br/> qu' il eût trait<br/> que nous eussions trait<br/> que vous eussiez trait<br/> qu' ils eussent trait</td>"
-],
-[
-"verbe-frire",
-"<td><p class=\"center\"><strong>Passé simple</strong></p></td> <td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je frirai<br/> tu friras<br/> il frira<br/> -<br/> -<br/> -</td>",
-"<td><p class=\"center\"><strong>Passé simple</strong></p></td> <td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>-<br/> -<br/> -<br/> -<br/> -<br/> -</td>"
-],
-[
-"verbe-frire",
-"<td><p class=\"center\"><strong>Imparfait</strong></p></td> <td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td>je frisais<br/> tu frisais<br/> il frisait<br/> -<br/> -<br/> -</td>",
-"<td><p class=\"center\"><strong>Imparfait</strong></p></td> <td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td>-<br/> -<br/> -<br/> -<br/> -<br/> -</td>"
-],
-[
-"verbe-clore",
-"<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>rendant</td>",
-"<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>closant</td>"
-],
-[
-"verbe-clore",
-"<td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>closant</td> <td>rendu<br/> ayant rendu</td>",
-"<td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>closant</td> <td>clos<br/> close<br/> clos<br/> closes<span class=\"pb\"></span> ayant clos</td>"
-],
-[
-"verbe-frire",
-"<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>frisant</td>",
-"<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>-</td>"
-],
-[
-"verbe-frire",
-"<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>en frisant</td>",
-"<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>-</td>"
-],
-[
-"verbe-pleuvoir",
-"<td><p class=\"center\"><strong> Passé 2<sup>e</sup> forme</strong></p></td> </tr> <tr> <td></td> <td></td>",
-"<td><p class=\"center\"><strong> Passé 2<sup>e</sup> forme</strong></p></td> </tr> <tr> <td></td> <td>-<br/> -<br/> il eût plu<br/> -<br/> -<br/> -</td>"
-],
-[
-"4-2-38-tout",
-"prévenus. I<br/> l leur",
-"prévenus.<br/> Il leur"
-],
-[
-"6-3-02-la-formation-du-feminin",
-"-torat,<span class=\"pb\"></span> le féminin. un",
-"-torat.<span class=\"pb\"></span> un"
-]
-],
-"titel": [
-[
-"Accord du participe passé-1.htm ",
-""
-],
-[
-"Accord du verbe-1.htm ",
-""
-],
-[
-"Conjugaison-Present-du-conditionnel-et-futur-simple de l-indicatif-1.htm ",
-""
-],
-[
-"Conjugaison-Present-du-conditionnel-et-futur-simple de l-indicatif-2.htm ",
-""
-],
-[
-"Conjugaison-Present-du-conditionnel-et-futur-simple de l-indicatif-3.htm ",
-""
-],
-[
-"I.26 I.26-Pronoms",
-"I.26"
-],
-[
-"I.29 I.29-Pronoms",
-"I.29"
-],
-[
-"Vocabulaire-Le cri des animaux.htm ",
-""
-],
-[
-"Vocabulaire-noms collectifs-1.htm ",
-""
-],
-[
-"Linda Lemay",
-"Lynda Lemay"
-],
-[
-"ou répondre aux",
-"ou répondez aux"
-],
-[
-"à l'indicatif ou en subjonctif",
-"à l'indicatif ou au subjonctif"
-],
-[
-"Quizz",
-"Quiz"
-],
-[
-"Subordonné sujet",
-"Subordonnée sujet"
-],
-[
-"groupe nominal à la place d'une subordonnée relative",
-"groupe nominal à la place d'une subordonnée conjonctive"
-],
-[
-"«û ou par «a»",
-"« à » ou par « a »"
-],
-[
-"mit einer Nominalgruppe statt eines Relativsatzes",
-"mit einer Nominalgruppe statt eines Konjunktionalsatzes"
-],
-[
-"„la ou le“ oder „un ou une“",
-"„la oder le“ bzw. „un oder une“"
-],
-[
-"„la, le ou l'“ oder „un ou une“",
-"„la, le oder l'“ bzw. „un oder une“"
-],
-[
-"Gleiche die Verben im subjonctif an",
-"Setze die Verben in den subjonctif"
-]
-]
+ "uebungen": [
+  [
+   "accordez-le-participe-passe-1",
+   null,
+   "ma classe tel que",
+   "ma classe telle que"
+  ],
+  [
+   "pp-1",
+   null,
+   "ma classe tel que",
+   "ma classe telle que"
+  ],
+  [
+   "exopp1",
+   null,
+   "ma classe tel que",
+   "ma classe telle que"
+  ],
+  [
+   "accordez-le-participe-passe-2",
+   3,
+   "donnée",
+   "donné/donnée"
+  ],
+  [
+   "pp-2",
+   3,
+   "donnée",
+   "donné/donnée"
+  ],
+  [
+   "adjectifs-possessifs-3",
+   1,
+   "ma",
+   "ses"
+  ],
+  [
+   "adjectifs-possessifs-3",
+   null,
+   "je couvrais de baiser",
+   "je couvrais de baisers"
+  ],
+  [
+   "adjectifs-possessifs-1",
+   null,
+   "Nons avons",
+   "Nous avons"
+  ],
+  [
+   "adjectifs-possessifs-2",
+   null,
+   "responabilités",
+   "responsabilités"
+  ],
+  [
+   "adjectifs-feminin-1",
+   null,
+   "par endroit.",
+   "par endroits."
+  ],
+  [
+   "adjectifs-feminin-3",
+   null,
+   "vous redonner des couleurs",
+   "va vous redonner des couleurs"
+  ],
+  [
+   "adverbes-1",
+   3,
+   "confidemment",
+   "confidemment/confidentiellement"
+  ],
+  [
+   "adverbes-4",
+   null,
+   "se dit-t-il",
+   "se dit-il"
+  ],
+  [
+   "adverbes-4",
+   null,
+   "et vidée entière",
+   "et vidé entière"
+  ],
+  [
+   "adverbes-4",
+   null,
+   "masque Hittite",
+   "masque hittite"
+  ],
+  [
+   "articles-5",
+   null,
+   "En la circonstances",
+   "En la circonstance"
+  ],
+  [
+   "articles-6",
+   null,
+   "voiles d'or jetées",
+   "voiles d'or jetés"
+  ],
+  [
+   "articles-8",
+   null,
+   "l']] ombre d'un soucis",
+   "l']] ombre d'un souci"
+  ],
+  [
+   "completez-le-texte-ects",
+   null,
+   "qu’elle qu’en soit",
+   "quelle qu’en soit"
+  ],
+  [
+   "completez-le-texte-ects-menu",
+   null,
+   "qu’elle qu’en soit",
+   "quelle qu’en soit"
+  ],
+  [
+   "concordance-2",
+   5,
+   "étais parti",
+   "étais parti/étais partie"
+  ],
+  [
+   "concordance-2",
+   3,
+   "serions arrivés",
+   "serions arrivés/serions arrivées"
+  ],
+  [
+   "concordance-2",
+   8,
+   "aurait complètement brûlé",
+   "aurait complètement brûlé/aurait brûlé complètement"
+  ],
+  [
+   "concordance-3",
+   null,
+   "]] commencé plus tôt.3",
+   "]] commencer plus tôt.3"
+  ],
+  [
+   "concordance-3",
+   null,
+   "lotterie",
+   "loterie"
+  ],
+  [
+   "conditionnel-1",
+   null,
+   "que vous là (ÊTRE) [[seriez]] à",
+   "que vous (ÊTRE) [[seriez]] là à"
+  ],
+  [
+   "conditionnel-1",
+   null,
+   "dégats",
+   "dégâts"
+  ],
+  [
+   "conditionnel-1",
+   1,
+   "auraient préféré",
+   "auraient préféré/préféreraient/préfèreraient"
+  ],
+  [
+   "conditionnel-2",
+   null,
+   "réprésentait",
+   "représentait"
+  ],
+  [
+   "conjugaison-imparfait-3",
+   null,
+   "je (avoir)",
+   "j’(avoir)"
+  ],
+  [
+   "imparfait-conjugaison-4",
+   null,
+   "je (avoir)",
+   "j’(avoir)"
+  ],
+  [
+   "conjugaison-imparfait-3",
+   null,
+   "Les français",
+   "Les Français"
+  ],
+  [
+   "imparfait-conjugaison-4",
+   null,
+   "Les français",
+   "Les Français"
+  ],
+  [
+   "conjugaison-present-indicatif-6",
+   null,
+   "(investit)",
+   "(investir)"
+  ],
+  [
+   "conjugaison-present-indicatif-mix-1",
+   null,
+   "Elles (passer) ",
+   "Elles (passer - futur simple) "
+  ],
+  [
+   "conjugaison-present-indicatif-mix-1",
+   null,
+   "elle (se trahir)",
+   "elles (se trahir)"
+  ],
+  [
+   "conjugaison-present-indicatif-mix-1",
+   null,
+   "on se (demande si elles (sont folles",
+   "on se demande si elles sont folles"
+  ],
+  [
+   "conjugaison-present-futur-imperatif-1",
+   20,
+   "compléterai/complèterons",
+   "compléterai/complèterai"
+  ],
+  [
+   "conjugaison-present-futur-imperatif-1",
+   38,
+   "célébrerai",
+   "célébrerai/célèbrerai"
+  ],
+  [
+   "conjugaison-present-futur-imperatif-1",
+   39,
+   "célébrerons",
+   "célébrerons/célèbrerons"
+  ],
+  [
+   "conjugaison-futur-3",
+   3,
+   "serons",
+   "seront"
+  ],
+  [
+   "conjugaison-futur-5",
+   null,
+   "(ÊTRE) [[seront]] ne pas de retour",
+   "(ne pas ÊTRE) [[ne seront pas]] de retour"
+  ],
+  [
+   "conjugaison-futur-5",
+   null,
+   "jespère",
+   "j'espère"
+  ],
+  [
+   "conjugaison-futur-6",
+   null,
+   "forêt Cévennol",
+   "forêt cévenole"
+  ],
+  [
+   "conjugaison-futur-7",
+   1,
+   "seront terminés",
+   "auront été terminés/seront terminés"
+  ],
+  [
+   "conjugaison-futur-anterieur-2",
+   4,
+   "seront arrivés",
+   "serez arrivés"
+  ],
+  [
+   "conjugaison-futur-anterieur-2",
+   11,
+   "auront mangé",
+   "aurons mangé"
+  ],
+  [
+   "conjugaison-futur-anterieur-2",
+   5,
+   "me serai levé",
+   "me serai levé/me serai levée"
+  ],
+  [
+   "futur-simple-futur-anterieur-1",
+   7,
+   "auront collaboré",
+   "auront collaboré/aura collaboré"
+  ],
+  [
+   "conjugaison-repetition-1",
+   5,
+   "plains",
+   "te plains"
+  ],
+  [
+   "conjugaison-repetition-1",
+   null,
+   "ont (peindre, indicatif présent)",
+   "ont (peindre, participe passé)"
+  ],
+  [
+   "conjugaison-repetition-2",
+   6,
+   "vaincs",
+   "me vaincs"
+  ],
+  [
+   "conjugaison-repetition-2",
+   null,
+   "[[vends]] la peau de l‘ours",
+   "[[vends]] pas la peau de l‘ours"
+  ],
+  [
+   "determinants-1",
+   null,
+   "(centre, cendres)",
+   "(cendre, cendres)"
+  ],
+  [
+   "determinants-2",
+   null,
+   "six cent hommes",
+   "six cents hommes"
+  ],
+  [
+   "grammaire-ii-11",
+   8,
+   "répondit",
+   "répondis"
+  ],
+  [
+   "grammaire-ii-11-aide",
+   8,
+   "répondit",
+   "répondis"
+  ],
+  [
+   "grammaire-ii-11",
+   null,
+   "(relâche)",
+   "(relâcher)"
+  ],
+  [
+   "grammaire-ii-11-aide",
+   null,
+   "(relâche)",
+   "(relâcher)"
+  ],
+  [
+   "grammaire-ii-12",
+   null,
+   "(voire)",
+   "(voir)"
+  ],
+  [
+   "grammaire-ii-12-aide",
+   null,
+   "(voire)",
+   "(voir)"
+  ],
+  [
+   "grammaire-ii-12",
+   null,
+   "(fais)",
+   "(faire)"
+  ],
+  [
+   "grammaire-ii-12-aide",
+   null,
+   "(fais)",
+   "(faire)"
+  ],
+  [
+   "grammaire-ii-13",
+   null,
+   "ria Rire 1",
+   "rit Rire 3"
+  ],
+  [
+   "grammaire-ii-13-aide",
+   null,
+   "ria Rire 1",
+   "rit Rire 3"
+  ],
+  [
+   "grammaire-ii-13",
+   null,
+   "Réjouir 3",
+   "Réjouir 2"
+  ],
+  [
+   "grammaire-ii-13-aide",
+   null,
+   "Réjouir 3",
+   "Réjouir 2"
+  ],
+  [
+   "grammaire-ii-15",
+   4,
+   "fonça",
+   "foncèrent"
+  ],
+  [
+   "grammaire-ii-15-aide",
+   4,
+   "fonça",
+   "foncèrent"
+  ],
+  [
+   "grammaire-ii-15",
+   null,
+   "Un ruisseau [[sortit]]",
+   "Un ruisseau (sortir, 3) [[sortit]]"
+  ],
+  [
+   "grammaire-ii-15-aide",
+   null,
+   "Un ruisseau [[sortit]]",
+   "Un ruisseau (sortir, 3) [[sortit]]"
+  ],
+  [
+   "grammaire-ii-14",
+   null,
+   "Cacique [[sauta]]",
+   "Cacique (sauter) [[sauta]]"
+  ],
+  [
+   "grammaire-ii-14-aide",
+   null,
+   "Cacique [[sauta]]",
+   "Cacique (sauter) [[sauta]]"
+  ],
+  [
+   "grammaire-ii-16",
+   3,
+   "comme-ci, comme-ça",
+   "comme ci comme ça/comme ci, comme ça"
+  ],
+  [
+   "pronoms-demonstratifs-3",
+   3,
+   "comme-ci, comme-ça",
+   "comme ci comme ça/comme ci, comme ça"
+  ],
+  [
+   "grammaire-ii-18",
+   7,
+   "interrogatif/relatif",
+   "interrogatif"
+  ],
+  [
+   "grammaire-ii-20",
+   null,
+   "téléfim",
+   "téléfilm"
+  ],
+  [
+   "pronoms-indefinis-1",
+   null,
+   "téléfim",
+   "téléfilm"
+  ],
+  [
+   "pronoms-indefinis-1-aide",
+   null,
+   "téléfim",
+   "téléfilm"
+  ],
+  [
+   "grammaire-ii-21",
+   7,
+   "autrui/relatif",
+   "autrui"
+  ],
+  [
+   "grammaire-ii-21",
+   9,
+   "aucune",
+   "aucune/nulle"
+  ],
+  [
+   "grammaire-ii-21",
+   null,
+   "à [[nulle]] pareille",
+   "à [[nulle]] autre pareille"
+  ],
+  [
+   "pronoms-indefinis-5",
+   null,
+   "à [[nulle]] pareille",
+   "à [[nulle]] autre pareille"
+  ],
+  [
+   "pronoms-indefinis-5-aide",
+   null,
+   "à [[nulle]] pareille",
+   "à [[nulle]] autre pareille"
+  ],
+  [
+   "grammaire-ii-22",
+   8,
+   "avec lesquelles",
+   "avec lesquelles/avec qui"
+  ],
+  [
+   "pronoms-11",
+   8,
+   "avec lesquelles",
+   "avec lesquelles/avec qui"
+  ],
+  [
+   "grammaire-ii-24",
+   null,
+   "(améliorer) s’[[amélioreraient/seraient améliorées]]",
+   "(améliorer) [[s’amélioreraient/seraient améliorées]]"
+  ],
+  [
+   "grammaire-ii-24-aide",
+   null,
+   "(améliorer) s’[[amélioreraient/seraient améliorées]]",
+   "(améliorer) [[s’amélioreraient/seraient améliorées]]"
+  ],
+  [
+   "grammaire-ii-24",
+   null,
+   "Quand bien même, il",
+   "Quand bien même il"
+  ],
+  [
+   "grammaire-ii-24-aide",
+   null,
+   "Quand bien même, il",
+   "Quand bien même il"
+  ],
+  [
+   "grammaire-ii-24",
+   11,
+   "sauriez",
+   "sauriez/saviez"
+  ],
+  [
+   "grammaire-ii-24-aide",
+   11,
+   "sauriez",
+   "sauriez/saviez"
+  ],
+  [
+   "grammaire-ii-24-aide",
+   null,
+   "]] / par nous",
+   "]] par nous"
+  ],
+  [
+   "grammaire-ii-25",
+   8,
+   "ailleurs",
+   "ailleurs/autre part"
+  ],
+  [
+   "grammaire-ii-25-aide",
+   8,
+   "ailleurs",
+   "ailleurs/autre part"
+  ],
+  [
+   "pronoms-indefinis-4",
+   8,
+   "ailleurs",
+   "ailleurs/autre part"
+  ],
+  [
+   "pronoms-indefinis-4-aide",
+   8,
+   "ailleurs",
+   "ailleurs/autre part"
+  ],
+  [
+   "grammaire-ii-25",
+   10,
+   "n'importe où",
+   "n'importe où/partout"
+  ],
+  [
+   "grammaire-ii-25-aide",
+   10,
+   "n'importe où",
+   "n'importe où/partout"
+  ],
+  [
+   "pronoms-indefinis-4",
+   10,
+   "n'importe où",
+   "n'importe où/partout"
+  ],
+  [
+   "pronoms-indefinis-4-aide",
+   10,
+   "n'importe où",
+   "n'importe où/partout"
+  ],
+  [
+   "grammaire-ii-26",
+   8,
+   "jusqu'à/aussi longtemps qu'",
+   "jusqu'à"
+  ],
+  [
+   "grammaire-ii-26-aide",
+   8,
+   "jusqu'à/aussi longtemps qu'",
+   "jusqu'à"
+  ],
+  [
+   "grammaire-ii-28",
+   14,
+   "avons lu",
+   "avez lu"
+  ],
+  [
+   "grammaire-ii-28",
+   13,
+   "êtes parvenu/êtes parvenues/êtes parvenus",
+   "êtes parvenu/êtes parvenue/êtes parvenues/êtes parvenus"
+  ],
+  [
+   "grammaire-ii-28b",
+   13,
+   "êtes parvenu/êtes parvenues/êtes parvenus",
+   "êtes parvenu/êtes parvenue/êtes parvenues/êtes parvenus"
+  ],
+  [
+   "grammaire-ii-28b-aide",
+   13,
+   "êtes parvenu/êtes parvenues/êtes parvenus",
+   "êtes parvenu/êtes parvenue/êtes parvenues/êtes parvenus"
+  ],
+  [
+   "grammaire-ii-29",
+   null,
+   "pommes de pins",
+   "pommes de pin"
+  ],
+  [
+   "grammaire-ii-29-aide",
+   null,
+   "pommes de pins",
+   "pommes de pin"
+  ],
+  [
+   "grammaire-ii-30",
+   8,
+   "présentent",
+   "présentent/aient présenté"
+  ],
+  [
+   "grammaire-ii-30-aide",
+   8,
+   "présentent",
+   "présentent/aient présenté"
+  ],
+  [
+   "subjonctif-1",
+   8,
+   "présentent",
+   "présentent/aient présenté"
+  ],
+  [
+   "grammaire-ii-32",
+   null,
+   "Comme disait Baudelaire",
+   "Comme disait Musset"
+  ],
+  [
+   "grammaire-ii-32-aide",
+   null,
+   "Comme disait Baudelaire",
+   "Comme disait Musset"
+  ],
+  [
+   "subjonctif-3",
+   null,
+   "Comme disait Baudelaire",
+   "Comme disait Musset"
+  ],
+  [
+   "grammaire-ii-32",
+   null,
+   "qu'il y (AVOIR)",
+   "qu'on (AVOIR)"
+  ],
+  [
+   "grammaire-ii-32-aide",
+   null,
+   "qu'il y (AVOIR)",
+   "qu'on (AVOIR)"
+  ],
+  [
+   "subjonctif-3",
+   null,
+   "qu'il y (AVOIR)",
+   "qu'on (AVOIR)"
+  ],
+  [
+   "grammaire-ii-32",
+   null,
+   "en cas d'un mauvais",
+   "en cas de mauvais"
+  ],
+  [
+   "grammaire-ii-32-aide",
+   null,
+   "en cas d'un mauvais",
+   "en cas de mauvais"
+  ],
+  [
+   "subjonctif-3",
+   null,
+   "en cas d'un mauvais",
+   "en cas de mauvais"
+  ],
+  [
+   "grammaire-ii-34",
+   15,
+   "soyez obligé",
+   "soyez obligé/soyez obligée/soyez obligés/soyez obligées"
+  ],
+  [
+   "grammaire-ii-34-aide",
+   15,
+   "soyez obligé",
+   "soyez obligé/soyez obligée/soyez obligés/soyez obligées"
+  ],
+  [
+   "subjonctif-indicatif-1",
+   15,
+   "soyez obligé",
+   "soyez obligé/soyez obligée/soyez obligés/soyez obligées"
+  ],
+  [
+   "grammaire-ii-35",
+   null,
+   "j'(aime)",
+   "j'(aimer)"
+  ],
+  [
+   "grammaire-ii-35-aide",
+   null,
+   "j'(aime)",
+   "j'(aimer)"
+  ],
+  [
+   "subjonctif-indicatif-2",
+   null,
+   "j'(aime)",
+   "j'(aimer)"
+  ],
+  [
+   "grammaire-ii-36",
+   null,
+   "Faut-il que (aller)",
+   "Faut-il que j'(aller)"
+  ],
+  [
+   "grammaire-ii-36-aide",
+   null,
+   "Faut-il que (aller)",
+   "Faut-il que j'(aller)"
+  ],
+  [
+   "subjonctif-indicatif-3",
+   null,
+   "Faut-il que (aller)",
+   "Faut-il que j'(aller)"
+  ],
+  [
+   "grammaire-ii-36",
+   null,
+   "Je déteste qu'on (interrompre)",
+   "Je déteste qu'on m'(interrompre)"
+  ],
+  [
+   "grammaire-ii-36-aide",
+   null,
+   "Je déteste qu'on (interrompre)",
+   "Je déteste qu'on m'(interrompre)"
+  ],
+  [
+   "subjonctif-indicatif-3",
+   null,
+   "Je déteste qu'on (interrompre)",
+   "Je déteste qu'on m'(interrompre)"
+  ],
+  [
+   "grammaire-ii-36",
+   6,
+   "est/déjà à",
+   "est"
+  ],
+  [
+   "grammaire-ii-36-aide",
+   6,
+   "est/déjà à",
+   "est"
+  ],
+  [
+   "subjonctif-indicatif-3",
+   16,
+   "soit",
+   "sois"
+  ],
+  [
+   "grammaire-ii-5-aide",
+   12,
+   "recousut",
+   "recousit"
+  ],
+  [
+   "grammaire-ii-8",
+   null,
+   "nous [[trinquâmes]]",
+   "nous (trinquer) [[trinquâmes]]"
+  ],
+  [
+   "grammaire-ii-8-aide",
+   null,
+   "nous [[trinquâmes]]",
+   "nous (trinquer) [[trinquâmes]]"
+  ],
+  [
+   "grammaire-ii-8",
+   null,
+   "la [[complimenta]]",
+   "la (complimenter) [[complimenta]]"
+  ],
+  [
+   "grammaire-ii-8-aide",
+   null,
+   "la [[complimenta]]",
+   "la (complimenter) [[complimenta]]"
+  ],
+  [
+   "i-1",
+   null,
+   "commencent [[à]]",
+   "commence [[à]]"
+  ],
+  [
+   "i-7",
+   2,
+   "finals",
+   "finals/finaux"
+  ],
+  [
+   "i-7",
+   5,
+   "banals",
+   "banaux"
+  ],
+  [
+   "i-7",
+   null,
+   "un moulin ---",
+   "un moulin banal ---"
+  ],
+  [
+   "i-9-adjectif-possessif",
+   null,
+   "femme femme",
+   "femme"
+  ],
+  [
+   "i-9-adjectif-possessif-2",
+   null,
+   "femme femme",
+   "femme"
+  ],
+  [
+   "i-13-mettez-a-la-forme-negative",
+   8,
+   "Nous ne lisons ni romans ni livres",
+   "Nous ne lisons ni romans ni livres d'histoire/Nous ne lisons ni romans ni livres"
+  ],
+  [
+   "i-13-mettez-a-la-forme-negative-corr",
+   8,
+   "Nous ne lisons ni romans ni livres",
+   "Nous ne lisons ni romans ni livres d'histoire/Nous ne lisons ni romans ni livres"
+  ],
+  [
+   "i-16-ajoutez-le-terme-qui-manque",
+   null,
+   "nous nous sommes fixés quelques",
+   "nous nous sommes fixé quelques"
+  ],
+  [
+   "i-25-terminez-les-phrases",
+   3,
+   "j‘ai été bien déçu",
+   "j‘ai été bien déçu/j‘ai été bien déçue"
+  ],
+  [
+   "i-25-terminez-les-phrases",
+   4,
+   "nous nous sommes bien amusés",
+   "nous nous sommes bien amusés/nous nous sommes bien amusées"
+  ],
+  [
+   "i-30-mettez-chaque-ou-chacun",
+   null,
+   "chose sa place",
+   "chose à sa place"
+  ],
+  [
+   "i-31-repondez-aux-questions",
+   8,
+   "ce train en arrive",
+   "ce train en arrive/il en arrive"
+  ],
+  [
+   "i-31-repondez-aux-questions",
+   9,
+   "ce train n‘en arrive pas",
+   "ce train n‘en arrive pas/il n‘en arrive pas"
+  ],
+  [
+   "i-31-repondez-aux-questions",
+   14,
+   "Ce train en arrive-t-il",
+   "Ce train en arrive-t-il/En arrive-t-il"
+  ],
+  [
+   "i-31-repondez-aux-questions",
+   null,
+   "(servez vous de l'inversion !! ()",
+   "(servez-vous de l'inversion !)"
+  ],
+  [
+   "i-38-mettez-a-la-forme-negative-affirmative",
+   8,
+   "Enferme-toi/Assois-toi",
+   "Enferme-toi"
+  ],
+  [
+   "i-5",
+   null,
+   "1 mars",
+   "1er mars"
+  ],
+  [
+   "infinitif-passe-1",
+   0,
+   "Je suis désolée de ne pas avoir réussi ma mayonnaise",
+   "Je suis désolée de ne pas avoir réussi ma mayonnaise/Je suis désolée de n'avoir pas réussi ma mayonnaise"
+  ],
+  [
+   "infinitif-passe-1",
+   1,
+   "Elle est très déçue de n'avoir pas été sélectionnée",
+   "Elle est très déçue de n'avoir pas été sélectionnée/Elle est très déçue de ne pas avoir été sélectionnée"
+  ],
+  [
+   "infinitif-passe-1",
+   8,
+   "Il est horriblement vexé de n'avoir pas été invité",
+   "Il est horriblement vexé de n'avoir pas été invité/Il est horriblement vexé de ne pas avoir été invité"
+  ],
+  [
+   "meme-1",
+   null,
+   "Ies [[",
+   "les [["
+  ],
+  [
+   "passe-compose-imparfait-1",
+   null,
+   "mes week-end ",
+   "mes week-ends "
+  ],
+  [
+   "passe-compose-imparfait-1",
+   null,
+   "avant hier",
+   "avant-hier"
+  ],
+  [
+   "passe-compose-imparfait-3",
+   2,
+   "a appellé",
+   "a appelé"
+  ],
+  [
+   "passe-compose-imparfait-3",
+   13,
+   "montait",
+   "montait/a monté"
+  ],
+  [
+   "passe-compose-imparfait-4",
+   null,
+   "conte de fée ",
+   "conte de fées "
+  ],
+  [
+   "pluriel-12",
+   null,
+   "ils n’avait plus",
+   "ils n’avaient plus"
+  ],
+  [
+   "pluriel-9",
+   18,
+   "aulx",
+   "aulx/ails"
+  ],
+  [
+   "pluriel-adjectifs-1",
+   null,
+   "Ce sont ma principale",
+   "C’est ma principale"
+  ],
+  [
+   "prepositions-1",
+   null,
+   "faute [[de]] ne pas avoir été évaluée",
+   "faute [[d']]avoir été évaluée"
+  ],
+  [
+   "pronoms-2",
+   0,
+   "nous",
+   "nous/moi"
+  ],
+  [
+   "pronoms-2",
+   3,
+   "eux/lui",
+   "eux/lui/elle/elles"
+  ],
+  [
+   "pronoms-demonstratifs-2",
+   4,
+   "ça/ceci",
+   "ça/cela/ceci"
+  ],
+  [
+   "pronoms-relatifs-4",
+   null,
+   "prèfère",
+   "préfère"
+  ],
+  [
+   "pronoms-relatifs-5",
+   null,
+   "tu te rappelles des sandwichs",
+   "tu te rappelles les sandwichs"
+  ],
+  [
+   "pronoms-relatifs-7",
+   null,
+   "à London",
+   "à Londres"
+  ],
+  [
+   "remplacement-nom-par-verbe-au-subjonctif-1",
+   0,
+   "Je suis heureux qu'il parte/Je suis heureux qu'elle parte",
+   "Je suis heureux qu'il parte/Je suis heureux qu'elle parte/Je suis heureux qu'il soit parti/Je suis heureux qu'elle soit partie"
+  ],
+  [
+   "remplacement-nom-par-verbe-au-subjonctif-1",
+   2,
+   "J'ai peur qu'il fasse mauvais temps",
+   "J'ai peur qu'il fasse mauvais temps/J'ai peur qu'il ne fasse mauvais temps/J'ai peur qu'il fasse mauvais/J'ai peur qu'il ne fasse mauvais"
+  ],
+  [
+   "remplacement-nom-par-verbe-au-subjonctif-1",
+   4,
+   "Je suis surpris que le temps soit beau",
+   "Je suis surpris que le temps soit beau/Je suis surpris qu'il fasse beau"
+  ],
+  [
+   "subjonctif-11",
+   null,
+   "nous (parler) de cette",
+   "nous (parler) [[parlions]] de cette"
+  ],
+  [
+   "subjonctif-16",
+   null,
+   "que tu (pouvoir) te",
+   "que tu (pouvoir) [[puisses]] te"
+  ],
+  [
+   "subjonctif-passe-2",
+   null,
+   "qu'elle (être) son",
+   "qu'elle (être) [[ait été]] son"
+  ],
+  [
+   "subjonctif-13",
+   null,
+   "Bien qu'il faudrait",
+   "Bien qu'il faille"
+  ],
+  [
+   "subjonctif-14",
+   2,
+   "s'implifie",
+   "simplifie"
+  ],
+  [
+   "subjonctif-14",
+   9,
+   "incitions",
+   "initiions"
+  ],
+  [
+   "subjonctif-16",
+   2,
+   "soit",
+   "sois"
+  ],
+  [
+   "subjonctif-16",
+   null,
+   "dis-le moi",
+   "dis-le-moi"
+  ],
+  [
+   "subjonctif-17",
+   6,
+   "preniez",
+   "prenions"
+  ],
+  [
+   "subjonctif-17",
+   null,
+   "On s'étonnent",
+   "On s'étonne"
+  ],
+  [
+   "subjonctif-17",
+   null,
+   "aussi que c'est un Canadien",
+   "aussi savoir que c'est un Canadien"
+  ],
+  [
+   "subjonctif-18",
+   null,
+   "pourcentage des famille ",
+   "pourcentage des familles "
+  ],
+  [
+   "subjonctif-18",
+   null,
+   "durable des société ",
+   "durable des sociétés "
+  ],
+  [
+   "subjonctif-21",
+   null,
+   "propable",
+   "probable"
+  ],
+  [
+   "subjonctif-23",
+   null,
+   "la personne qu'il l'a fait",
+   "la personne qui l'a fait"
+  ],
+  [
+   "subjonctif-indicatif-14",
+   null,
+   "la personne qu'il l'a fait",
+   "la personne qui l'a fait"
+  ],
+  [
+   "subjonctif-23",
+   6,
+   "soit provoquée",
+   "soit provoquée/soient provoqués"
+  ],
+  [
+   "subjonctif-indicatif-14",
+   6,
+   "soit provoquée",
+   "soit provoquée/soient provoqués"
+  ],
+  [
+   "subjonctif-23",
+   13,
+   "faudrait",
+   "faudrait/faut/faudra"
+  ],
+  [
+   "subjonctif-indicatif-14",
+   13,
+   "faudrait",
+   "faudrait/faut/faudra"
+  ],
+  [
+   "subjonctif-23",
+   17,
+   "doit",
+   "doit/devrait"
+  ],
+  [
+   "subjonctif-indicatif-14",
+   17,
+   "doit",
+   "doit/devrait"
+  ],
+  [
+   "subjonctif-5",
+   null,
+   "(PARTIR) [[puisse]]",
+   "(POUVOIR) [[puisse]]"
+  ],
+  [
+   "subjonctif-8",
+   null,
+   "([[oublier]]) oublies",
+   "(oublier) [[oublies]]"
+  ],
+  [
+   "subjonctif-9",
+   null,
+   "Va-t-en",
+   "Va-t’en"
+  ],
+  [
+   "subjonctif-indicatif-4",
+   8,
+   "soit",
+   "sois"
+  ],
+  [
+   "subjonctif-indicatif-4",
+   null,
+   "examen final. (venir)",
+   "examen final."
+  ],
+  [
+   "subjonctif-indicatif-7",
+   1,
+   "fait",
+   "fasse/fait"
+  ],
+  [
+   "subjonctif-indicatif-8",
+   5,
+   "fait",
+   "fasse/fait"
+  ],
+  [
+   "subjonctif-indicatif-7",
+   4,
+   "mente",
+   "mente/ment"
+  ],
+  [
+   "subjonctif-indicatif-8",
+   8,
+   "mente",
+   "mente/ment"
+  ],
+  [
+   "subjonctif-indicatif-8",
+   7,
+   "soit",
+   "soit/est"
+  ],
+  [
+   "subjonctif-indicatif-8",
+   3,
+   "ait",
+   "ait/a"
+  ],
+  [
+   "subjonctif-indicatif-8",
+   1,
+   "ait pu",
+   "ait pu/puisse"
+  ],
+  [
+   "subjonctif-indicatif-7",
+   6,
+   "sont",
+   "sont/seront"
+  ],
+  [
+   "subjonctif-indicatif-8",
+   10,
+   "sont",
+   "sont/seront"
+  ],
+  [
+   "subjonctif-indicatif-9",
+   4,
+   "partiez",
+   "partions"
+  ],
+  [
+   "subjonctif-indicatif-15",
+   5,
+   "fait",
+   "se fait"
+  ],
+  [
+   "subjonctif-passe-1",
+   0,
+   "Nous en sommes très heureux que vous ayez décidé de vous marier",
+   "Nous sommes très heureux que vous ayez décidé de vous marier"
+  ],
+  [
+   "subjonctif-passe-1",
+   2,
+   "Nous en sommes fiers que vous ayez gagné ce concours",
+   "Nous sommes fiers que vous ayez gagné ce concours"
+  ],
+  [
+   "subjonctif-passe-1",
+   5,
+   "Il est furieux qu'elle lui ai dit ses quatre vérités",
+   "Il est furieux qu'elle lui ait dit ses quatre vérités"
+  ],
+  [
+   "subjonctif-passe-1",
+   7,
+   "Ses parents étaient furieux qu'elle soit arrivée encore en retard",
+   "Ses parents étaient furieux qu'elle soit arrivée encore en retard/Ses parents étaient furieux qu'elle soit encore arrivée en retard"
+  ],
+  [
+   "subjonctif-passe-2",
+   0,
+   "se soit",
+   "se soit assuré"
+  ],
+  [
+   "subjonctif-passe-2",
+   null,
+   "16 d'expérience",
+   "16 ans d'expérience"
+  ],
+  [
+   "subjonctif-present-passe-1",
+   null,
+   "il ne nous ont pas",
+   "il ne nous a pas"
+  ],
+  [
+   "subjonctif-present-passe-2",
+   7,
+   "ayez voulu",
+   "vouliez/ayez voulu"
+  ],
+  [
+   "subjonctif-present-passe-2",
+   0,
+   "aient compris",
+   "aient compris/comprennent"
+  ],
+  [
+   "subjonctif-present-passe-2",
+   3,
+   "aient travaillé",
+   "aient travaillé/travaillent"
+  ],
+  [
+   "tableau-conjugaison-3",
+   9,
+   "sommes morts",
+   "sommes morts/sommes mortes"
+  ],
+  [
+   "tableau-conjugaison-3",
+   15,
+   "sommes nés",
+   "sommes nés/sommes nées"
+  ],
+  [
+   "tableau-conjugaison-4",
+   9,
+   "nous sommes plaints",
+   "nous sommes plaints/nous sommes plaintes"
+  ],
+  [
+   "tableau-conjugaison-4",
+   21,
+   "avons résolu/avons résous",
+   "avons résolu"
+  ],
+  [
+   "tableau-conjugaison-4",
+   null,
+   "que vous révolviez",
+   "que vous résolviez"
+  ],
+  [
+   "tout-2",
+   15,
+   "tout",
+   "tout/toute"
+  ],
+  [
+   "tout-4",
+   4,
+   "tout à coup",
+   "tout à coup/tout d'un coup"
+  ],
+  [
+   "vocabulaire-comment-s-appelle-2",
+   10,
+   "l'oculiste/l'ophtamologiste/l'ophtamologue",
+   "l'oculiste/l'ophtalmologiste/l'ophtalmologue"
+  ],
+  [
+   "vocabulaire-singulier-pluriel-1",
+   6,
+   "oeufs",
+   "oeufs/oeuf"
+  ],
+  [
+   "vocabulaire-singulier-pluriel-1",
+   null,
+   "Des coup de",
+   "Des coups de"
+  ],
+  [
+   "vocabulaire-nom-adjectif-1",
+   null,
+   "laisse moi",
+   "laisse-moi"
+  ],
+  [
+   "vocabulaire-nom-adjectif-1",
+   null,
+   "S'il-te-plaît",
+   "S'il te plaît"
+  ],
+  [
+   "confais-1",
+   9,
+   "ait/nous sommes tues",
+   "ait"
+  ],
+  [
+   "confais-1",
+   17,
+   "êtes/montés/montées/montée",
+   "êtes"
+  ],
+  [
+   "genre-3",
+   null,
+   "chrisanthème",
+   "chrysanthème"
+  ],
+  [
+   "genre-4",
+   null,
+   "indefinissable",
+   "indéfinissable"
+  ],
+  [
+   "pronoms-possessifs-1",
+   null,
+   "que je te prêtes",
+   "que je te prête"
+  ],
+  [
+   "pronoms-possessifs-1-aide",
+   null,
+   "que je te prêtes",
+   "que je te prête"
+  ],
+  [
+   "transformez-subjonctif-infinitif-deux-constructions-1",
+   0,
+   "Je trouve détestable qu'il ait comme ça",
+   "Je trouve détestable qu'il ait agi comme ça"
+  ],
+  [
+   "transformez-subjonctif-infinitif-deux-constructions-1-2",
+   0,
+   "Je trouve détestable qu'il ait comme ça",
+   "Je trouve détestable qu'il ait agi comme ça"
+  ],
+  [
+   "transformez-subjonctif-infinitif-deux-constructions-1",
+   15,
+   "Tu le trouves gentil de t'avoir offert des fleurs",
+   "Tu le trouves gentil de t'offrir des fleurs/Tu le trouves gentil de t'avoir offert des fleurs"
+  ],
+  [
+   "transformez-subjonctif-infinitif-deux-constructions-1-2",
+   15,
+   "Tu le trouves gentil de t'avoir offert des fleurs",
+   "Tu le trouves gentil de t'offrir des fleurs/Tu le trouves gentil de t'avoir offert des fleurs"
+  ],
+  [
+   "transformez-subjonctif-infinitif-deux-constructions-1",
+   null,
+   "2) Il offre des fleurs, tu",
+   "2) Il t'offre des fleurs, tu"
+  ],
+  [
+   "transformez-subjonctif-infinitif-deux-constructions-1-2",
+   null,
+   "2) Il offre des fleurs, tu",
+   "2) Il t'offre des fleurs, tu"
+  ],
+  [
+   "transformez-subjonctif-infinitif-deux-constructions-1",
+   17,
+   "Nous trouvons sympathique de tenir souvent compagnie à sa grand-mère",
+   "Nous la trouvons sympathique de tenir souvent compagnie à sa grand-mère"
+  ],
+  [
+   "transformez-subjonctif-infinitif-deux-constructions-1-2",
+   17,
+   "Nous trouvons sympathique de tenir souvent compagnie à sa grand-mère",
+   "Nous la trouvons sympathique de tenir souvent compagnie à sa grand-mère"
+  ],
+  [
+   "subjonctif-7",
+   null,
+   "respecté les code de circulation",
+   "respecté le code de la route"
+  ],
+  [
+   "subjonctif-7",
+   null,
+   "]] les code de circulation",
+   "]] le code de la route"
+  ],
+  [
+   "grammaire-ii-31",
+   null,
+   "Il est très probable qu'ils",
+   "Il est peu probable qu'ils"
+  ],
+  [
+   "grammaire-ii-31-aide",
+   null,
+   "Il est très probable qu'ils",
+   "Il est peu probable qu'ils"
+  ],
+  [
+   "subjonctif-2",
+   null,
+   "Il est très probable qu'ils",
+   "Il est peu probable qu'ils"
+  ]
+ ],
+ "fragen": [
+  [
+   "concordance-4",
+   10,
+   "pensait",
+   {
+    "t": "pensais"
+   }
+  ],
+  [
+   "concordance-4",
+   11,
+   "croyez",
+   {
+    "ok": true
+   }
+  ],
+  [
+   "concordance-4",
+   7,
+   "ait",
+   {
+    "ok": true
+   }
+  ],
+  [
+   "concordance-4",
+   3,
+   "veux",
+   {
+    "t": "veut"
+   }
+  ],
+  [
+   "concordance-5",
+   10,
+   "pensait",
+   {
+    "t": "pensais"
+   }
+  ],
+  [
+   "concordance-5",
+   11,
+   "croyez",
+   {
+    "ok": true
+   }
+  ],
+  [
+   "concordance-5",
+   7,
+   "ait",
+   {
+    "ok": true
+   }
+  ],
+  [
+   "concordance-5",
+   3,
+   "veux",
+   {
+    "t": "veut"
+   }
+  ],
+  [
+   "accord-du-verbe-1",
+   2,
+   "a été blessée / ont été blessées",
+   {
+    "ok": true
+   }
+  ],
+  [
+   "meme-explication-1",
+   0,
+   null,
+   {
+    "alt": "toute entière",
+    "neu": "tout entière"
+   }
+  ],
+  [
+   "meme-explication-1",
+   1,
+   "ADVERBE",
+   {
+    "fb": "Explications: adverbe devant le nom commun cousins, précédé de l'article défini les"
+   }
+  ],
+  [
+   "meme-explication-1",
+   5,
+   "ADVERBE/ADJECTIF INDÉFINI",
+   {
+    "ok": false
+   }
+  ],
+  [
+   "meme-explication-1",
+   6,
+   "ADVERBE/ADJECTIF INDÉFINI",
+   {
+    "fb": "Explications: même (adverbe) = aussi ; mêmes (adjectif) = eux-mêmes"
+   }
+  ],
+  [
+   "meme-explication-1",
+   6,
+   "ADJECTIF INDÉFINI",
+   {
+    "ok": true,
+    "fb": "Explications: mêmes, au pluriel, s'accorde avec cheveux : adjectif, sens de eux-mêmes"
+   }
+  ],
+  [
+   "meme-explication-1",
+   6,
+   "ADVERBE",
+   {
+    "fb": ""
+   }
+  ],
+  [
+   "pluriel-2-cm",
+   9,
+   "-au",
+   {
+    "ok": false
+   }
+  ],
+  [
+   "subjonctif-cm-1",
+   8,
+   null,
+   {
+    "alt": "prenion la",
+    "neu": "prenions la"
+   }
+  ]
+ ],
+ "regeln": [
+  [
+   "1-1-17-les-temps",
+   "imparfait (que j'eusse chanté)",
+   "plus-que-parfait (que j'eusse chanté)"
+  ],
+  [
+   "1-1-17-les-temps",
+   "passé 2e forme (j'eus chanté)",
+   "passé 2e forme (j'eusse chanté)"
+  ],
+  [
+   "nouvelle-orthographe",
+   "vingtetunmillesixcentdeux, quatrecentième, unmillioncent",
+   "vingt-et-un-mille-six-cent-deux, quatre-centième, un-million-cent"
+  ],
+  [
+   "nouvelle-orthographe",
+   "quaranteetun tiers",
+   "quarante-et-un tiers"
+  ],
+  [
+   "nouvelle-orthographe",
+   "millecentvingt septièmes",
+   "mille-cent-vingt septièmes"
+  ],
+  [
+   "nouvelle-orthographe",
+   "millecent vingtseptièmes",
+   "mille-cent vingt-septièmes"
+  ],
+  [
+   "nouvelle-orthographe",
+   "mille centvingtseptièmes",
+   "mille cent-vingt-septièmes"
+  ],
+  [
+   "nouvelle-orthographe",
+   "millecentvingtseptième (1127e)",
+   "mille-cent-vingt-septième (1127e)"
+  ],
+  [
+   "nouvelle-orthographe",
+   "extrautérin",
+   "extra-utérin"
+  ],
+  [
+   "nouvelle-orthographe",
+   "grécoromain",
+   "gréco-romain"
+  ],
+  [
+   "nouvelle-orthographe",
+   ">xxxex. :",
+   "ex. :"
+  ],
+  [
+   "nouvelle-orthographe",
+   "pour l écriture",
+   "pour l'écriture"
+  ],
+  [
+   "1-1-04-le-determinant-definition",
+   "avec un déterminant le",
+   "avec le déterminant la"
+  ],
+  [
+   "1-1-29-la-preposition",
+   "(de introduit le nom question)",
+   "(sur introduit le nom question)"
+  ],
+  [
+   "1-1-06-larticle",
+   "Devant les prépositions de et à",
+   "Après les prépositions de et à"
+  ],
+  [
+   "subjonctif-conjonctions-suivies-du-subjonctif",
+   "pour antant que",
+   "pour autant que"
+  ],
+  [
+   "1-1-10-le-pronom",
+   "états-Unis",
+   "États-Unis"
+  ],
+  [
+   "1-1-10-le-pronom",
+   "“ soit représenter",
+   "– soit représenter"
+  ],
+  [
+   "1-1-10-le-pronom",
+   "“ soit désigner",
+   "– soit désigner"
+  ],
+  [
+   "temps-de-l-indicatif-notions-de-base",
+   "que votre me surprend",
+   "que votre remarque me surprend"
+  ],
+  [
+   "temps-de-l-indicatif-notions-de-base",
+   "une remarque ou remarque une question",
+   "une remarque ou une question"
+  ],
+  [
+   "temps-de-l-indicatif-notions-de-base",
+   "après un si après un si de condition",
+   "après un si de condition"
+  ],
+  [
+   "temps-de-l-indicatif-notions-de-base",
+   "la réalité,entre",
+   "la réalité, entre"
+  ],
+  [
+   "principales-valeurs-de-l-imparfait",
+   "la réalité,entre",
+   "la réalité, entre"
+  ],
+  [
+   "types-dadjectifs-et-de-locutions-adjectives",
+   "les adjectif possessif",
+   "les adjectifs possessifs"
+  ],
+  [
+   "complements-definition",
+   "les complément circonstanciel",
+   "les compléments circonstanciels"
+  ],
+  [
+   "complements-tableau",
+   "les complément circonstanciel",
+   "les compléments circonstanciels"
+  ],
+  [
+   "groupe-nominal",
+   "des complément de nom",
+   "des compléments de nom"
+  ],
+  [
+   "la-proposition-subordonnee",
+   "les relative :",
+   "les relatives :"
+  ],
+  [
+   "1-3-03-le-complement-dobjet",
+   "certaines proposition COI",
+   "certaines propositions COI"
+  ],
+  [
+   "1-3-03-le-complement-dobjet",
+   "à prendre une décision",
+   "à prendre sa décision"
+  ],
+  [
+   "genre",
+   "(balancier,",
+   "(balancier),"
+  ],
+  [
+   "que-indicatif-ou-subjonctif",
+   "Lorsque une phrase",
+   "Lorsqu'une phrase"
+  ],
+  [
+   "apposition-substantif-epithete",
+   "un épithète avec",
+   "une épithète avec"
+  ],
+  [
+   "1-3-04-lattribut",
+   "; vert est épithète",
+   "; verts est épithète"
+  ],
+  [
+   "1-1-11-le-pronom-personnel",
+   "le retirer jusqu'au",
+   "le retirer jusqu'au 30 juin."
+  ],
+  [
+   "1-1-27-les-verbes-pronominaux",
+   "ils s'emploient toujours avec un",
+   "ils s'emploient toujours avec un pronom réfléchi"
+  ],
+  [
+   "imperatif",
+   "des 2e et 3e groupe forment",
+   "des 2e et 3e groupes forment"
+  ],
+  [
+   "passe-simple-conjugaisons-irregulieres",
+   "excepté le verbe voir",
+   "excepté les verbes voir et asseoir"
+  ],
+  [
+   "epithete",
+   "collectif ou prédomine",
+   "collectif où prédomine"
+  ],
+  [
+   "epithete",
+   "aux genres des noms",
+   "au genre des noms"
+  ],
+  [
+   "pronoms-indefinis",
+   "nul(e)s",
+   "nul(le)s"
+  ],
+  [
+   "personnes-grammaticales",
+   "qu'un personne",
+   "qu'une personne"
+  ],
+  [
+   "verbes-transitifs-et-intransitifs",
+   "d'objet´sera",
+   "d'objet sera"
+  ],
+  [
+   "locutions-conjonctives-et-mode",
+   "propositions subordonnée d'après",
+   "propositions subordonnées d'après"
+  ],
+  [
+   "locutions",
+   "Le mode de ses subordonnées",
+   "Le mode de ces subordonnées"
+  ],
+  [
+   "conjugaison",
+   "est régulière (sans exceptions)",
+   "est régulière (sauf envoyer et renvoyer au futur et au conditionnel : j'enverrai)"
+  ],
+  [
+   "pronoms-interrogatifs",
+   "Le pronom indéfini sert à désigner de façon vague des êtres ou des choses dont l'idée est exprimée ou non dans le contexte.",
+   ""
+  ],
+  [
+   "1-2-04-la-proposition-relative",
+   "en tout hâte",
+   "en toute hâte"
+  ],
+  [
+   "principales-valeurs-du-present-de-l-indicatif",
+   "après un si après un si de condition",
+   "après un si de condition"
+  ],
+  [
+   "accord-du-verbe-avec-plusieurs-sujets",
+   "impressionne ces proches",
+   "impressionne ses proches"
+  ],
+  [
+   "adverbes-de-negation",
+   "À dieu ne plaise",
+   "À Dieu ne plaise"
+  ],
+  [
+   "la-proposition-conditionnelle",
+   "les temps des proposition se",
+   "les temps des propositions se"
+  ],
+  [
+   "la-proposition-conditionnelle",
+   "par diverses conjonction ou",
+   "par diverses conjonctions ou"
+  ],
+  [
+   "la-proposition-temporelle",
+   "dont elle dépend à lieu",
+   "dont elle dépend a lieu"
+  ],
+  [
+   "la-proposition-temporelle",
+   "Je fermerais la porte une fois que vous serez",
+   "Je fermerai la porte une fois que vous serez"
+  ],
+  [
+   "la-proposition-temporelle",
+   "est à indicatif",
+   "est à l'indicatif"
+  ],
+  [
+   "articles-contractes",
+   "\"le\" et les\"",
+   "\"le\" et \"les\""
+  ],
+  [
+   "adverbes-types-especes",
+   "Du point du vue",
+   "Du point de vue"
+  ],
+  [
+   "principales-valeurs-du-futur-simple",
+   "mon sang froid",
+   "mon sang-froid"
+  ],
+  [
+   "principales-valeurs-du-futur-simple",
+   "que votre me surprend",
+   "que votre remarque me surprend"
+  ],
+  [
+   "principales-valeurs-du-futur-simple",
+   "une remarque ou remarque une question",
+   "une remarque ou une question"
+  ],
+  [
+   "principales-valeurs-du-futur-simple",
+   "Qui vivra, verra",
+   "Qui vivra verra"
+  ],
+  [
+   "1-1-20-le-subjonctif",
+   "soit que soit que",
+   "soit que... soit que"
+  ],
+  [
+   "adjectifs-numeraux",
+   "quatre-vingt trois",
+   "quatre-vingt-trois"
+  ],
+  [
+   "adjectifs-numeraux",
+   "soixante onze",
+   "soixante et onze"
+  ],
+  [
+   "adjectifs-numeraux",
+   "De même quand ils sont utilisés en tant qu'ordinal - pour centième et vingtième",
+   "Ils restent en revanche invariables quand ils sont utilisés en tant qu'ordinal - pour centième et vingtième"
+  ],
+  [
+   "adjectifs-numeraux",
+   "l'un et l'autre plus petit que",
+   "l'un et l'autre plus petits que"
+  ],
+  [
+   "comparatifs",
+   "Trois adjectif ont",
+   "Trois adjectifs ont"
+  ],
+  [
+   "la-proposition-causale",
+   "j'irais au bois",
+   "j'irai au bois"
+  ],
+  [
+   "la-proposition-circonstancielle",
+   "bien que tu ne l'aies pas pardonné",
+   "bien que tu ne lui aies pas pardonné"
+  ],
+  [
+   "la-proposition-comparative",
+   "et le verbe \"pouvoir\"",
+   "et les verbes \"pouvoir, savoir\""
+  ],
+  [
+   "la-proposition-concessive",
+   "La position de la finale est libre",
+   "La position de la concessive est libre"
+  ],
+  [
+   "la-proposition-concessive",
+   "de proposition adversatives",
+   "de propositions adversatives"
+  ],
+  [
+   "la-proposition-concessive",
+   "et que je l'ai averti",
+   "et que je l'aie averti"
+  ],
+  [
+   "sujet-apparent-sujet-reel",
+   "ils la refusent",
+   "ils le refusent"
+  ],
+  [
+   "accord-de-l-adjectif-regles-generales",
+   "fréquemment entre parenthèses",
+   "fréquemment entre virgules"
+  ],
+  [
+   "accord-de-l-adjectif-regles-generales",
+   "un technicien ou technicienne",
+   "un technicien ou une technicienne"
+  ],
+  [
+   "accord-de-l-adjectif-regles-generales",
+   "etc., restent invariables",
+   "etc., restent invariables (sauf rose, mauve, fauve, pourpre, écarlate, incarnat)"
+  ],
+  [
+   "tout",
+   "devant un adjectif commençant par une consonne",
+   "devant un adjectif féminin commençant par une consonne"
+  ],
+  [
+   "1-1-07-le-possessif",
+   "Mon livre, le tien",
+   "Mon livre, le mien"
+  ],
+  [
+   "1-1-07-le-possessif",
+   "Ton livre, le mien",
+   "Ton livre, le tien"
+  ],
+  [
+   "liste-mots-nouvelle-orthographe",
+   "des des duplicatas",
+   "des duplicatas"
+  ],
+  [
+   "liste-mots-nouvelle-orthographe",
+   "des des erratas",
+   "des erratas"
+  ],
+  [
+   "verbe-traire",
+   "vous trayez\n ils trayaient",
+   "vous trayiez\n ils trayaient"
+  ],
+  [
+   "verbe-traire",
+   "que vous trayez",
+   "que vous trayiez"
+  ],
+  [
+   "verbe-choir",
+   "cgvu",
+   "chu"
+  ],
+  [
+   "verbe-choir",
+   "qu'il/elle chut",
+   "qu'il/elle chût"
+  ],
+  [
+   "verbe-croire",
+   "nous crumes",
+   "nous crûmes"
+  ],
+  [
+   "verbe-croire",
+   "vous crutes",
+   "vous crûtes"
+  ],
+  [
+   "verbe-boire",
+   "bvu",
+   "bu"
+  ],
+  [
+   "verbe-nuire",
+   "nluisez",
+   "nuisez"
+  ],
+  [
+   "verbe-nuire",
+   "nluise",
+   "nuise"
+  ],
+  [
+   "verbe-nuire",
+   "nluiraient",
+   "nuiraient"
+  ],
+  [
+   "verbe-nuire",
+   "nlui",
+   "nui"
+  ],
+  [
+   "verbe-courir",
+   "je mourrai...",
+   "je courrai..."
+  ],
+  [
+   "verbe-croitre",
+   "recoître",
+   "recroître"
+  ],
+  [
+   "verbe-faillir",
+   "j'ai failli de réussir",
+   "j'ai failli réussir"
+  ],
+  [
+   "verbe-aller",
+   "tu va, il va",
+   "tu vas, il va"
+  ],
+  [
+   "verbe-aller",
+   "va-y",
+   "vas-y"
+  ],
+  [
+   "verbe-peindre",
+   "asteindre",
+   "astreindre"
+  ],
+  [
+   "verbe-peindre",
+   "enfeindre",
+   "enfreindre"
+  ],
+  [
+   "verbe-prendre",
+   "comprendre, dépendre, désapprendre",
+   "comprendre, désapprendre"
+  ],
+  [
+   "verbe-rendre",
+   "pendre, apprendre, dépendre",
+   "pendre, dépendre"
+  ],
+  [
+   "verbe-rendre",
+   "torde, détordre",
+   "tordre, détordre"
+  ],
+  [
+   "verbe-vouloir",
+   "pronon adverbial",
+   "pronom adverbial"
+  ],
+  [
+   "verbe-paitre",
+   "du subjonctif, du subjonctif,",
+   "du subjonctif,"
+  ],
+  [
+   "verbe-repaitre",
+   "du subjonctif, du subjonctif,",
+   "du subjonctif,"
+  ],
+  [
+   "feminin-des-adjectifs",
+   "par \"teur\" et qui correspondent à un participe présent",
+   "par \"teur\" et qui ne correspondent pas à un participe présent"
+  ],
+  [
+   "feminin-des-adjectifs",
+   "se fait sur ses formes anciennes",
+   "se fait sur ces formes anciennes"
+  ],
+  [
+   "2-1-49-hote-hotesse",
+   "Quand il signifie « personne qui reçoit »",
+   "Quand il signifie « personne qui est reçue »"
+  ],
+  [
+   "6-3-02-la-formation-du-feminin",
+   "peuvent entre en jeu",
+   "peuvent entrer en jeu"
+  ],
+  [
+   "4-1-04-accord-de-lattrubut",
+   "du nombre celle du nombre",
+   "du nombre"
+  ],
+  [
+   "verbes-les-3-groupes",
+   "peuvent êtres classés",
+   "peuvent être classés"
+  ],
+  [
+   "verbes-les-3-groupes",
+   "tressalllir",
+   "tressaillir"
+  ],
+  [
+   "3-1-51-si-conjonction",
+   "et que cela vous fait plaisir",
+   "et que cela vous fasse plaisir"
+  ],
+  [
+   "3-1-51-si-conjonction",
+   "subordonnées interrogative indirecte",
+   "subordonnées interrogatives indirectes"
+  ],
+  [
+   "3-1-38-mieux",
+   "on fait précéder l'adjectif de l'adverbe plus",
+   "on fait précéder l'adverbe de l'adverbe plus"
+  ],
+  [
+   "1-1-14-la-conjugaison",
+   "aux présent de",
+   "aux présents de"
+  ],
+  [
+   "accord-de-dit-cru-du-pu-su",
+   "ces choses là",
+   "ces choses-là"
+  ],
+  [
+   "5-4-01-les-accents",
+   "Les accents sur le e change la",
+   "Les accents sur le e changent la"
+  ],
+  [
+   "4-2-08-de-suivi-dun-nom-au-singulier-ou-au-pluriel",
+   "Un carte de",
+   "Une carte de"
+  ],
+  [
+   "pluriel-des-adjectifs",
+   "\"Banal\" à une forme",
+   "\"Banal\" a une forme"
+  ],
+  [
+   "pluriel-des-adjectifs",
+   "four banaux, moulin banaux",
+   "fours banaux, moulins banaux"
+  ],
+  [
+   "1-3-01-les-fonctions",
+   "leurs petits enfants est",
+   "leurs petits-enfants est"
+  ],
+  [
+   "groupe-pronominal",
+   "les pronom interrogatifs",
+   "les pronoms interrogatifs"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "pronom personnell complément",
+   "pronom personnel complément"
+  ],
+  [
+   "3-1-22-des-de",
+   "contituent",
+   "constituent"
+  ],
+  [
+   "emploi-du-plus-que-parfait-du-subjonctif",
+   "repidement",
+   "rapidement"
+  ],
+  [
+   "subjonctif-apres-certains-verbes",
+   "viennens",
+   "viennes"
+  ],
+  [
+   "liste-des-verbes-du-2-groupe",
+   "refléchir",
+   "réfléchir"
+  ],
+  [
+   "liste-des-verbes-du-2-groupe",
+   "vrombrir",
+   "vrombir"
+  ],
+  [
+   "groupe-verbal",
+   "adjectivall",
+   "adjectival"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "L'intru a",
+   "L'intrus a"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "enface de",
+   "en face de"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "en A!gérie",
+   "en Algérie"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "aurour de",
+   "autour de"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "donne le livre à Rerre",
+   "donne le livre à Pierre"
+  ],
+  [
+   "liste-de-noms-composes-courants",
+   "abat-jourxxx",
+   "abat-jour"
+  ],
+  [
+   "verbe-aller",
+   "tuallais",
+   "tu allais"
+  ],
+  [
+   "verbe-aller",
+   "tuiras",
+   "tu iras"
+  ],
+  [
+   "1-2-01-la-phrase",
+   "àgauche",
+   "à gauche"
+  ],
+  [
+   "1-2-01-la-phrase",
+   "àdroite",
+   "à droite"
+  ],
+  [
+   "temps-de-l-indicatif-notions-de-base",
+   "degrés centigrade.",
+   "degrés centigrades."
+  ],
+  [
+   "principales-valeurs-du-present-de-l-indicatif",
+   "degrés centigrade.",
+   "degrés centigrades."
+  ],
+  [
+   "adjectifs-demonstratifs",
+   "aspiré(ce",
+   "aspiré (ce"
+  ],
+  [
+   "expletif",
+   "Les pronom personnels",
+   "Les pronoms personnels"
+  ],
+  [
+   "expletif",
+   "certaines subordonnée de",
+   "certaines subordonnées de"
+  ],
+  [
+   "verbes-les-3-groupes",
+   "au gérondif est: pâlissant",
+   "au gérondif est : en pâlissant"
+  ],
+  [
+   "accord-de-l-adjectif-possessif",
+   "ré ciprocité ,",
+   "réciprocité,"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Eclore",
+   "Éclore"
+  ],
+  [
+   "verbe-clore",
+   "Eclore",
+   "Éclore"
+  ],
+  [
+   "5-2-01-la-majuscule-dans-les-noms-propres",
+   "Thallys",
+   "Thalys"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "langue littérair.",
+   "langue littéraire."
+  ],
+  [
+   "conjugaison-du-subjonctif-passe",
+   "que je sois allé</td>",
+   "que je sois allé(e)</td>"
+  ],
+  [
+   "verbe-rendre",
+   "<td><p class=\"center\"><strong>Futur simple</strong></p></td> <td><p class=\"center\"><strong>Futur antérieur</strong></p></td> </tr> <tr> <td>je rendis<br/> tu rendis<br/> il rendit<br/> nous rendîmes<br/> vous rendîtes<br/> ils rendirent</td>",
+   "<td><p class=\"center\"><strong>Futur simple</strong></p></td> <td><p class=\"center\"><strong>Futur antérieur</strong></p></td> </tr> <tr> <td>je rendrai<br/> tu rendras<br/> il rendra<br/> nous rendrons<br/> vous rendrez<br/> ils rendront</td>"
+  ],
+  [
+   "verbe-rendre",
+   "<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je rendis<br/> tu rendis<br/> il rendit<br/> nous rendîmes<br/> vous rendîtes<br/> ils rendirent</td> <td>j'avais rendu<br/> tu avais rendu<br/> il avait rendu<br/> nous avions rendu<br/> vous aviez rendu<br/> ils avaient rendu</td>",
+   "<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je rendis<br/> tu rendis<br/> il rendit<br/> nous rendîmes<br/> vous rendîtes<br/> ils rendirent</td> <td>j'eus rendu<br/> tu eus rendu<br/> il eut rendu<br/> nous eûmes rendu<br/> vous eûtes rendu<br/> ils eurent rendu</td>"
+  ],
+  [
+   "verbe-prendre",
+   "<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je pris<br/> tu pris<br/> il prit<br/> nous prîmes<br/> vous prîtes<br/> ils prirent</td> <td>j'avais pris<br/> tu avais pris<br/> il avait pris<br/> nous avions pris<br/> vous aviez pris<br/> ils avaient pris</td>",
+   "<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je pris<br/> tu pris<br/> il prit<br/> nous prîmes<br/> vous prîtes<br/> ils prirent</td> <td>j'eus pris<br/> tu eus pris<br/> il eut pris<br/> nous eûmes pris<br/> vous eûtes pris<br/> ils eurent pris</td>"
+  ],
+  [
+   "verbe-confire",
+   "<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je confis<br/> tu confis<br/> il confit<br/> nous confîmes<br/> vous confîtes<br/> ils confirent</td> <td>j'ai confit<br/> tu as confit<br/> il a confit<br/> nous avons confit<br/> vous avez confit<br/> ils ont confit</td>",
+   "<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je confis<br/> tu confis<br/> il confit<br/> nous confîmes<br/> vous confîtes<br/> ils confirent</td> <td>j'eus confit<br/> tu eus confit<br/> il eut confit<br/> nous eûmes confit<br/> vous eûtes confit<br/> ils eurent confit</td>"
+  ],
+  [
+   "verbe-courir",
+   "<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je courus<br/> tu courus<br/> il courut<br/> nous courûmes<br/> vous courûtes<br/> ils coururent</td> <td>j'aurai couru<br/> tu auras couru<br/> il aura couru<br/> nous aurons couru<br/> vous aurez couru<br/> ils auront couru</td>",
+   "<td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je courus<br/> tu courus<br/> il courut<br/> nous courûmes<br/> vous courûtes<br/> ils coururent</td> <td>j'eus couru<br/> tu eus couru<br/> il eut couru<br/> nous eûmes couru<br/> vous eûtes couru<br/> ils eurent couru</td>"
+  ],
+  [
+   "verbe-paraitre",
+   "<td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td>je paraissais<br/> tu paraissais<br/> il paraissait<br/> nous paraissions<br/> vous paraissiez<br/> ils paraissaient</td> <td>j'ai paru<br/> tu as paru<br/> il a paru<br/> nous avons paru<br/> vous avez paru<br/> ils ont paru</td>",
+   "<td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td>je paraissais<br/> tu paraissais<br/> il paraissait<br/> nous paraissions<br/> vous paraissiez<br/> ils paraissaient</td> <td>j'avais paru<br/> tu avais paru<br/> il avait paru<br/> nous avions paru<br/> vous aviez paru<br/> ils avaient paru</td>"
+  ],
+  [
+   "verbe-traire",
+   "<td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td></td> <td>que j' aie trait<br/> que tu aies trait<br/> qu' il ait trait<br/> que nous ayons trait<br/> que vous ayez trait<br/> qu' ils aient trait</td>",
+   "<td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td></td> <td>que j' eusse trait<br/> que tu eusses trait<br/> qu' il eût trait<br/> que nous eussions trait<br/> que vous eussiez trait<br/> qu' ils eussent trait</td>"
+  ],
+  [
+   "verbe-frire",
+   "<td><p class=\"center\"><strong>Passé simple</strong></p></td> <td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>je frirai<br/> tu friras<br/> il frira<br/> -<br/> -<br/> -</td>",
+   "<td><p class=\"center\"><strong>Passé simple</strong></p></td> <td><p class=\"center\"><strong>Passé antérieur</strong></p></td> </tr> <tr> <td>-<br/> -<br/> -<br/> -<br/> -<br/> -</td>"
+  ],
+  [
+   "verbe-frire",
+   "<td><p class=\"center\"><strong>Imparfait</strong></p></td> <td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td>je frisais<br/> tu frisais<br/> il frisait<br/> -<br/> -<br/> -</td>",
+   "<td><p class=\"center\"><strong>Imparfait</strong></p></td> <td><p class=\"center\"><strong>Plus-que-parfait</strong></p></td> </tr> <tr> <td>-<br/> -<br/> -<br/> -<br/> -<br/> -</td>"
+  ],
+  [
+   "verbe-clore",
+   "<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>rendant</td>",
+   "<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>closant</td>"
+  ],
+  [
+   "verbe-clore",
+   "<td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>closant</td> <td>rendu<br/> ayant rendu</td>",
+   "<td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>closant</td> <td>clos<br/> close<br/> clos<br/> closes<span class=\"pb\"></span> ayant clos</td>"
+  ],
+  [
+   "verbe-frire",
+   "<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>frisant</td>",
+   "<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>-</td>"
+  ],
+  [
+   "verbe-frire",
+   "<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>en frisant</td>",
+   "<td><p class=\"center\"><strong>Présent</strong></p></td> <td><p class=\"center\"><strong>Passé</strong></p></td> </tr> <tr> <td>-</td>"
+  ],
+  [
+   "verbe-pleuvoir",
+   "<td><p class=\"center\"><strong> Passé 2<sup>e</sup> forme</strong></p></td> </tr> <tr> <td></td> <td></td>",
+   "<td><p class=\"center\"><strong> Passé 2<sup>e</sup> forme</strong></p></td> </tr> <tr> <td></td> <td>-<br/> -<br/> il eût plu<br/> -<br/> -<br/> -</td>"
+  ],
+  [
+   "4-2-38-tout",
+   "prévenus. I<br/> l leur",
+   "prévenus.<br/> Il leur"
+  ],
+  [
+   "6-3-02-la-formation-du-feminin",
+   "-torat,<span class=\"pb\"></span> le féminin. un",
+   "-torat.<span class=\"pb\"></span> un"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Les verbes défectifs, ainsi appelés car",
+   "Les verbes défectifs sont ainsi appelés car"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "clore la lettre,est remplacé",
+   "clore la lettre, est remplacé"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "mais utilisé qu'à l'indicatif",
+   "mais qui n'est utilisé qu'à l'indicatif"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "verbe défectif du premier groupe, employé",
+   "verbe défectif du troisième groupe, employé"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "participe présent : béé, participe passé : ayant béé",
+   "participe présent : béant, participe passé : béé, ayant béé"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "qu'il/elle chut",
+   "qu'il/elle chût"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "il se conjugue avec l'auxiliaire avoir",
+   "il se conjugue avec l'auxiliaire être (parfois avoir)"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "à l'indicatif imparfait, au plus-que-parfait, au passé simple, au passé antérieur.",
+   "à l'indicatif imparfait ni au passé simple."
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "du 1e groupe",
+   "du 1er groupe"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Echoir,",
+   "Échoir,"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "(sortir de œuf, fleurie)",
+   "(sortir de l'œuf, fleurir)"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Emoudre,",
+   "Émoudre,"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "ne s'emploie qu'au participe passé (émoulu",
+   "ne s'emploie guère qu'à l'infinitif et au participe passé (émoulu"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "sans difficulté.Verbe",
+   "sans difficulté. Verbe"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "allez-vous en, j'ai rien à voir avec vous",
+   "allez-vous-en, je n'ai rien à voir avec vous"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "participe passé : fris, ayant frit",
+   "participe passé : frit, ayant frit"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Ne se conjugue qu'au singulier et ne possède",
+   "Au présent de l'indicatif, ne se conjugue qu'au singulier et ne possède"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "qui est décliné au participe présent",
+   "qui est dérivé du participe présent"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "ce verbe n'est pas défectif, mais ne s'emploie qu'au participe passé",
+   "ce verbe n'est pas défectif et se conjugue à tous les temps ; on le rencontre souvent au participe passé"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "et le plus souvent est précédé de \"ci\"",
+   "parfois précédé de \"ci\""
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "ci-inclu les documents",
+   "ci-inclus les documents"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "ne se conjugue qu'au participe présent (parfaisant)",
+   "ne s'emploie guère qu'à l'infinitif, au participe présent (parfaisant)"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Parfaire le juste prix = par le vendeur d'un immeuble.",
+   "Parfaire le juste prix = compléter le prix d'un immeuble vendu trop bas."
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "du singulier de l'indicatif futur et de l'indicatif imparfait",
+   "du singulier de l'indicatif présent, futur et imparfait"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Tiens les tulipes",
+   "Tiens, les tulipes"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "aux fonds des bois",
+   "au fond des bois"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "n'est un verbe défectif",
+   "est un verbe défectif"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Semondre à un mariage = être invité à un mariage",
+   "Semondre à un mariage = inviter à un mariage"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "qui est invariable]",
+   "qui est invariable)"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "rue Lafayette, sis sur la commune",
+   "rue Lafayette, sise sur la commune"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "mis pour 'siégeant\"",
+   "mis pour \"siégeant\""
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "\"sis\" (situer)",
+   "\"sis\" (situé)"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Stupéfait, verbe défectif",
+   "Stupéfaire, verbe défectif"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "sont du premier groupe, et ne se",
+   "sont presque tous du premier groupe, et ne se"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "broussailler,",
+   "brouillasser,"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "brumasser brumer",
+   "brumasser, brumer"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "frêler",
+   "grêler"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Si en règle générale le verbe précède son sujet et s'accorde avec lui",
+   "en règle générale, le verbe suit son sujet et s'accorde avec lui"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Le verbe impersonnel se trouve en général placé après le verbe et ne s'accorde jamais avec lui.",
+   "Le sujet réel d'un verbe impersonnel se trouve en général placé après le verbe, et le verbe ne s'accorde jamais avec lui."
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "sujet réel (sujet relatif)",
+   "sujet réel (ou sujet logique)"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "passé simple de l'indicatif ni à l'imparfait du subjonctif. Voir conjugaison ici",
+   "passé simple de l'indicatif ni à l'imparfait du subjonctif. "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "l'auxiliaire avoir : J'ai clos. <strong><span class=\"c-red\">Voir conjugaison ici",
+   "l'auxiliaire avoir : J'ai clos. <strong><span class=\"c-red\"><a href=\"#/regle/verbe-clore\">Voir la conjugaison</a>"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "dérivé de \"choir\" qui n'est plus usité qu'à certains temps. Voir conjugaison ici",
+   "dérivé de \"choir\" qui n'est plus usité qu'à certains temps. "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "\"clore\" s'employant à l'infinitif et à certaines personnes. Voir conjugaison ici",
+   "\"clore\" s'employant à l'infinitif et à certaines personnes. "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "tilisé qu'à de rares temps, mais possède de multiples sens. Voir conjugaison ici",
+   "tilisé qu'à de rares temps, mais possède de multiples sens. <a href=\"#/regle/verbe-faillir\">Voir la conjugaison</a>"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "ous les temps. Son expression populaire est assez répandue. Voir conjugaison ici",
+   "ous les temps. Son expression populaire est assez répandue. "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "ède pas tous les temps. On rencontre souvent : faire frire. Voir conjugaison ici",
+   "ède pas tous les temps. On rencontre souvent : faire frire. <a href=\"#/regle/verbe-frire\">Voir la conjugaison</a>"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "es des pierres tombales, remplacé souvent par \"Ici repose\". Voir conjugaison ici",
+   "es des pierres tombales, remplacé souvent par \"Ici repose\". "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "avec le verbe auxiliaire avoir. <strong><span class=\"c-red\">Voir conjugaison ici",
+   "avec le verbe auxiliaire avoir. <strong><span class=\"c-red\">"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   " et au participe passé (ouï, ouïe, ouïs, ouïes, ayant ouï). Voir conjugaison ici",
+   " et au participe passé (ouï, ouïe, ouïs, ouïes, ayant ouï). "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "n oiseau, lui donner à manger). <strong><span class=\"c-red\">Voir conjugaison ici",
+   "n oiseau, lui donner à manger). <strong><span class=\"c-red\"><a href=\"#/regle/verbe-paitre\">Voir la conjugaison</a>"
+  ],
+  [
+   "verbes-defectifs-principaux",
+   " invariable) et au participe passé (sis, sise, sis, sises). Voir conjugaison ici",
+   " invariable) et au participe passé (sis, sise, sis, sises). "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "parfait, de participe passé et donc pas de temps composés). Voir conjugaison ici",
+   "parfait, de participe passé et donc pas de temps composés). "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   " verbe n'est pratiquement utilisé que pour parler de l'eau. Voir conjugaison ici",
+   " verbe n'est pratiquement utilisé que pour parler de l'eau. "
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "ant des animaux femelles dont on tire le lait des mamelles. Voir conjugaison ici",
+   "ant des animaux femelles dont on tire le lait des mamelles. <a href=\"#/regle/verbe-traire\">Voir la conjugaison</a>"
+  ],
+  [
+   "1-1-03-le-genre-des-noms-animes",
+   "un allemand -- une allemande",
+   "un Allemand -- une Allemande"
+  ],
+  [
+   "1-1-03-le-genre-des-noms-animes",
+   "qui ne s'emploient qu'au masculin",
+   "qui s'employaient traditionnellement au seul masculin"
+  ],
+  [
+   "1-1-03-le-genre-des-noms-animes",
+   "juge Cette femme",
+   "juge. Cette femme"
+  ],
+  [
+   "1-1-03-le-genre-des-noms-animes",
+   "jusqu'au Après",
+   "jusqu'au 30 juin. Après"
+  ],
+  [
+   "5-2-01-la-majuscule-dans-les-noms-propres",
+   "La roi Baudoin",
+   "Le roi Baudouin"
+  ],
+  [
+   "5-2-01-la-majuscule-dans-les-noms-propres",
+   "dans les noms des points cardinaux",
+   "dans les noms des points cardinaux quand ils désignent une région (le Midi, l'Afrique du Nord)"
+  ],
+  [
+   "subjonctif-formation-du-subjonctif-regulier",
+   "perçoiv",
+   "reçoiv"
+  ],
+  [
+   "5-3-02-trait-dunion-dans-les-numeraux",
+   "quatre-vingts d'écrit",
+   "quatre-vingts s'écrit"
+  ],
+  [
+   "4-1-08-accord-du-participe-passe-sans-auxiliaire",
+   "ci-joint compris",
+   "ci-joint, compris"
+  ],
+  [
+   "subjonctif-verbes-marquant-la-volonte-le-doute-le-sentiment-l-ordre-le-desir",
+   "compter que",
+   "compter que (si négatif ou interrogatif)"
+  ],
+  [
+   "groupe-verbal",
+   "les mode,",
+   "les modes,"
+  ],
+  [
+   "groupe-verbal",
+   "interrogatif, etc.).",
+   "interrogatif, etc.))."
+  ],
+  [
+   "2-1-03-aie-aies-ait-est-e",
+   "telle que sont, était",
+   "telle que sont, était."
+  ],
+  [
+   "que-conjonction",
+   "des subordonnée :",
+   "des subordonnées :"
+  ],
+  [
+   "que-conjonction",
+   "A part les",
+   "À part les"
+  ],
+  [
+   "que-conjonction",
+   "bénédiction, etc.).",
+   "bénédiction, etc."
+  ],
+  [
+   "2-1-26-compte-conte",
+   "être du loin du compte",
+   "être loin du compte"
+  ],
+  [
+   "2-1-26-compte-conte",
+   "se rendre de compte de",
+   "se rendre compte de"
+  ],
+  [
+   "2-1-26-compte-conte",
+   "la cour des comptes",
+   "la Cour des comptes"
+  ],
+  [
+   "accord-du-participe-passe-entre-deux-que-ou-entre-que-et-qui",
+   "auquel renvoi \"qui\"",
+   "auquel renvoie \"qui\""
+  ],
+  [
+   "accord-du-participe-passe-entre-deux-que-ou-entre-que-et-qui",
+   "Ce ne sont pas les hommes...que j'avais prévu mais qui viendraient la proposition avec son sujet les hommes auquel renvoie qui.",
+   "Ce que j'avais prévu, ce ne sont pas les hommes, mais la proposition « qui viendraient » avec son sujet les hommes, auquel renvoie qui."
+  ],
+  [
+   "accord-du-participe-passe-entre-deux-que-ou-entre-que-et-qui",
+   "\"que\" (le premier), est",
+   "\"que\" (le premier) est"
+  ],
+  [
+   "2-1-95-son-sont",
+   "Nous sommes heureux Les maires seront élus",
+   "Nous sommes heureux. Les maires seront élus."
+  ],
+  [
+   "pluriel-des-adjectifs",
+   "les adjectifs relatifs les adjectifs",
+   "les adjectifs relatifs, les adjectifs"
+  ],
+  [
+   "pluriel-des-adjectifs",
+   "fatals, bancals, finals, navals",
+   "banals, bancals, fatals, finals, natals, navals"
+  ],
+  [
+   "pluriel-des-adjectifs",
+   "matinal, natal, pascal",
+   "matinal, pascal"
+  ],
+  [
+   "2-1-36-entrain-en-train",
+   "une préposition le plus souvent",
+   "une préposition, le plus souvent"
+  ],
+  [
+   "accord-du-verbe-avec-ce",
+   "le pouvoir l'ambition",
+   "le pouvoir, l'ambition"
+  ],
+  [
+   "5-5-03-pluriel-des-noms-et-adjectifs-en-al",
+   "virginal",
+   ""
+  ],
+  [
+   "1-1-19-le-conditionnel",
+   "un entretien auprès du directeur",
+   "un entretien avec le directeur"
+  ],
+  [
+   "2-1-97-tache-tache",
+   "une pigmentation Tache",
+   "une pigmentation. Tache"
+  ],
+  [
+   "2-1-83-reine-rene-renne",
+   "La reine élisabeth",
+   "La reine Élisabeth"
+  ],
+  [
+   "2-1-84-repaire-repere",
+   "le refuge qu'il",
+   "le refuge, qu'il"
+  ],
+  [
+   "principales-valeurs-du-conditionnel-passe",
+   "Une opinion au conditionnel passé est présentée sous une forme atténuée.",
+   "Une information non confirmée est présentée avec réserve au conditionnel passé."
+  ],
+  [
+   "2-1-44-gene-gene",
+   "électrogène, fumigène",
+   "électrogène, fumigène."
+  ],
+  [
+   "2-1-44-gene-gene",
+   "un être sans gêne",
+   "un être sans-gêne"
+  ],
+  [
+   "2-2-07-collision-collusion",
+   "à propos de moyen de transport",
+   "à propos de moyens de transport"
+  ],
+  [
+   "2-1-18-cession-session",
+   "Une cession : un don",
+   "Une cession : un transfert"
+  ],
+  [
+   "presentatifs-voici-voila",
+   "l'impératif de \"vois\"",
+   "l'impératif \"vois\""
+  ],
+  [
+   "presentatifs-voici-voila",
+   "ils sont préposition",
+   "ils sont prépositions"
+  ],
+  [
+   "2-1-91-serein-serin",
+   "Elle restait sereine",
+   "Elle restait sereine."
+  ],
+  [
+   "la-proposition-incise",
+   "la plupart du temps, courte,",
+   "la plupart du temps courte,"
+  ],
+  [
+   "la-proposition-incise",
+   "d'ordre scénique \"Je",
+   "d'ordre scénique : \"Je"
+  ],
+  [
+   "4-2-16-les-noms-de-jour-et-de-mois",
+   "des noms, qui tout comme les autres noms ont",
+   "des noms qui, tout comme les autres noms, ont"
+  ],
+  [
+   "4-2-16-les-noms-de-jour-et-de-mois",
+   "la tournure avec des mois de",
+   "la tournure avec des mois de."
+  ],
+  [
+   "2-1-68-pate-patee",
+   "pâté de maison.",
+   "pâté de maisons."
+  ],
+  [
+   "nominalisation",
+   "d'un épithète",
+   "d'une épithète"
+  ],
+  [
+   "liste-de-noms-composes-courants",
+   "des garde-cotes",
+   "des garde-côtes"
+  ],
+  [
+   "liste-de-noms-composes-courants",
+   "des gardes-pêches",
+   "des gardes-pêche"
+  ],
+  [
+   "liste-de-noms-composes-courants",
+   "un quais-délit",
+   "un quasi-délit"
+  ],
+  [
+   "liste-de-noms-composes-courants",
+   "une couvre-chaussure",
+   "un couvre-chaussure"
+  ],
+  [
+   "liste-de-noms-composes-courants",
+   "un bateau citerne",
+   "un bateau-citerne"
+  ],
+  [
+   "6-3-01-la-feminisation-des-noms-de-metiers",
+   "Bien que la forme soit,",
+   "Bien que la forme existe,"
+  ],
+  [
+   "6-3-01-la-feminisation-des-noms-de-metiers",
+   "du gouvernement ce qui",
+   "du gouvernement, ce qui"
+  ],
+  [
+   "1-1-15-avoir-ou-etre-aux-temps-composes",
+   "Les verbes conjugués avoir",
+   "Les verbes conjugués avec avoir"
+  ],
+  [
+   "subjonctif-remplacement-de-la-subordonne-completive-par-une-proposition-infinitive",
+   "J'espère que je réussirai tôt.",
+   "J'espère que je partirai tôt."
+  ],
+  [
+   "noms-collectifs",
+   "d'être ou d'objets",
+   "d'êtres ou d'objets"
+  ],
+  [
+   "noms-collectifs",
+   "un bloc indéterminé comme un ensemble",
+   "un bloc indéterminé, comme un ensemble"
+  ],
+  [
+   "noms-collectifs",
+   "Avec les nombres proches des numéraux",
+   "Avec les noms proches des numéraux"
+  ],
+  [
+   "3-1-11-ce-que-quest-ce-que",
+   "demander, ignorer, savoir",
+   "demander, ignorer, savoir."
+  ],
+  [
+   "4-2-19-meme",
+   "Les soeurs",
+   "Les sœurs"
+  ],
+  [
+   "2-1-79-quel-quelle",
+   "dans les locutions quel et je ne sais quel",
+   "dans les locutions n'importe quel et je ne sais quel"
+  ],
+  [
+   "vocabulaire-courir-aide",
+   "courir un zèbre.",
+   "courir comme un zèbre."
+  ],
+  [
+   "subordonnee-complement-d-objet",
+   "Il assiste quiconque le nécessite.",
+   "Il assiste quiconque en a besoin."
+  ],
+  [
+   "5-3-03-trait-dunion-syntaxique",
+   "pas de trait d'union après entre ce et que",
+   "pas de trait d'union entre ce et que"
+  ],
+  [
+   "5-3-03-trait-dunion-syntaxique",
+   "Le t- euphonique",
+   "Le t euphonique"
+  ],
+  [
+   "place-du-sujet",
+   "un pronom personnel \"ce\" ou \"on\", le sujet",
+   "un pronom personnel, \"ce\" ou \"on\", le sujet"
+  ],
+  [
+   "place-du-sujet",
+   "Si l' interrogatif",
+   "Si l'interrogatif"
+  ],
+  [
+   "4-2-40-vingt",
+   "Cela vous peut vous coûter",
+   "Cela peut vous coûter"
+  ],
+  [
+   "2-2-23-esquisser-esquiver",
+   "d'oeuvres artistiques",
+   "d'œuvres artistiques"
+  ],
+  [
+   "2-2-23-esquisser-esquiver",
+   "de son oeuvre",
+   "de son œuvre"
+  ],
+  [
+   "accord-du-participe-passe-avec-un-adverbe-de-quantite",
+   "l'attention porté par",
+   "l'attention portée par"
+  ],
+  [
+   "accord-du-participe-passe-avec-un-adverbe-de-quantite",
+   "En fait, l' adverbe",
+   "En fait, l'adverbe"
+  ],
+  [
+   "accord-du-participe-passe-avec-un-adverbe-de-quantite",
+   "ou l' adverbe",
+   "ou l'adverbe"
+  ],
+  [
+   "accord-du-participe-passe-cas-dinvariabilite",
+   "non-compris",
+   "non compris"
+  ],
+  [
+   "accord-du-participe-passe-cas-dinvariabilite",
+   "entre virgules, n'a aucune",
+   "entre virgules n'a aucune"
+  ],
+  [
+   "3-1-17-de-nobiliaire",
+   "abbé, général)",
+   "abbé, général)."
+  ],
+  [
+   "regle-1-3-2-4",
+   "concordance des temps,.",
+   "concordance des temps."
+  ],
+  [
+   "2-1-73-plan-plant",
+   "« projet » Au premier plan",
+   "« projet ». Au premier plan"
+  ],
+  [
+   "5-2-02-la-majuscule-dans-les-titres-douvres",
+   "aux adjectifs qui le précèdent",
+   "aux adjectifs qui le précèdent."
+  ],
+  [
+   "accord-du-participe-passe-avec-la-particule-l",
+   "le participe reste invariable Il est plus fort",
+   "le participe reste invariable : Il est plus fort"
+  ],
+  [
+   "2-1-32-decrepi-decrepit",
+   "fini, franchi",
+   "fini, franchi."
+  ],
+  [
+   "3-1-35-malgre",
+   "malgré s'emploie avec que dans une locution conjonctive introduisant des subordonnées au subjonctif.",
+   "malgré s'emploie avec que pour former une locution conjonctive ; malgré que introduit des subordonnées au subjonctif."
+  ],
+  [
+   "accord-de-l-adjectif-de-couleur",
+   "Des yeux bleu vert",
+   "Des yeux bleu-vert"
+  ],
+  [
+   "3-1-06-au-ou-en-avec-des-noms-de-pays",
+   "aux états-Unis",
+   "aux États-Unis"
+  ],
+  [
+   "2-1-51-lacer-lasser",
+   "hélas, lassitude",
+   "hélas, lassitude."
+  ],
+  [
+   "2-1-30-date-datte",
+   "dateur, horodateur",
+   "dateur, horodateur."
+  ],
+  [
+   "coordination-definitions",
+   "de même statut. ( sujet",
+   "de même statut (sujet"
+  ],
+  [
+   "coordination-definitions",
+   "indépendante, principales",
+   "indépendantes, principales"
+  ],
+  [
+   "4-2-20-mille",
+   "Mille, tout comme les autres déterminants cardinaux est invariable",
+   "Mille, comme la plupart des déterminants cardinaux, est invariable"
+  ],
+  [
+   "participe-present-adjectif-verbal-gerondif",
+   "obéissants à leurs parents",
+   "obéissant à leurs parents"
+  ],
+  [
+   "participe-present-adjectif-verbal-gerondif",
+   "D) La forme en -ant est adjectif verbal",
+   "b) La forme en -ant est adjectif verbal"
+  ],
+  [
+   "participe-present-adjectif-verbal-gerondif",
+   "Les boeufs",
+   "Les bœufs"
+  ],
+  [
+   "liste-des-verbes-du-2-groupe",
+   "s'abrutit",
+   "s'abrutir"
+  ],
+  [
+   "liste-des-verbes-du-2-groupe",
+   "intervenir",
+   "intervertir"
+  ],
+  [
+   "liste-des-verbes-du-2-groupe",
+   "sévir, sortir,",
+   "sévir, sortir (terme de droit : produire un effet),"
+  ],
+  [
+   "meme-adjectif-pronom-adverbe-2",
+   "de Sofiane, le",
+   "de Sofiane le"
+  ],
+  [
+   "meme-adjectif-pronom-adverbe-2",
+   "la véracité des faits présentés.",
+   "la véracité des faits présentés. »"
+  ],
+  [
+   "meme-adjectif-pronom-adverbe-2",
+   "de l'actrice j'ai",
+   "de l'actrice, j'ai"
+  ],
+  [
+   "meme-adjectif-pronom-adverbe-2",
+   "A partir de ce jour, les bons élèves même refusèrent d'obéir",
+   "À partir de ce jour, les bons élèves même refusèrent d'obéir."
+  ],
+  [
+   "6-3-02-la-formation-du-feminin",
+   "un député -> une députée un magistrat -> une magistrate un accordeur -> une accordeuse Lorsqu'il",
+   "un député -> une députée ; un magistrat -> une magistrate ; un accordeur -> une accordeuse. Lorsqu'il"
+  ],
+  [
+   "2-1-98-tant-temps",
+   "tant de que, «tellement de que»",
+   "tant de… que, «tellement de… que»"
+  ],
+  [
+   "feminin-des-noms",
+   "\"et'",
+   "\"et\""
+  ],
+  [
+   "feminin-des-noms",
+   " Nègre, négresse.",
+   ""
+  ],
+  [
+   "locutions2-explications",
+   "A la tombée du jour",
+   "À la tombée du jour"
+  ],
+  [
+   "locutions2-explications",
+   "Attendre en marchant (ou faire les cent pas).",
+   "Frapper le sol de ses pieds pour les réchauffer ; par extension, attendre longtemps debout."
+  ],
+  [
+   "3-1-15-de-ce-que-que",
+   "Je profite de ce que vous soyez tous réunis (et non je profite que vous soyez tous réunis)",
+   "Je profite de ce que vous êtes tous réunis (et non je profite que vous êtes tous réunis)"
+  ],
+  [
+   "3-1-15-de-ce-que-que",
+   "valeur de causale",
+   "valeur causale"
+  ],
+  [
+   "2-1-80-qui-quil",
+   "mais on ne pourra avoir",
+   "Mais on ne pourra avoir"
+  ],
+  [
+   "accord-du-verbe-avec-qui",
+   "s'accorde en genre et en nombre",
+   "s'accorde en personne et en nombre"
+  ],
+  [
+   "accord-du-verbe-avec-qui",
+   "- si la proposition principale est négative",
+   "- la proposition principale est négative"
+  ],
+  [
+   "5-1-10-les-espaces-et-la-ponctuation",
+   "ouvrant ou fermé",
+   "ouvrant ou fermant"
+  ],
+  [
+   "conjugaison-interrogative",
+   "(Eût-il dormi autant ?).",
+   "(Eût-il dormi autant ?))."
+  ],
+  [
+   "2-2-14-differencier-differer",
+   "différer, signifie",
+   "différer signifie"
+  ],
+  [
+   "4-2-04-cent",
+   "Cela vous peut vous coûter",
+   "Cela peut vous coûter"
+  ],
+  [
+   "4-2-04-cent",
+   "Les cent jours de Napoléon à Sainte-Hélène",
+   "Les cent jours de Napoléon"
+  ],
+  [
+   "4-2-04-cent",
+   "de page, d'années",
+   "de page, d'année."
+  ],
+  [
+   "2-2-06-bribes-bride",
+   "de conversations Il",
+   "de conversations. Il"
+  ],
+  [
+   "2-1-43-fut-ce-fusse-fussent",
+   "l'imparfait subjonctif",
+   "l'imparfait du subjonctif"
+  ],
+  [
+   "2-1-71-peut-etre-peut-etre",
+   "remplaçable par pouvait, peuvent",
+   "remplaçable par pouvait, peuvent."
+  ],
+  [
+   "2-1-38-faim-fin",
+   "affamé, famine",
+   "affamé, famine."
+  ],
+  [
+   "2-1-38-faim-fin",
+   "finir, final",
+   "finir, final."
+  ],
+  [
+   "2-2-25-falloir-valoir",
+   "On peut retenir que mieux ne peut s'employer qu'avec un verbe exprimant une valeur.",
+   "On peut retenir que, dans cette tournure impersonnelle, mieux s'emploie avec valoir et jamais avec falloir."
+  ],
+  [
+   "3-1-39-mise-en-relief",
+   "c'est qui (",
+   "c'est… qui ("
+  ],
+  [
+   "3-1-39-mise-en-relief",
+   "et c'est que (",
+   "et c'est… que ("
+  ],
+  [
+   "2-1-09-balade-ballade",
+   "ou se promener, flâner",
+   "ou se promener, flâner."
+  ],
+  [
+   "2-1-19-cet-cette",
+   "un fille",
+   "une fille"
+  ],
+  [
+   "2-1-61-pain-pin",
+   "du pain d'épices Par",
+   "du pain d'épices. Par"
+  ],
+  [
+   "2-1-61-pain-pin",
+   "de poisson Un",
+   "de poisson. Un"
+  ],
+  [
+   "accord-du-determinant",
+   "Tout parent allié ou ami",
+   "Tout parent, allié ou ami"
+  ],
+  [
+   "3-1-45-pareil",
+   "à un nom ou à pronom",
+   "à un nom ou à un pronom"
+  ],
+  [
+   "3-1-45-pareil",
+   "Sa soeur",
+   "Sa sœur"
+  ],
+  [
+   "verbes-defectifs",
+   "Quelques verbes impersonnels entrent aussi dans cette catégorie : advenir, braire, bruire, éclore, falloir, paître, pleuvoir.",
+   "Entrent aussi dans cette catégorie les verbes impersonnels falloir et pleuvoir, ainsi que advenir, braire, éclore et paître."
+  ],
+  [
+   "subordonnee-attribut",
+   "\"qui\" à le sens",
+   "\"qui\" a le sens"
+  ],
+  [
+   "subordonnee-attribut",
+   "verbes d'attribution",
+   "verbes attributifs"
+  ],
+  [
+   "subordonnee-attribut",
+   "n'est pas qui vous pensez",
+   "n'est pas qui vous pensez."
+  ],
+  [
+   "2-2-20-empire-emprise",
+   "On dit cependant dans ce sens plus couramment sous l'empire de que sous l'emprise de.",
+   "On dit dans ce sens sous l'empire de (soutenu) ou, plus couramment aujourd'hui, sous l'emprise de."
+  ],
+  [
+   "passe-proche",
+   "auquel ajoute",
+   "auquel on ajoute"
+  ],
+  [
+   "passe-proche",
+   "Il vient de mettre la machine à laver.",
+   "Il vient de mettre la machine à laver en marche."
+  ],
+  [
+   "subjonctif-apres-certains-verbes",
+   "tout que ...",
+   "tout ... que"
+  ],
+  [
+   "subjonctif-apres-certains-verbes",
+   "défendre, dire, empêcher, persuader, permettre à quelqu'un de faire quelque chose.",
+   "défendre, dire, permettre à quelqu'un de faire quelque chose ; empêcher, persuader quelqu'un de faire quelque chose."
+  ],
+  [
+   "subjonctif-emploi-du-subjonctif-dans-les-propositions-subordonnees-completives",
+   "ordonner, exiger, compter",
+   "ordonner, exiger"
+  ],
+  [
+   "diff-douter",
+   "ou Que vous avez",
+   "ou que vous avez"
+  ],
+  [
+   "3-1-31-le-sujet-de-linfinitif",
+   "chanter ce choeur",
+   "chanter ce chœur"
+  ],
+  [
+   "3-1-31-le-sujet-de-linfinitif",
+   "(ce choeur",
+   "(ce chœur"
+  ],
+  [
+   "1-2-05-la-proposition-conjonctive",
+   "Les conjonctions autre que que",
+   "Les conjonctions autres que que"
+  ],
+  [
+   "1-2-05-la-proposition-conjonctive",
+   "Il avait émis l'idée de cela",
+   "Nous avons émis l'idée de cela"
+  ],
+  [
+   "la-proposition-completive-par-que",
+   "\"à savoir que\". (Je",
+   "\"à savoir que\"). (Je"
+  ],
+  [
+   "la-proposition-completive-par-que",
+   "dépend, que tu réussisses",
+   "dépend que tu réussisses"
+  ],
+  [
+   "la-proposition-completive-par-que",
+   "Je suis certain que tu comprendras",
+   "Je suis certain que tu comprendras."
+  ],
+  [
+   "la-proposition-completive-par-que",
+   "Les hommes sont plus heureux qu'ils ne le croient.",
+   "Je suis heureux que tu sois revenu."
+  ],
+  [
+   "accord-du-participe-passe-suivi-d-un-infinitif",
+   "...par les ouvriers.",
+   "...par les ouvriers)."
+  ],
+  [
+   "accord-du-participe-passe-suivi-d-un-infinitif",
+   "se rapporte à l'infinitif le participe",
+   "se rapporte à l'infinitif, le participe"
+  ],
+  [
+   "5-4-04-laccent-circonflexe",
+   "quand il n'y en pas besoin. on ne met",
+   "quand il n'y en a pas besoin. On ne met"
+  ],
+  [
+   "5-4-04-laccent-circonflexe",
+   "(en dehors des formes de la conjugaison énoncées ci-dessus)",
+   "(en dehors des formes de la conjugaison énoncées ci-dessus et de quelques mots où il évite une confusion : dû, mûr, sûr, jeûne, crû de croître)"
+  ],
+  [
+   "1-1-01-les-parties-du-discours-generalites",
+   "(loin, adverbe s'emploie",
+   "(loin, adverbe, s'emploie"
+  ],
+  [
+   "pronoms-possessifs-categories",
+   "** se dit uniquement au féminin pluriel",
+   "** au féminin, il n'y a de forme contractée qu'au pluriel (au singulier : à la mienne, de la mienne)"
+  ],
+  [
+   "5-4-03-laccent-grave",
+   "suivi d'une e muet",
+   "suivi d'un e muet"
+  ],
+  [
+   "5-4-03-laccent-grave",
+   "[¨]",
+   "[ɛ]"
+  ],
+  [
+   "5-4-03-laccent-grave",
+   "du s de pluriel. près (comparez avec des prés)",
+   "du s de pluriel : près (comparez avec des prés)"
+  ],
+  [
+   "3-1-51-si-conjonction",
+   "“ Tu ne viens pas ?",
+   "Tu ne viens pas ?"
+  ],
+  [
+   "3-1-51-si-conjonction",
+   "“ Si.",
+   "Si."
+  ],
+  [
+   "2-1-67-parti-partie",
+   "regroupement de personne »",
+   "regroupement de personnes »"
+  ],
+  [
+   "2-1-67-parti-partie",
+   "C'est par stratégie, qu'ils",
+   "C'est par stratégie qu'ils"
+  ],
+  [
+   "elision",
+   "l'article\"le\"",
+   "l'article \"le\""
+  ],
+  [
+   "2-1-96-sur-sur",
+   "(certain, assuré, faible)",
+   "(certain, assuré, fiable)"
+  ],
+  [
+   "2-1-93-soi-soit",
+   "au présent de l'indicatif",
+   "au présent du subjonctif"
+  ],
+  [
+   "4-2-29-quel",
+   "quelle est maintenant secrétaire",
+   "quelle est maintenant traductrice"
+  ],
+  [
+   "4-2-29-quel",
+   "au parlement européen",
+   "au Parlement européen"
+  ],
+  [
+   "2-2-29-partial-impartial-partiel",
+   "en le décomposant im + partial",
+   "en le décomposant en im + partial"
+  ],
+  [
+   "5-1-08-la-virgule",
+   "pour la mettre en relief",
+   "pour le mettre en relief"
+  ],
+  [
+   "3-1-54-y-pronom",
+   "Y vient toujours après les autres pronoms compléments.",
+   "Y vient toujours après les autres pronoms compléments, sauf en (il y en a)."
+  ],
+  [
+   "3-1-54-y-pronom",
+   "Les pronoms des premières personnes du singulier",
+   "Les pronoms des deux premières personnes du singulier"
+  ],
+  [
+   "3-1-54-y-pronom",
+   "À l'impératif quoique",
+   "À l'impératif, quoique"
+  ],
+  [
+   "2-1-54-maitre-metre",
+   "maître d'oeuvre",
+   "maître d'œuvre"
+  ],
+  [
+   "3-1-47-place-du-pronom-personnel-a-limperatif",
+   "Ne les recevrons pas",
+   "Ne les recevons pas"
+  ],
+  [
+   "3-1-47-place-du-pronom-personnel-a-limperatif",
+   "se placent après,",
+   "se placent après."
+  ],
+  [
+   "2-2-28-paraphrase-periphrase",
+   "opéra du XVIIe siècle",
+   "opéra du XVIIIe siècle"
+  ],
+  [
+   "2-1-02-affaire-a-faire",
+   "la préposition : avoir à faire à quelque chose",
+   "la préposition (et non avoir à faire à quelque chose)"
+  ],
+  [
+   "2-2-19-eminent-imminent",
+   "éminent : supérieur",
+   "Éminent : supérieur"
+  ],
+  [
+   "2-2-19-eminent-imminent",
+   "éminent signifie",
+   "Éminent signifie"
+  ],
+  [
+   "5-1-11-les-abreviations",
+   "Me pour maître",
+   "Mᵉ pour maître"
+  ],
+  [
+   "5-1-05-les-points-de-suspension",
+   "d'une interruption, un sous-entendu",
+   "d'une interruption, d'un sous-entendu"
+  ],
+  [
+   "l-un-ou-et-l-autre-tel-ou-et-tel-etc",
+   "avec \"l'un et l'autre\", \"tel et tel\" et \"ni l'un ni l'autre\" suivis",
+   "avec \"l'un et l'autre\" et \"tel et tel\" suivis"
+  ],
+  [
+   "2-1-57-mite-mythe",
+   "les récits imaginaires Le mythe",
+   "les récits imaginaires. Le mythe"
+  ],
+  [
+   "4-2-26-personne",
+   "sa soeur",
+   "sa sœur"
+  ],
+  [
+   "3-1-19-de-en",
+   "Un coeur de pierre",
+   "Un cœur de pierre"
+  ],
+  [
+   "3-1-19-de-en",
+   "Un coeur en or",
+   "Un cœur en or"
+  ],
+  [
+   "grammaire-ii-32-aide-explications-10",
+   "Baudelaire",
+   "Musset"
+  ],
+  [
+   "grammaire-ii-32-aide-explications-10",
+   "pourvu qu'il y (AVOIR) ait",
+   "pourvu qu'on (AVOIR) ait"
+  ],
+  [
+   "grammaire-ii-32-aide-explications-5",
+   "POUR QUE, conjonction de but",
+   "POUR QUE, conjonction de conséquence (après trop)"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "en plus",
+   "en plus de"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "dans but de",
+   "dans le but de"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "son grand âge. il n'a pas pu",
+   "son grand âge, il n'a pas pu"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "moyennant / au prix / de /",
+   "moyennant / au prix de /"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "des oranges g 10 F",
+   "des oranges à 10 F"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "i1 a eu sa maison",
+   "il a eu sa maison"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "le nature est",
+   "la nature est"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "au dehors de sa cage",
+   "au-dehors de sa cage"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "à l'extérieur de la pièce.",
+   "à l'extérieur de la pièce ?"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "sur en haut de",
+   "sur / en haut de"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "c ;: assieds-toi",
+   "- assieds-toi"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "chat a grimpé",
+   "- le chat a grimpé"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   ":-i planté un drapeau au sommet de",
+   "- il a planté un drapeau au sommet de la"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "mener, pièce sous le :o-t.",
+   "- une pièce sous le toit"
+  ],
+  [
+   "principales-prepositions-et-locutions-prepositives",
+   "- l maison est en bas ce la route 1H chat dort au-dessous du fit.",
+   "- la maison est en bas de la route ; le chat dort au-dessous du lit."
+  ],
+  [
+   "pronoms-caracteristiques",
+   "Sub. complétive. Il le faut.",
+   "Sub. complétive. --> Il le faut."
+  ],
+  [
+   "on-emploie-le-mode-subjonctif",
+   "compter que",
+   "ne pas compter que"
+  ],
+  [
+   "on-emploie-le-mode-subjonctif",
+   "quelque que",
+   "quelque... que"
+  ],
+  [
+   "on-emploie-le-mode-subjonctif",
+   "(+ subjonctif) voir exemple",
+   "(+ subjonctif)"
+  ],
+  [
+   "on-emploie-le-mode-subjonctif",
+   "(subordonnée en début de phrase) voir exemple",
+   "(subordonnée en début de phrase)"
+  ],
+  [
+   "4-1-09-accord-du-partisipe-passe-avec-un-infinitif",
+   "le COD ne rapporte pas",
+   "le COD ne se rapporte pas"
+  ],
+  [
+   "fonctions-des-subordonnees",
+   "subordonnée sujet apparent, sujet réel.",
+   "subordonnée sujet réel (il = sujet apparent)."
+  ],
+  [
+   "fonctions-des-subordonnees",
+   "comparative et conditionnelle.",
+   "comparative et conditionnelle)."
+  ],
+  [
+   "locutions1-explications",
+   "qui d'affole",
+   "qui s'affole"
+  ],
+  [
+   "locutions1-explications",
+   "A un moment de",
+   "À un moment de"
+  ],
+  [
+   "2-1-81-quoique-quoi-que",
+   "quoi que soit",
+   "quoi que ce soit"
+  ],
+  [
+   "4-2-09-demi",
+   "Il a dû» attendre",
+   "Il a dû attendre"
+  ],
+  [
+   "4-2-09-demi",
+   "une demi-heure Il prend",
+   "une demi-heure. Il prend"
+  ],
+  [
+   "3-1-52-superlatif",
+   "le plus habilement qu'il soit",
+   "le plus habilement qui soit"
+  ],
+  [
+   "2-1-21-chair-chaire-cher-chere",
+   "avoir la chair de poule être bien en chair : « être rondelet » chair à saucisse les plaisirs de la chair en chair et en os",
+   "avoir la chair de poule ; être bien en chair : « être rondelet » ; chair à saucisse ; les plaisirs de la chair ; en chair et en os."
+  ],
+  [
+   "2-1-21-chair-chaire-cher-chere",
+   "Ces investissements ne m'ont pas coûté très cher.",
+   "Ces investissements sont très chers."
+  ],
+  [
+   "accord-de-l-adjectif-possessif",
+   "(ta, votre, tes,vos)",
+   "(ton, ta, tes, votre, vos)"
+  ],
+  [
+   "accord-de-l-adjectif-possessif",
+   "(sa, leur, ses, leurs)",
+   "(son, sa, ses, leur, leurs)"
+  ],
+  [
+   "1-2-01-la-phrase",
+   "àl'écrit",
+   "À l'écrit"
+  ],
+  [
+   "participe-passe-definition",
+   "Le participe passé à la même forme",
+   "Le participe passé a la même forme"
+  ],
+  [
+   "participe-passe-definition",
+   "endormie) on parle",
+   "endormie) ; on parle"
+  ],
+  [
+   "4-2-15-lequel",
+   "auquel nous nous sommes",
+   "auquel nous sommes"
+  ],
+  [
+   "4-2-15-lequel",
+   "auxquels nous nous sommes",
+   "auxquels nous sommes"
+  ],
+  [
+   "2-1-75-poing-point",
+   "dà point",
+   "à point"
+  ],
+  [
+   "2-2-24-evoquer-invoquer",
+   "évoquer : rappeler",
+   "Évoquer : rappeler"
+  ],
+  [
+   "2-2-24-evoquer-invoquer",
+   "évoquer signifie",
+   "Évoquer signifie"
+  ],
+  [
+   "2-2-24-evoquer-invoquer",
+   "en appeler à , recourir à , prétexter",
+   "en appeler à, recourir à, prétexter"
+  ],
+  [
+   "2-2-17-elucider-eluder",
+   "élucider : résoudre",
+   "Élucider : résoudre"
+  ],
+  [
+   "2-2-17-elucider-eluder",
+   "élucider signifie",
+   "Élucider signifie"
+  ],
+  [
+   "2-2-17-elucider-eluder",
+   "élucider est construit",
+   "Élucider est construit"
+  ],
+  [
+   "2-2-17-elucider-eluder",
+   "éluder : esquiver",
+   "Éluder : esquiver"
+  ],
+  [
+   "2-2-17-elucider-eluder",
+   "éluder signifie «",
+   "Éluder signifie «"
+  ],
+  [
+   "2-2-17-elucider-eluder",
+   "éluder est construit",
+   "Éluder est construit"
+  ],
+  [
+   "2-2-17-elucider-eluder",
+   "éluder signifiait",
+   "Éluder signifiait"
+  ],
+  [
+   "2-2-17-elucider-eluder",
+   "que l'on retrouve lucide",
+   "que l'on retrouve dans lucide"
+  ],
+  [
+   "2-1-59-on-ont",
+   "Si on vous en parle, faites-le moi",
+   "Si on vous en parle, faites-le-moi"
+  ],
+  [
+   "2-1-59-on-ont",
+   "Si elle vous en parle, faites-le moi",
+   "Si elle vous en parle, faites-le-moi"
+  ],
+  [
+   "conjugaison-du-plus-que-parfait-du-subjonctif",
+   "on fût levé(e)",
+   "on se fût levé(e)"
+  ],
+  [
+   "des-plus-des-moins-des-mieux",
+   "du même type \"Un homme des plus intelligents est en fait Un homme de l'ensemble des hommes les plus intelligents.",
+   "du même type : « Un homme des plus intelligents » est en fait « un homme de l'ensemble des hommes les plus intelligents »."
+  ],
+  [
+   "3-1-41-ne-que",
+   "Lorsqu'on peut placer ne",
+   "Lorsqu'on ne peut pas placer ne"
+  ],
+  [
+   "3-1-41-ne-que",
+   "(ou parfois de rien)",
+   "(ou parfois rien)"
+  ],
+  [
+   "4-2-02-autre",
+   "vous autres pendant",
+   "vous autres, pendant"
+  ],
+  [
+   "2-1-63-palais-palet",
+   "de l'élysée",
+   "de l'Élysée"
+  ],
+  [
+   "2-1-58-moi-mois",
+   "écris-moi",
+   "Écris-moi"
+  ],
+  [
+   "2-1-58-moi-mois",
+   "écris-nous",
+   "Écris-nous"
+  ],
+  [
+   "2-2-10-consommer-consumer",
+   "de la viande Un moteur",
+   "de la viande. Un moteur"
+  ],
+  [
+   "2-1-70-pause-pose",
+   "arrêt Faire",
+   "arrêt. Faire"
+  ],
+  [
+   "2-1-08-bai-baie",
+   "Un églantier couverts",
+   "Un églantier couvert"
+  ],
+  [
+   "3-1-38-mieux",
+   "plus bien c'est",
+   "plus bien ce sera"
+  ],
+  [
+   "4-2-18-maint",
+   "reprises. A",
+   "reprises."
+  ],
+  [
+   "4-2-18-maint",
+   "près maintes hésitations",
+   "Après maintes hésitations"
+  ],
+  [
+   "4-2-18-maint",
+   "plusieurs, beaucoup de",
+   "plusieurs, beaucoup de."
+  ],
+  [
+   "1-3-10-lapostrophe",
+   "introduite par : Ô amis",
+   "introduite par ô : Ô amis"
+  ],
+  [
+   "4-2-10-des-plus-tres",
+   "se met toujours au pluriel.",
+   "se met au pluriel, sauf s'il se rapporte à un pronom neutre (ce n'est pas des plus facile)."
+  ],
+  [
+   "diff-croire",
+   "dans ses capacité,",
+   "dans ses capacités,"
+  ],
+  [
+   "diff-croire",
+   "qu'il l'ai fait exprès",
+   "qu'il l'ait fait exprès"
+  ],
+  [
+   "diff-croire",
+   "A la forme affirmative, croire que suivi d'une subordonnée à l'indicatif.",
+   "À la forme affirmative, croire que est suivi d'une subordonnée à l'indicatif."
+  ],
+  [
+   "diff-croire",
+   "Les mêmes principes concernent le choix",
+   "Les mêmes principes concernant le choix"
+  ],
+  [
+   "diff-croire",
+   "nécessaire selon vous ?",
+   "nécessaire selon vous ?\""
+  ],
+  [
+   "verbes-les-3-groupes",
+   "o ceux qui terminent en -IR",
+   "o ceux qui se terminent en -IR"
+  ],
+  [
+   "verbes-les-3-groupes",
+   "aim-ent).",
+   "aim-ent."
+  ],
+  [
+   "verbes-les-3-groupes",
+   "finiss-ons).",
+   "finiss-ons."
+  ],
+  [
+   "verbes-les-3-groupes",
+   "2) Troisième groupe",
+   "4) Troisième groupe"
+  ],
+  [
+   "analyse-de-la-phrase-grammaire",
+   "voix active - 1er groupe",
+   "voix active - 3e groupe"
+  ],
+  [
+   "analyse-de-la-phrase-grammaire",
+   "Etant donné",
+   "Étant donné"
+  ],
+  [
+   "3-1-40-ne-expletif",
+   "que le pouvoir ne d'achat diminue",
+   "que le pouvoir d'achat ne diminue"
+  ],
+  [
+   "5-1-09-les-signes-de-ponctuation-par-paires",
+   "Le point final tient lieu de deuxième tiret. On plante au printemps les fleurs vivaces – pensées, impatiences, etc. Avec un traitement de textes, on veillera à ne pas confondre le tiret et le trait d'union : le tiret est plus long que le trait d'union. Le chou-fleur est comestible (trait d'union pour le nom composé). Le chou – fleur de la plante du même nom – est comestible (tiret encadrant un élément annexe).",
+   ""
+  ],
+  [
+   "5-1-09-les-signes-de-ponctuation-par-paires",
+   "recueil de Mallarmé",
+   "poème de Mallarmé"
+  ],
+  [
+   "4-1-04-accord-de-lattrubut",
+   "(le nom agent n'a pas de féminin)",
+   "(le nom agent peut rester au masculin ; on emploie aussi le féminin agente)"
+  ],
+  [
+   "4-2-28-possible",
+   "un adjectif est au pluriel",
+   "un adjectif au pluriel"
+  ],
+  [
+   "4-2-28-possible",
+   "il se met toujours au pluriel",
+   "il se met généralement au pluriel"
+  ],
+  [
+   "conjugaison-verbes-en-er",
+   "elle céderait",
+   "elle cèderait"
+  ],
+  [
+   "conjugaison-verbes-en-er",
+   "finale ou non finale 1).",
+   "finale ou non finale."
+  ],
+  [
+   "conjugaison-verbes-en-er",
+   "qui n’est pas finale.",
+   "qui n’est pas finale 1)."
+  ],
+  [
+   "conjugaison-verbes-en-er",
+   "2 VERBES",
+   "2. VERBES"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "les, leur, vous)",
+   "les, leur, nous, vous)"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "Si le verbe à deux compléments",
+   "Si le verbe a deux compléments"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "(Ne le lui prends pas)",
+   "(Ne me le prends pas)"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "en premier Tu le lui",
+   "en premier : Tu le lui"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "dans les temps composés (Nous le",
+   "dans les temps composés) (Nous le"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "Arriverez-vous à lui expliquer)",
+   "Arriverez-vous à lui expliquer ?)"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "1. A un autre",
+   "1. À un autre"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "2. A l'",
+   "2. À l'"
+  ],
+  [
+   "ordre-des-pronoms-personnels",
+   "A moins, voir",
+   "À moins, voir"
+  ],
+  [
+   "vocabulaire-rire-explication",
+   "Vous voulez ... ? rire",
+   "Vous voulez rire ?"
+  ],
+  [
+   "vocabulaire-rire-explication",
+   "Être toujours de bonne humeur",
+   "Avoir toujours une plaisanterie à dire"
+  ],
+  [
+   "4-1-03-accord-de-ladjectif-de-couleur",
+   "maronne",
+   "marronne"
+  ],
+  [
+   "accord-de-coute-valu-et-pese",
+   "dans les sens de \"valoir",
+   "dans le sens de \"valoir"
+  ],
+  [
+   "3-1-46-place-de-la-negation",
+   "Avec verbe à l'infinitif",
+   "Avec un verbe à l'infinitif"
+  ],
+  [
+   "2-1-69-pate-patte",
+   "la jambe inférieure chez l'homme",
+   "la jambe chez l'homme"
+  ],
+  [
+   "2-1-22-champ-chant",
+   "« sans cesse » laisser libre champ à : « libre cours » en champ clos : « en milieu fermé » sur-le-champ",
+   "« sans cesse » ; laisser libre champ à : « laisser libre cours à » ; en champ clos : « en milieu fermé » ; sur-le-champ"
+  ],
+  [
+   "accord-de-l-adjectif-compose",
+   "Les composés, dont le premier adjectif, de formation expressive, se termine par \"o\" ou \"i\" restent invariables (les anglo-saxons,",
+   "Dans les composés dont le premier adjectif se termine par \"o\" ou \"i\", ce premier élément reste invariable ; seul le second s'accorde (les peuples anglo-saxons,"
+  ],
+  [
+   "2-1-23-chour-cour",
+   "le coeur du problème Il",
+   "le coeur du problème. Il"
+  ],
+  [
+   "2-1-41-fond-fonds",
+   "contenu, matière Il",
+   "contenu, matière. Il"
+  ],
+  [
+   "2-1-41-fond-fonds",
+   "stock, liquidité Il",
+   "stock, liquidité. Il"
+  ],
+  [
+   "2-1-41-fond-fonds",
+   "un fonds de garanties",
+   "un fonds de garantie"
+  ],
+  [
+   "2-2-09-conjecture-conjocture",
+   "concours de circonstance »",
+   "concours de circonstances »"
+  ],
+  [
+   "subjonctif-present-subjonctif-passe",
+   "b) réussira",
+   "b) c) réussira"
+  ],
+  [
+   "2-1-85-ressortir",
+   "« faire apparaître »",
+   "« apparaître nettement, résulter »"
+  ],
+  [
+   "2-1-85-ressortir",
+   "Veillez à ne pas confondre ni leur",
+   "Veillez à ne confondre ni leur"
+  ],
+  [
+   "2-1-85-ressortir",
+   "cour d'assise.",
+   "cour d'assises."
+  ],
+  [
+   "2-1-88-satire-satyre",
+   "appartiennent à la tragicomédie grecque",
+   "appartiennent au théâtre grec antique"
+  ],
+  [
+   "2-2-31-personnaliser-personnifier",
+   "« donner les caractères humains à »",
+   "« donner des caractères humains à »"
+  ],
+  [
+   "2-2-36-tenu-tenu",
+   "Bien, (mal) tenu",
+   "Bien (mal) tenu"
+  ],
+  [
+   "2-1-50-la-la",
+   "ce -là et celui-là Ce jour-là",
+   "ce …-là et celui-là. Ce jour-là"
+  ],
+  [
+   "5-2-05-les-points-cardinaux-et-la-majuscule",
+   "120 ° de latitude sud",
+   "20 ° de latitude sud"
+  ],
+  [
+   "accord-du-participe-passe-precede-de-en",
+   "substance \"massière\"",
+   "substance \"massive\""
+  ],
+  [
+   "2-2-22-eruption-irruption",
+   "éruption s'emploie plus",
+   "Éruption s'emploie plus"
+  ],
+  [
+   "2-2-22-eruption-irruption",
+   "éruption s'emploie également",
+   "Éruption s'emploie également"
+  ],
+  [
+   "4-1-06-accord-du-participe-passe-conjugue-avec-etre",
+   "(nous représente des êtres de sexe masculin)",
+   "(nous représente des êtres dont un au moins est de sexe masculin)"
+  ],
+  [
+   "construction-du-participe-present",
+   "ni mot introducteur Dieu",
+   "ni de mot introducteur : Dieu"
+  ],
+  [
+   "superlatif",
+   "extrêmement, etc. placé",
+   "extrêmement\", etc., placé"
+  ],
+  [
+   "5-1-07-les-deux-points",
+   "« l'art n'est que rêve »",
+   "« L'art n'est que rêve. »"
+  ],
+  [
+   "participe-passe-des-temps-surcomposes",
+   "les temps ou le verbe",
+   "les temps où le verbe"
+  ],
+  [
+   "participe-passe-des-temps-surcomposes",
+   "à des faits, qui eux-mêmes antérieurs, s",
+   "à des faits qui, eux-mêmes antérieurs, s"
+  ],
+  [
+   "5-4-01-les-accents",
+   "On ne met jamais d'accent sur une voyelle qui précède une consonne double.",
+   "En règle générale, on ne met pas d'accent sur une voyelle qui précède une consonne double (exceptions : châsse, châssis, enchâsser)."
+  ],
+  [
+   "5-4-01-les-accents",
+   "l'accent ne modifie pas la prononciation.",
+   "l'accent ne modifie souvent pas la prononciation (mais : cote / côte, notre / nôtre)."
+  ],
+  [
+   "juxtaposition-definitions",
+   "est là est peut-être",
+   "et là est peut-être"
+  ],
+  [
+   "5-1-04-le-point-dexclamation",
+   "se terminent par un point simple et non par un point d'exclamation.",
+   "se terminent par un point simple ou, si l'ordre est donné avec force, par un point d'exclamation."
+  ],
+  [
+   "5-1-04-le-point-dexclamation",
+   "(et non viens vite !)",
+   "(ou, avec plus de force : Viens vite !)"
+  ],
+  [
+   "grammaire-ii-32-aide-explications-9",
+   "en cas d'un mauvais fonctionnement",
+   "en cas de mauvais fonctionnement"
+  ],
+  [
+   "accord-du-participe-passe-suivi-d-un-infinitif",
+   "<p class=\"center\"><strong><span class=\"c-red\">Le participe passé laissé suivi d'un infinitif reste invariable</span> : <em>les enfants que tu as laissé partir</em></strong>.</p> <p class=\"center\"><strong><a href=\"http://sweet.ua.pt/~fmart/aparo.htm\" rel=\"noopener\" target=\"_blank\">Source : L'ESSENTIEL DE LA NOUVELLE ORTHOGRAPHE</a></strong></p> ",
+   ""
+  ],
+  [
+   "verbes-defectifs-principaux",
+   "Voir conjugaison ici<br/> Exemple : Prenez garde de choir",
+   "<a href=\"#/regle/verbe-choir\">Voir la conjugaison</a><br/> Exemple : Prenez garde de choir"
+  ],
+  [
+   "subjonctif-apres-certains-verbes",
+   "<td>phrases affirmatives négatives</td> <td>il croit",
+   "<td>phrases affirmatives</td> <td>il croit"
+  ],
+  [
+   "on-emploie-le-mode-subjonctif",
+   "<span class=\"c-red\">trouver anormal</span>",
+   "<span class=\"c-red\">trouver anormal que</span>"
+  ],
+  [
+   "subjonctif-verbes-marquant-la-volonte-le-doute-le-sentiment-l-ordre-le-desir",
+   "<span class=\"c-red\">trouver anormal</span>",
+   "<span class=\"c-red\">trouver anormal que</span>"
+  ],
+  [
+   "verbe-dire",
+   "médire, prédire, redire.</p>",
+   "médire, prédire, redire (mais : vous redites).</p>"
+  ],
+  [
+   "formation-de-l-adverbe-qui-se-termine-par-ment",
+   " <br/> Le site Internet du CCDMD offre un jeu pédagogique « <a href=\"http://www.ccdmd.qc.ca/fr/jeux_pedagogiques/?id=1077&amp;action=animer\" rel=\"noopener\" target=\"_blank\">Musée de la nouvelle orthographe</a> » (à la section « Matériel interactif ») de même que des exercices pdf complets (à la section « Orthographe d’usage »).",
+   ""
+  ],
+  [
+   "5-5-01-pluriel-des-noms-et-des-adjectifs",
+   "<p>Les noms en -ail suivent cette règle, sauf quelques <a href=\"#/regle/5-5-02-pluriel-des-noms-en-ail\">noms</a> qui ont un pluriel en -aux.</p> <p class=\"center\"><em>un travail -&gt; des travaux.</em></p>",
+   "<p><a href=\"#/regle/5-5-02-pluriel-des-noms-en-ail\">Les noms en -ail</a> prennent un s (<em>des détails, des chandails</em>), sauf quelques-uns qui font leur pluriel en -aux, notamment :</p> <p class=\"center\"><em><span class=\"c-red\">bail, corail, émail, soupirail, travail, vantail, vitrail</span> (des baux, des coraux, des travaux, des vitraux)</em></p>"
+  ],
+  [
+   "5-5-01-pluriel-des-noms-et-des-adjectifs",
+   "<p>-al<br/> Les <a href=\"#/regle/5-5-03-pluriel-des-noms-et-adjectifs-en-al\">noms et adjectifs en -al</a> font généralement leur pluriel en -aux.</p> <p class=\"center\"><em>Les journaux du soir.</em></p>",
+   "<p>-al<br/> <a href=\"#/regle/5-5-03-pluriel-des-noms-et-adjectifs-en-al\">Les noms et adjectifs en -al</a> font généralement leur pluriel en -aux.</p> <p class=\"center\"><em>Les journaux du soir, des prix normaux.</em></p><p>Prennent un s, entre autres, les noms</p> <p class=\"center\"><em><span class=\"c-red\">bal, carnaval, cérémonial, chacal, choral, festival, récital, régal</span></em></p><p>et les adjectifs</p> <p class=\"center\"><em><span class=\"c-red\">bancal, banal, fatal, natal, naval, tonal.</span></em></p><p>Quelques adjectifs admettent les deux formes, par exemple <em>final, glacial</em> et <em>idéal</em> (<em>finals</em> ou <em>finaux</em>). Au sens féodal, <em>banal</em> fait <em>banaux</em> (<em>des fours banaux</em>).</p>"
+  ],
+  [
+   "1-1-03-le-genre-des-noms-animes",
+   "<p>Il existe un certain nombre de noms, notamment des noms de métier, qui s'employaient traditionnellement au seul masculin même lorsqu'ils désignent une femme. <em>Elle avait été le témoin de l'accident.</em> Ces noms sont :</p>",
+   "<p>Beaucoup de noms, notamment des noms de métier, se sont longtemps employés surtout au masculin, même pour désigner une femme. <em>Elle avait été le témoin de l'accident.</em> C'était le cas, entre autres, des noms suivants :</p>"
+  ],
+  [
+   "1-1-03-le-genre-des-noms-animes",
+   "<p>L'usage tend à féminiser certains noms, notamment <a href=\"#/regle/6-3-01-la-feminisation-des-noms-de-metiers\">les noms de métiers</a> : <em>architecte, avocate, conjointe, diplomate, juge. Cette femme est un architecte de grand talent <em>(ou</em> Cette femme est une architecte<em>).</em></em></p></div>",
+   "<p>Aujourd'hui, <a href=\"#/regle/6-3-01-la-feminisation-des-noms-de-metiers\">le féminin des noms de métiers</a> est courant : <em>une avocate, une autrice</em> (ou <em>auteure</em>), <em>une écrivaine, une ingénieure, une juge, une médecin, une professeure, une sculptrice</em>. Depuis 2019, l'Académie française ne voit plus d'obstacle de principe à cette féminisation. Quelques noms restent traditionnellement masculins, même pour désigner une femme : <em>un témoin, un imposteur</em>.</p></div>"
+  ],
+  [
+   "1-1-03-le-genre-des-noms-animes",
+   "<em>Colette est <u>un auteur</u> apprécié par les enfants <em>(</em>apprécié <em>se met au masculin comme </em>auteur, <em>et non pas au féminin comme</em> Colette<em>).</em> Les <u>personnes</u>",
+   "<em>Colette est <u>un témoin</u> précieux de son époque.</em> (<em>Précieux</em> est au masculin comme <em>témoin</em>, et non au féminin comme <em>Colette</em>.) <em>Les <u>personnes</u>"
+  ],
+  [
+   "6-3-02-la-formation-du-feminin",
+   "- Les noms et adjectifs en -eur (excepté ceux en -teur ; voir ci-dessus) qui ne correspondent à aucun verbe restent généralement au masculin. un successeur, un ingénieur</p>",
+   "- Lorsque le nom en -eur (sauf ceux en -teur, voir ci-dessus) ne correspond à aucun verbe, on ajoute généralement un e aujourd'hui : une ingénieure, une professeure, une proviseure. On rencontre encore la forme sans e (une ingénieur). Entrepreneur correspond au verbe entreprendre : le féminin est une entrepreneuse ; la forme une entrepreneure est également répandue.</p>"
+  ],
+  [
+   "6-3-02-la-formation-du-feminin",
+   " Lorsqu'il n'existe pas de verbe correspondant, le féminin se marque seulement par le changement du déterminant.</p> <p>Le français du Québec et de Suisse ajoute dans ce cas la marque -e du féminin. une entrepreneur (ou une entrepreneure). une ingénieur (ou une ingénieure).</p>",
+   "</p>"
+  ],
+  [
+   "nominalisation",
+   "<p>Un élément nominal",
+   "<p>La nominalisation transforme un verbe, un adjectif ou une phrase en nom.</p><ul><li>à partir d'un verbe : <em>arriver → l'arrivée, construire → la construction, changer → le changement</em></li><li>à partir d'un adjectif : <em>beau → la beauté, triste → la tristesse, fier → la fierté</em></li><li>à partir d'une phrase : <em>Le train part à midi. → le départ du train à midi</em></li></ul><p>Elle permet d'écrire des titres courts et de relier deux idées : <em>Les prix ont augmenté. Cette augmentation a surpris tout le monde.</em></p><p>Un élément nominal"
+  ],
+  [
+   "4-1-04-accord-de-lattrubut",
+   "<p class=\"center\"><em>Quels sont leurs projets pour cet été ? </em>(le pronom attribut quels est au masculin pluriel comme le nom projets auquel il se rapporte).</p> <p class=\"center\"><em>Quelles sont",
+   ""
+  ],
+  [
+   "4-1-04-accord-de-lattrubut",
+   "leurs intentions ? </em>(le pronom attribut quelles est au féminin pluriel comme le nom intentions auquel il se rapporte).</p> ",
+   ""
+  ],
+  [
+   "4-1-04-accord-de-lattrubut",
+   "satisfaits de la réunion.</em></p>",
+   "satisfaits de la réunion.</em></p> <p>L'adjectif interrogatif <em>quel</em>, employé comme attribut, s'accorde en genre et en nombre avec le sujet.</p> <p class=\"center\"><em>Quels sont leurs projets pour cet été ?</em></p> <p class=\"center\"><em>Quelles sont leurs intentions ?</em></p>"
+  ]
+ ],
+ "titel": [
+  [
+   "Accord du participe passé-1.htm ",
+   ""
+  ],
+  [
+   "Accord du verbe-1.htm ",
+   ""
+  ],
+  [
+   "Conjugaison-Present-du-conditionnel-et-futur-simple de l-indicatif-1.htm ",
+   ""
+  ],
+  [
+   "Conjugaison-Present-du-conditionnel-et-futur-simple de l-indicatif-2.htm ",
+   ""
+  ],
+  [
+   "Conjugaison-Present-du-conditionnel-et-futur-simple de l-indicatif-3.htm ",
+   ""
+  ],
+  [
+   "I.26 I.26-Pronoms",
+   "I.26"
+  ],
+  [
+   "I.29 I.29-Pronoms",
+   "I.29"
+  ],
+  [
+   "Vocabulaire-Le cri des animaux.htm ",
+   ""
+  ],
+  [
+   "Vocabulaire-noms collectifs-1.htm ",
+   ""
+  ],
+  [
+   "Linda Lemay",
+   "Lynda Lemay"
+  ],
+  [
+   "ou répondre aux",
+   "ou répondez aux"
+  ],
+  [
+   "à l'indicatif ou en subjonctif",
+   "à l'indicatif ou au subjonctif"
+  ],
+  [
+   "Quizz",
+   "Quiz"
+  ],
+  [
+   "Subordonné sujet",
+   "Subordonnée sujet"
+  ],
+  [
+   "groupe nominal à la place d'une subordonnée relative",
+   "groupe nominal à la place d'une subordonnée conjonctive"
+  ],
+  [
+   "«û ou par «a»",
+   "« à » ou par « a »"
+  ],
+  [
+   "mit einer Nominalgruppe statt eines Relativsatzes",
+   "mit einer Nominalgruppe statt eines Konjunktionalsatzes"
+  ],
+  [
+   "„la ou le“ oder „un ou une“",
+   "„la oder le“ bzw. „un oder une“"
+  ],
+  [
+   "„la, le ou l'“ oder „un ou une“",
+   "„la, le oder l'“ bzw. „un oder une“"
+  ],
+  [
+   "Gleiche die Verben im subjonctif an",
+   "Setze die Verben in den subjonctif"
+  ]
+ ]
 }

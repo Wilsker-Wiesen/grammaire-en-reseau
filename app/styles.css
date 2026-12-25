@@ -173,6 +173,7 @@ h1, h2, h3 { text-wrap: balance; }
 .chip.warn { background: var(--warn-soft); color: var(--warn); }
 .chip svg { width: 14px; height: 14px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips .btn { max-width: 100%; white-space: normal; text-align: left; }
 .num { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
 
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-l); }
@@ -709,3 +710,12 @@ textarea.io { width: 100%; min-height: 120px; font: 12px/1.4 var(--f-mono); padd
   #main img { max-width: 100%; height: auto; }
   .empty .btn { height: auto; min-height: 40px; white-space: normal; max-width: 100%; padding-top: 8px; padding-bottom: 8px; }
 }
+
+/* aide : menus déroulants à la place des champs */
+.menu-aide { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; min-height: 44px; cursor: pointer; font-size: 14px; color: var(--ink-2); }
+.menu-aide input { width: 20px; height: 20px; flex: none; accent-color: var(--accent); }
+.menu-aide b { color: var(--ink); }
+
+/* nouvelle version */
+.maj { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(84px + env(safe-area-inset-bottom, 0px)); z-index: 90; display: flex; align-items: center; gap: 10px; width: max-content; max-width: calc(100vw - 24px); padding: 8px 8px 8px 16px; border-radius: 12px; background: var(--ink); color: var(--bg); box-shadow: 0 6px 24px rgba(0,0,0,.25); font-size: 14px; }
+.maj-x { width: 44px; height: 44px; border: 0; background: none; color: inherit; font-size: 22px; cursor: pointer; }
