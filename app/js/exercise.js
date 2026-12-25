@@ -118,14 +118,16 @@
     match: 'Cliquez sur le début d’une expression, puis sur sa fin. Les paires trouvées se fixent en vert.',
   };
 
-  function finish(e, score, wrongKeys) {
+  function finish(e, score, wrongKeys, counted) {
     const prev = S.data.ex[e.id];
     S.data.ex[e.id] = { best: Math.max(prev ? prev.best : 0, score), last: score, tries: (prev ? prev.tries : 0) + 1, ts: Date.now() };
     wrongKeys.forEach((w) => G.review.add(w.key, w.item));
-    S.markDay(1);
+    if (!counted) S.markDay(1); // déjà compté au premier essai
     S.save();
     G.updateBadge();
   }
+  // zone neuve à chaque passage : les écouteurs du passage précédent disparaissent avec l'ancienne
+  const fresh = (outer) => { const z = document.createElement('div'); outer.replaceChildren(z); return z; };
   function resultBox(score, wrong, e, again) {
     const msg = score === 100 ? 'Parfait, du premier coup.' : score >= 80 ? 'Très bien. Encore un peu de précision et c’est acquis.' : score >= 50 ? 'C’est en bonne voie. Relisez la fiche d’aide, puis recommencez.' : 'Relisez la fiche d’aide avant de recommencer.';
     const rule = (e.rules || [])[0];
@@ -146,9 +148,9 @@
       <div class="cloze" id="cloze">${e.body.replace(/<gap data-i="(\d+)"><\/gap>/g, (m, i) => {
         const g = e.gaps[i];
         const input = g.opts
-          ? `<select data-i="${i}" aria-label="Lacune ${+i + 1}"><option value=""></option>${g.opts.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`
-          : `<input data-i="${i}" data-acc type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Lacune ${+i + 1}" style="width:${width(g)}ch">`;
-        return `<span class="gap" id="gap-${i}">${input}${g.clue ? `<button class="clue" type="button" title="${esc(g.clue)}" aria-label="Indice : ${esc(g.clue)}">?</button>` : ''}</span>`;
+          ? `<select data-i="${i}" aria-label="${G.T('Lacune', 'Lücke')} ${+i + 1}"><option value=""></option>${g.opts.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`
+          : `<input data-i="${i}" data-acc type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${G.T('Lacune', 'Lücke')} ${+i + 1}" style="width:${width(g)}ch">`;
+        return `<span class="gap" id="gap-${i}">${input}${g.clue ? `<button class="clue" type="button" title="${esc(g.clue)}" aria-label="${G.T('Indice :', 'Hinweis:')} ${esc(g.clue)}">?</button>` : ''}</span>`;
       })}</div></div>
       <div class="actionbar" id="abar">
         <button class="btn primary" id="check">${ICON.check} Vérifier</button>
@@ -159,13 +161,15 @@
     const fields = $$('#cloze [data-i]', zone);
     let active = fields[0], done = false;
     $$('.clue', zone).forEach((b) => b.onclick = () => G.toast(b.title));
+    // dans un menu, la casse de l'option peut différer de celle de la solution
+    const setVal = (f, v) => { if (f.tagName === 'SELECT') { const o = [...f.options].find((x) => x.value === v) || [...f.options].find((x) => G.normAnswer(x.value) === G.normAnswer(v)); f.value = o ? o.value : ''; } else f.value = v; };
     const updFilled = () => { $('#filled', zone).textContent = `${fields.filter((f) => f.value.trim()).length}/${fields.length}`; };
     fields.forEach((f, idx) => {
       f.addEventListener('focus', () => (active = f));
       f.addEventListener('input', () => { f.parentElement.classList.remove('ko'); f.removeAttribute('aria-invalid'); updFilled(); if (e.wordList) markBank(); });
       f.addEventListener('keydown', (ev) => {
         if (ev.key === 'Enter' && (ev.ctrlKey || ev.metaKey)) { ev.preventDefault(); check(); }
-        else if (ev.key === 'Enter') { ev.preventDefault(); const n = fields.slice(idx + 1).find((x) => !st[x.dataset.i].ok) || fields.find((x) => !st[x.dataset.i].ok); if (n && n !== f) n.focus(); else check(); }
+        else if (ev.key === 'Enter') { ev.preventDefault(); const n = fields.slice(idx + 1).find((x) => !st[x.dataset.i].ok); if (n) n.focus(); else check(); }
       });
       if (f.tagName === 'SELECT') f.addEventListener('change', updFilled);
     });
@@ -195,7 +199,7 @@
           x.tries++; x.wrong.push(v); x.last = v;
           G.review.add(reviewKey(i), { t: 'c', ex: e.id, i });
           if (x.tries >= 2 && !$('.peek-ans', p)) {
-            const b = h(`<button class="peek-ans" type="button" title="Voir la réponse de cette lacune" aria-label="Voir la réponse de la lacune ${i + 1}">voir</button>`);
+            const b = h(`<button class="peek-ans" type="button" title="${G.T('Voir la réponse de cette lacune', 'Lösung dieser Lücke zeigen')}" aria-label="${G.T('Voir la réponse de la lacune', 'Lösung zeigen für Lücke')} ${i + 1}">${G.T('voir', 'zeigen')}</button>`);
             b.onclick = () => revealOne(f); p.appendChild(b);
           }
         }
@@ -211,7 +215,7 @@
     }
     function revealOne(f) {
       const i = +f.dataset.i; if (st[i].ok) return;
-      st[i].shown = true; st[i].ok = true; f.value = e.gaps[i].a[0];
+      st[i].shown = true; st[i].ok = true; setVal(f, e.gaps[i].a[0]);
       lock(f, 'shown'); G.review.add(reviewKey(i), { t: 'c', ex: e.id, i }); S.save();
       $('#sc', zone).textContent = score() + ' %';
       if (st.every((x) => x.ok)) end(); else { const n = fields.find((x) => !st[x.dataset.i].ok); if (n) n.focus(); }
@@ -227,8 +231,8 @@
       const sc = score();
       const wrong = st.map((x, i) => (x.tries || x.hints || x.shown ? i : -1)).filter((i) => i >= 0);
       // sous chaque lacune manquée : la première réponse fausse, barrée
-      st.forEach((x, i) => { if (x.wrong.length) $('#gap-' + i, zone).insertAdjacentHTML('beforeend', `<s class="was" title="Votre réponse">${esc(x.wrong[0])}</s>`); });
-      finish(e, sc, wrong.map((i) => ({ key: reviewKey(i), item: { t: 'c', ex: e.id, i } })));
+      st.forEach((x, i) => { if (x.wrong.length) $('#gap-' + i, zone).insertAdjacentHTML('beforeend', `<s class="was" title="${G.T('Votre réponse', 'Deine Antwort')}">${esc(x.wrong[0])}</s>`); });
+      finish(e, sc, wrong.map((i) => ({ key: reviewKey(i), item: { t: 'c', ex: e.id, i } })), counted);
       $('#abar', zone).hidden = true;
       if (document.activeElement && zone.contains(document.activeElement)) document.activeElement.blur();
       $('#res', zone).replaceChildren(resultBox(sc, wrong.length, e, () => runCloze(e, zone)));
@@ -239,7 +243,7 @@
       const f = active && !st[active.dataset.i].ok ? active : fields.find((x) => !st[x.dataset.i].ok);
       if (!f) return;
       const i = +f.dataset.i, ans = e.gaps[i].a[0] || '';
-      if (f.tagName === 'SELECT') { f.value = ans; st[i].hints += 2; f.focus(); updFilled(); return; }
+      if (f.tagName === 'SELECT') { setVal(f, ans); st[i].hints += 2; f.focus(); updFilled(); return; }
       // garde le préfixe juste, ajoute la lettre suivante (comme le bouton « Ajout » d'origine)
       let k = 0; const v = f.value; while (k < v.length && k < ans.length && G.normAnswer(v[k]) === G.normAnswer(ans[k])) k++;
       f.value = ans.slice(0, k + 1); st[i].hints++;
@@ -248,14 +252,15 @@
     $('#show', zone).onclick = () => {
       const btn = $('#show', zone);
       if (!btn.dataset.sure) { btn.dataset.sure = '1'; btn.innerHTML = `${ICON.eye} Confirmer : tout afficher`; setTimeout(() => { if (btn.isConnected) { delete btn.dataset.sure; btn.innerHTML = `${ICON.eye} Solutions`; } }, 3000); return; }
-      fields.forEach((f) => { const i = +f.dataset.i; if (!st[i].ok) { st[i].shown = true; st[i].ok = true; if (f.value.trim() && !st[i].wrong.length) st[i].wrong.push(f.value.trim()); f.value = e.gaps[i].a.join(' / '); lock(f, 'shown'); } });
+      fields.forEach((f) => { const i = +f.dataset.i; if (!st[i].ok) { st[i].shown = true; st[i].ok = true; if (f.value.trim() && !st[i].wrong.length) st[i].wrong.push(f.value.trim()); setVal(f, f.tagName === 'SELECT' ? e.gaps[i].a[0] : e.gaps[i].a.join(' / ')); lock(f, 'shown'); } });
       end();
     };
     updFilled();
   }
 
   // ------------------------------------------------------------------ questionnaire
-  function runQuiz(e, zone) {
+  function runQuiz(e, outer) {
+    const zone = fresh(outer);
     const st = e.questions.map(() => ({ tries: 0, ok: false }));
     zone.innerHTML = `<div class="quiz">${e.questions.map((q, qi) => {
       const kind = q.kind;
@@ -272,7 +277,7 @@
         const wrong = st.map((x, i) => (x.tries ? i : -1)).filter((i) => i >= 0);
         finish(e, sc(), wrong.map((i) => ({ key: `q:${e.id}:${i}`, item: { t: 'q', ex: e.id, i } })));
         $('#abar', zone).hidden = true;
-        $('#res', zone).replaceChildren(resultBox(sc(), wrong.length, e, () => runQuiz(e, zone)));
+        $('#res', zone).replaceChildren(resultBox(sc(), wrong.length, e, () => runQuiz(e, outer)));
       }
     };
     const rule = (e.rules || [])[0];
@@ -314,7 +319,8 @@
   }
 
   // ------------------------------------------------------------------ associations (locutions), par séries de 8 paires
-  function runMatch(e, zone) {
+  function runMatch(e, outer) {
+    const zone = fresh(outer);
     const all = G.shuffle(e.pairs.map((p, i) => ({ a: p[0], b: p[1], i })));
     const byI = Object.fromEntries(all.map((p) => [p.i, p]));
     const ROUND = 8; const rounds = Math.ceil(all.length / ROUND);
@@ -343,8 +349,8 @@
         $('#mf', zone).textContent = `${found}/${all.length}`; $('#sc', zone).textContent = sc() + ' %';
         if (!inRound) {
           if (round + 1 < rounds) { round++; setTimeout(drawRound, 500); return; }
-          finish(e, sc(), []);
-          $('#abar', zone).hidden = true; $('#res', zone).replaceChildren(resultBox(sc(), missed.size, e, () => runMatch(e, zone)));
+          finish(e, sc(), [], errors > 0);
+          $('#abar', zone).hidden = true; $('#res', zone).replaceChildren(resultBox(sc(), missed.size, e, () => runMatch(e, outer)));
         }
       } else {
         if (!errors) S.markDay(1);
@@ -355,5 +361,6 @@
         $('#sc', zone).textContent = sc() + ' %';
       }
     });
+    zone.addEventListener('click', () => $$('.mitem', zone).forEach((x) => x.setAttribute('aria-pressed', String(x.classList.contains('sel') || x.classList.contains('done')))));
   }
 })();

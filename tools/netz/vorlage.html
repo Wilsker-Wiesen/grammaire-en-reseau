@@ -88,7 +88,7 @@ details summary{cursor:pointer;font-weight:600;margin-top:22px}
   <button class="tb" id="lang"></button>
   <button class="tb" id="theme"></button>
 </header>
-<aside id="panel" class="box"><button id="grip"><i></i></button><div id="pc"></div></aside>
+<aside id="panel" class="box"><button id="grip"><i></i></button><div id="pc" tabindex="-1" style="outline:0"></div></aside>
 <canvas id="mini" class="box" hidden></canvas>
 <div id="here" class="box" hidden></div>
 <div id="tip" class="box" hidden></div>
@@ -301,7 +301,7 @@ const frameSel = () => { const b = grow(nb0(), sel.x, sel.y, 60); [...sel.nb.key
 // ------------------------------------------------------------------ Navigation über die Adresse, damit „Zurück“ funktioniert
 const go = (h) => { if ('#' + h === location.hash || (!h && !location.hash)) apply(); else location.hash = h; };
 function apply(first) {
-  const h = decodeURIComponent(location.hash.slice(1)), [t, v, z] = h.split('='); sel = clu = route = hov = hovC = tug = null; strand = -1; ringT = ringN = 0; ringG = null; $('#tip').hidden = true;
+  let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) { h = ''; } const [t, v, z] = h.split('='); sel = clu = route = hov = hovC = tug = null; strand = -1; ringT = ringN = 0; ringG = null; $('#tip').hidden = true;
   if (t === 'regel' && BY.has(v)) { sel = BY.get(v); off.delete(sel.s); if (ring && sel.deg) pullIn(); else frameSel(); }
   else if (t === 'cluster' && C[v]) { clu = C[v]; off.delete(clu.s); flyBox(grow(nb0(), clu.x, clu.y, clu.r + 20), 4); }
   else if (t === 'strang' && S[v]) { strand = +v; off.delete(strand); const b = nb0(); C.filter((c) => c.s === strand).forEach((c) => grow(b, c.x, c.y, c.r + 30)); flyBox(b, s0 * 2.2); }
@@ -424,8 +424,8 @@ function ui() {
 $('#lang').onclick = () => { lang = lang === 'de' ? 'fr' : 'de'; store.set('lang', lang); ui(); render(); draw(); };
 $('#theme').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; store.set('theme', theme); ui(); draw(); };
 function size() { const k = W ? V.s / s0 : 0; W = innerWidth; H = innerHeight; dpr = Math.min(2, devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr; s0 = fitS(WB, narrow() ? 8 : 16); if (k) V.s = s0 * k; }
-addEventListener('resize', () => { size(); apply(true); });
-addEventListener('hashchange', () => apply());
+addEventListener('resize', () => { size(); draw(); });
+addEventListener('hashchange', () => { const inside = $('#panel').contains(document.activeElement) || document.activeElement === q || document.activeElement === document.body; apply(); if (inside) $('#pc').focus({ preventScroll: true }); });
 ring = store.get('ring') === '1'; ui(); size(); apply(true); if (document.fonts) document.fonts.ready.then(draw);
 })();
 </script>

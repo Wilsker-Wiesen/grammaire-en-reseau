@@ -24,7 +24,7 @@
     const pad = 30;
     const sx = (x) => w * 0.32 + (x / 1000) * (w * 0.68 - pad), sy = (y) => pad + (y / 1000) * (H - pad * 2);
     const pulses = [];
-    let raf = 0, t0 = performance.now();
+    let raf = 0, t0 = performance.now(), seen = true;
     const draw = (now) => {
       ctx.clearRect(0, 0, w, H);
       ctx.lineWidth = 0.6; ctx.strokeStyle = 'rgba(109,220,205,0.13)';
@@ -44,13 +44,16 @@
           const g = ctx.createRadialGradient(x, y, 0, x, y, 7); g.addColorStop(0, 'rgba(211,246,240,0.95)'); g.addColorStop(1, 'rgba(211,246,240,0)');
           ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, 7, 0, 7); ctx.fill();
         }
-        raf = requestAnimationFrame(draw);
+        raf = seen ? requestAnimationFrame(draw) : 0;
       }
     };
     draw(t0);
+    // hors de l'écran : animation en pause
+    const io = window.IntersectionObserver && new IntersectionObserver(([x]) => { const was = seen; seen = x.isIntersecting; if (seen && !was && !raf && !reduced()) draw(); });
+    if (io) io.observe(c);
     const onResize = () => { ({ ctx, w, h: H } = fitCanvas(c)); if (reduced()) draw(); };
     window.addEventListener('resize', onResize);
-    const prev = G.cleanup; G.cleanup = () => { cancelAnimationFrame(raf); window.removeEventListener('resize', onResize); prev && prev(); };
+    const prev = G.cleanup; G.cleanup = () => { cancelAnimationFrame(raf); if (io) io.disconnect(); window.removeEventListener('resize', onResize); prev && prev(); };
   };
 
   // ------------------------------------------------------------------ voisinage d'une fiche
@@ -103,7 +106,7 @@
 
   // Großes Netz (netz.html) : seulement là où la page est servie à côté de l'app, pas dans l'artefact Claude
   const BIG = /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
-  const bigUrl = (id) => `netz.html?lang=${G.lang}&theme=${G.isDark() ? 'dark' : 'light'}${id ? '#regel=' + id : ''}`;
+  const bigUrl = (id) => `netz.html?lang=${G.lang}&theme=${G.isDark() ? 'dark' : 'light'}${id && BY_ID[id] ? '#regel=' + encodeURIComponent(id) : ''}`;
 
   // ------------------------------------------------------------------ carte complète
   G.views.carte = function (rt) {

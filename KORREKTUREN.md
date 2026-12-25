@@ -38,6 +38,7 @@ Automatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und 
 | Qu'est-ce vous voulez boire → Qu'est-ce que vous voulez boire | 1 |
 | Subjonctif et l-expression de la pensee → Subjonctif et l'expression de la pensée | 1 |
 | Subjonctif present-Subjonctif passe → Subjonctif présent – subjonctif passé | 1 |
+| Subordonné sujet → Subordonnée sujet | 5 |
 | Titel „Sommaire Liste des verbes irréguliers“ → „Battre“ | 1 |
 | Titel „Sommaire Liste des verbes irréguliers“ → „Boire“ | 1 |
 | Titel „Sommaire“ → „Absoudre“ | 1 |
@@ -128,5 +129,9 @@ Automatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und 
 ## Entfernt (keine Regel)
 
 - `trois-personnes-sont-mortes-mercredi-a-athenes`
+
+## Lektorat
+
+277 Stellen in Übungen und 171 in französischen Regeltexten, einzeln aufgeführt in `tools/lektorat.json`. Die deutschen Regeltexte sind direkt in `build/de/out/` berichtigt.
 
 Dazu 82 ergänzte Querverweise und eindeutige Titel, siehe `tools/pflege.py`.

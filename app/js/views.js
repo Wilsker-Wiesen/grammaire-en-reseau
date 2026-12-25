@@ -150,7 +150,7 @@
         <label class="filter">${ICON.search}<input id="az-filter" type="search" placeholder="Filtrer : participe, que, accord…" autocomplete="off"></label>
         <div class="seg" role="tablist"><button data-mode="sommaire" class="${mode !== 'toutes' ? 'on' : ''}">Sommaire (${D.sommaire.length})</button><button data-mode="toutes" class="${mode === 'toutes' ? 'on' : ''}">Toutes les fiches (${D.stats.rules})</button></div>
       </div>
-      <nav class="letters" aria-label="Lettres">${letters.map((L) => `<a href="#" data-l="${L}" class="${groups[L] ? '' : 'off'}">${L}</a>`).join('')}</nav>
+      <nav class="letters" aria-label="${G.T('Lettres', 'Buchstaben')}">${letters.map((L) => `<a href="#" data-l="${L}" class="${groups[L] ? '' : 'off'}">${L}</a>`).join('')}</nav>
       <div id="az">${letters.concat(['#']).filter((L) => groups[L]).map((L) => `<div class="az-letter" id="L-${L}">${L}</div><div class="az-list">${groups[L].map((e) => `
         <div class="az-item" data-f="${esc(fold(e.label + ' ' + G.tx(e.label) + ' ' + e.sub.map((s) => s.label + ' ' + G.tx(s.label)).join(' ')))}">
           ${e.href ? `<a href="${esc(e.href)}">${esc(e.label)}</a>${readMark(e.href)}` : `<span>${esc(e.label)}</span>`}${deLabel(e)}
@@ -168,6 +168,17 @@
   };
 
   // ------------------------------------------------------------------ fiche (règle)
+  // ancres du texte d'origine (« header2 », « noms-en-al », lettre) : retrouvées dans la version française, même position dans l'allemande
+  function anchorIn(id, name) {
+    const prose = $('#fiche-prose'); if (!prose) return null;
+    const m = /^header(\d+)$/.exec(name); if (m) return $$('h1,h2,h3,h4,h5,h6', prose)[m[1] - 1] || null;
+    const slug = (t) => fold(t.textContent).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const SEL = 'h1,h2,h3,h4,h5,h6,p,td,strong,b'; const src = document.createElement('div'); src.innerHTML = D.rules[id].html;
+    const all = $$(SEL, src); let k = -1; all.forEach((t, i) => { if (!t.querySelector('a') && slug(t) === name) k = i; });
+    return k < 0 ? null : $$(SEL, prose)[k] || null;
+  }
+  // renvoi vers une fiche : son titre (la description d'origine est parfois un reste de menu)
+  const refTitle = (x) => { const m = /^#\/regle\/([^/]+)/.exec(x.href || ''); return m && G.rule(m[1]) ? G.ruleTitle(m[1]) : G.tx(x.desc) || G.T('Explications', 'Erklärungen'); };
   V.regle = function (rt) {
     const id = rt.parts[1]; const r = G.rule(id);
     if (!r) return V.notfound(rt);
@@ -196,7 +207,7 @@
             <h1>${esc(r.title)}</h1>${r.frTitle && fold(r.frTitle) !== fold(r.title) ? `<div class="fr-title" lang="fr">${esc(r.frTitle)}</div>` : ''}
             <div class="fiche-tools">
               <span class="chip">${minutes} min de lecture</span>
-              ${exs.length ? `<a class="chip accent" href="#ex-liste">${ICON.ex} ${plural(exs.length, 'exercice')}</a>` : ''}
+              ${exs.length ? `<button class="chip accent" type="button" id="to-ex" style="border:0;cursor:pointer">${ICON.ex} ${plural(exs.length, 'exercice')}</button>` : ''}
               <span class="spacer"></span>
               <button class="btn small ${fav ? 'on' : ''}" id="fav-btn" aria-pressed="${fav}">${ICON.star}<span>${fav ? 'Favori' : 'Ajouter aux favoris'}</span></button>
               <button class="btn small ${S.data.read[r.id] ? 'on' : ''}" id="read-btn" aria-pressed="${!!S.data.read[r.id]}">${ICON.check}<span>${S.data.read[r.id] ? 'Lue' : 'Marquer comme lue'}</span></button>
@@ -219,6 +230,7 @@
           <div class="rail-box"><h3>Citée par <span class="n num">${ins.length}</span></h3>${list(ins, linkItem)}</div>
         </aside>
       </div>`);
+    const te = $('#to-ex', el); if (te) te.onclick = () => $('#ex-liste', el).scrollIntoView({ block: 'center', behavior: 'smooth' });
     $('#fav-btn', el).onclick = () => {
       if (S.data.fav[r.id]) delete S.data.fav[r.id]; else S.data.fav[r.id] = Date.now();
       S.save(); G.toast(G.tr(S.data.fav[r.id] ? 'Ajoutée aux favoris' : 'Retirée des favoris')); G.refresh();
@@ -243,8 +255,8 @@
     G.afterRender = () => {
       const c = $('#ego'); if (c && G.egoNet) G.egoNet(c, r.id);
       if (rt.parts[2]) {
-        const t = document.getElementById('a-' + rt.parts[2]);
-        if (t) { t.scrollIntoView({ block: 'start' }); const p = t.closest('p, li, div, td') || t; p.classList.add('flash'); }
+        const t = document.getElementById('a-' + rt.parts[2]) || anchorIn(r.id, rt.parts[2]);
+        if (t) { t.scrollIntoView({ block: 'start' }); const p = /^H\d$/.test(t.tagName) ? t : t.closest('p, li, div, td') || t; p.classList.add('flash'); }
       }
     };
     S.save();
@@ -276,7 +288,7 @@
         const gIndex = c.groups.indexOf(g);
         return `<section class="ex-group">${c.groups.length > 1 ? `<h2><a href="#/exercices/${c.id}?g=${gIndex}" style="color:inherit;text-decoration:none">${esc(G.tx(g.title))}</a> <span class="chip">${g.items.length}</span></h2>` : ''}
           ${(g.rules || []).length ? `<div class="refs">Fiches de référence : ${g.rules.map((x) => `<a href="#/regle/${x}">${esc(G.ruleTitle(x))}</a>`).join('')}</div>` : ''}
-          ${(g.refs || []).length ? `<div class="refs">À lire : ${g.refs.map((x) => `<a href="${esc(x.href)}">${esc(G.tx(x.desc) || G.T('Explications', 'Erklärungen'))}</a>`).join('')}</div>` : ''}
+          ${(g.refs || []).length ? `<div class="refs">À lire : ${g.refs.map((x) => `<a href="${esc(x.href)}">${esc(refTitle(x))}</a>`).join('')}</div>` : ''}
           ${items.length ? `<div class="ex-rows">${items.map((it) => exRow(it.id, g.items.indexOf(it), it.desc)).join('')}</div>` : ''}</section>`;
       }).join('') || '<div class="empty"><strong>Aucun exercice dans cet état.</strong>Changez de filtre pour voir les autres.</div>'}`);
     $$('.seg button', el).forEach((b) => b.onclick = () => { const q = new URLSearchParams(rt.q); q.set('etat', b.dataset.f); G.go(`#/exercices/${c.id}?${q}`, { replace: true }); });
@@ -308,7 +320,7 @@
     const read = Object.keys(S.data.read).filter((k) => G.rule(k)).length;
     const st = G.streak(); const streak = st.n;
     // carte de chaleur des 20 dernières semaines
-    const cells = []; const start = new Date(); start.setDate(start.getDate() - 7 * 20 + 1 - ((start.getDay() + 6) % 7) + 6);
+    const cells = [];
     const day0 = new Date(); day0.setDate(day0.getDate() - (7 * 20 - 1) - ((day0.getDay() + 6) % 7));
     for (let i = 0; i < 7 * 20 + ((new Date().getDay() + 6) % 7) + 1; i++) {
       const d = new Date(day0); d.setDate(d.getDate() + i); const k = G.ymd(d); const n = S.data.days[k];
@@ -368,7 +380,7 @@
       const ta = $('textarea', zone);
       $('input[type=file]', zone).onchange = (ev) => { const f = ev.target.files[0]; if (f) f.text().then((t) => (ta.value = t)); };
       $('[data-go]', zone).onclick = () => {
-        try { const other = JSON.parse(ta.value); if (!other || typeof other !== 'object' || !other.ex) throw new Error(); S.data = G.merge(S.data, Object.assign({ ex: {}, read: {}, fav: {}, notes: {}, review: {}, hist: [], days: {}, games: {}, prefs: {} }, other)); S.save(); G.toast('Sauvegarde importée'); G.refresh(); }
+        try { const other = JSON.parse(ta.value); if (!other || typeof other !== 'object' || !other.ex) throw new Error(); S.data = G.merge(S.data, G.cleanData(other)); S.moveMerged(); S.save(); G.toast('Sauvegarde importée'); G.refresh(); }
         catch (e) { G.toast('Ce texte n’est pas une sauvegarde valide.'); }
       };
     };

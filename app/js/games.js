@@ -94,7 +94,7 @@
           tries++; fc.classList.remove('bad'); void fc.offsetWidth; fc.classList.add('bad'); inp.setAttribute('aria-invalid', 'true');
           if (tries >= (opts.maxTries || 2)) {
             fc.dataset.wait = '1'; inp.readOnly = true; if (inp.tagName === 'SELECT') inp.disabled = true;
-            $('#rv', host).innerHTML = `Votre réponse : <s>${esc(inp.value)}</s> · attendu : <b>${esc(c.answers.join(' / '))}</b>`;
+            $('#rv', host).innerHTML = `${G.T('Votre réponse :', 'Deine Antwort:')} <s>${esc(inp.value)}</s> · attendu : <b>${esc(c.answers.join(' / '))}</b>`;
             $('#ok', host).innerHTML = `${ICON.arrow} Continuer`; $('#ok', host).focus();
             opts.onReveal && opts.onReveal();
           } else $('#rv', host).innerHTML = '<span style="color:var(--ko)">Pas tout à fait. Encore un essai.</span>';

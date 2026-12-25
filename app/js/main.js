@@ -1,7 +1,7 @@
 /* Démarrage de l'application. */
 (function () {
   'use strict';
-  const { S, $ } = G;
+  const { S, $, $$ } = G;
   S.load();
   G.lang = S.data.prefs.lang || 'de';
   document.documentElement.lang = G.lang;
@@ -15,7 +15,7 @@
   $('#theme-btn').onclick = () => {
     S.data.prefs.theme = G.isDark() ? 'light' : 'dark';
     S.save(); G.applyPrefs();
-    if (G.onTheme) G.onTheme(); else G.refresh();
+    if (G.onTheme) G.onTheme(); else if (!G.busy()) G.refresh();
   };
   $('#menu-btn').onclick = () => {
     const nav = $('#sidenav'); const open = !nav.classList.contains('open');
@@ -31,7 +31,14 @@
     else if (ev.altKey && ev.key === 'ArrowLeft') { ev.preventDefault(); G.back(); }
   });
 
-  $('#lang-btn').onclick = () => G.setLang(G.lang === 'de' ? 'fr' : 'de');
+  let langAsked = 0;
+  $('#lang-btn').onclick = () => {
+    // la page est rechargée : prévenir si des réponses sont en cours
+    if (G.busy() && $$('#main .cloze input, #main .cloze select, #main .qopt.ok, #main .mitem.done').some((x) => x.value || x.tagName === 'BUTTON') && Date.now() - langAsked > 5000) {
+      langAsked = Date.now(); G.toast(G.T('Vos réponses seront perdues. Cliquez encore une fois pour changer de langue.', 'Deine Eingaben gehen verloren. Zum Wechseln noch einmal klicken.')); return;
+    }
+    G.setLang(G.lang === 'de' ? 'fr' : 'de');
+  };
   const setLangBtn = () => { const b = $('#lang-btn'); b.textContent = G.lang === 'de' ? 'FR' : 'DE'; b.title = G.lang === 'de' ? 'Version française' : 'Deutsche Fassung'; };
   setLangBtn();
 

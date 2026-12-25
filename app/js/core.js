@@ -123,6 +123,26 @@
     markDay(n = 1) { const d = today(); this.data.days[d] = (this.data.days[d] || 0) + n; },
   });
 
+  // autre onglet (par ex. une fiche ouverte depuis le grand réseau) : reprendre ce qu'il a enregistré
+  window.addEventListener('storage', (ev) => { if (ev.key === LS_KEY && ev.newValue) S.load(); });
+
+  // données venues de l'extérieur : ne garder que des valeurs du type attendu
+  G.cleanData = function (o) {
+    const num = (v) => (Number.isFinite(+v) ? +v : 0), obj = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
+    const map = (v, f) => Object.fromEntries(Object.entries(obj(v)).map(([k, x]) => [k, f(x)]).filter((x) => x[1] !== undefined));
+    const prim = (x) => (typeof x === 'boolean' || typeof x === 'number' ? x : typeof x === 'string' ? x.replace(/[<>"]/g, '').slice(0, 40) : undefined);
+    const out = blank();
+    out.ex = map(o.ex, (x) => ({ best: num(obj(x).best), last: num(obj(x).last), tries: num(obj(x).tries), ts: num(obj(x).ts) }));
+    for (const k of ['read', 'fav', 'days']) out[k] = map(o[k], num);
+    out.notes = map(o.notes, (x) => (typeof x === 'string' ? x : undefined));
+    out.games = map(o.games, (x) => (x && typeof x === 'object' ? { good: num(x.good) } : num(x)));
+    out.review = map(o.review, (x) => (x && typeof x === 'object' ? x : undefined));
+    out.loc = map(o.loc, (x) => x);
+    out.prefs = map(o.prefs, prim);
+    out.hist = (Array.isArray(o.hist) ? o.hist : []).filter((x) => x && /^#\/[^"<>\s]*$/.test(x.r)).map((x) => ({ r: x.r, t: String(x.t || ''), ts: num(x.ts) }));
+    return out;
+  };
+
   function merge(a, b) {
     // fusion prudente : on garde le meilleur score, la date la plus récente, l'union des listes
     const out = blank();
@@ -139,7 +159,7 @@
     out.days = Object.assign({}, b.days);
     for (const [d, n] of Object.entries(a.days || {})) out.days[d] = Math.max(out.days[d] || 0, n);
     out.games = Object.assign({}, b.games);
-    for (const [k, v] of Object.entries(a.games || {})) out.games[k] = Math.max(out.games[k] || 0, v);
+    for (const [k, v] of Object.entries(a.games || {})) out.games[k] = v && typeof v === 'object' ? v : out.games[k] == null ? v : k === 'memo' ? Math.min(out.games[k], v) : Math.max(out.games[k], v); // mémo : le moins de coups
     const seen = new Set();
     out.hist = [...(a.hist || []), ...(b.hist || [])].sort((x, y) => y.ts - x.ts).filter((x) => !seen.has(x.r) && seen.add(x.r)).slice(0, 40);
     return out;
@@ -184,7 +204,7 @@
     let h = String(hash || '').replace(/^#/, '');
     if (!h.startsWith('/')) h = '/' + h;
     const [path, query] = h.split('?');
-    const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+    const parts = path.split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch (e) { return x; } });
     return { path, parts, q: new URLSearchParams(query || '') };
   };
   G.go = function (route, opts = {}) {
@@ -230,7 +250,7 @@
     $$('#sidenav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === (VIEW_NAV[name] || name)));
     G.closeNav();
     if (opts.restoreY != null) window.scrollTo(0, opts.restoreY);
-    else if (!rt.parts[2] || name !== 'regle') window.scrollTo(0, 0);
+    else window.scrollTo(0, 0); // une ancre éventuelle est rejointe ensuite (afterRender)
     if (G.afterRender) { const f = G.afterRender; G.afterRender = null; f(); }
     // Fenstertitel : übersetzt, ohne Schlusspunkt, ohne doppelten App-Namen
     const h1 = t0 => (t0 ? G.tr(t0.textContent.replace(/\s+/g, ' ').trim()).replace(/[.。]$/, '') : '');
@@ -238,6 +258,8 @@
     G.updateBadge();
   }
   const VIEW_NAV = { regle: 'sommaire', exercice: 'exercices', jeu: 'jeux', theme: 'themes', recherche: 'home' };
+  // page où un nouveau rendu effacerait des réponses en cours
+  G.busy = () => /^#\/(exercice|jeu|revision)\b/.test(R.cur || '');
   G.refresh = () => render(R.cur || '#/', { restoreY: window.scrollY });
 
   // interception des liens internes
@@ -367,15 +389,21 @@
   function countOcc(s, t) { let n = 0, i = 0; while ((i = s.indexOf(t, i)) >= 0 && n < 20) { n++; i += t.length; } return n; }
   G.snippet = function (it, terms, len = 180) {
     const text = it.text || ''; if (!text) return '';
-    const f = it.fx || fold(text);
-    let pos = -1; for (const t of terms) { pos = f.indexOf(t); if (pos >= 0) break; }
+    const { f, at } = foldMap(text);
+    let pos = -1; for (const t of terms) { pos = f.indexOf(t); if (pos >= 0) { pos = at[pos]; break; } }
     let start = Math.max(0, pos - 60); if (pos < 0) start = 0;
     let sn = text.slice(start, start + len);
     return (start > 0 ? '…' : '') + G.mark(sn, terms) + (start + len < text.length ? '…' : '');
   };
+  // texte sans accents avec, pour chaque caractère, sa position dans l'original (œ compte double)
+  function foldMap(s) {
+    let f = ''; const at = [];
+    for (let i = 0; i < s.length; i++) { const c = fold(s[i]); for (let k = 0; k < c.length; k++) at.push(i); f += c; }
+    at.push(s.length); return { f, at };
+  }
   G.mark = function (s, terms) {
-    const f = fold(s); const marks = [];
-    for (const t of terms) { let i = 0; while ((i = f.indexOf(t, i)) >= 0) { marks.push([i, i + t.length]); i += t.length; } }
+    const { f, at } = foldMap(s); const marks = [];
+    for (const t of terms) { let i = 0; while ((i = f.indexOf(t, i)) >= 0) { marks.push([at[i], at[i + t.length - 1] + 1]); i += t.length; } }
     marks.sort((a, b) => a[0] - b[0]);
     let out = '', last = 0;
     for (const [a, b] of marks) { if (a < last) continue; out += esc(s.slice(last, a)) + '<mark>' + esc(s.slice(a, b)) + '</mark>'; last = b; }
@@ -482,7 +510,7 @@
 
   // ------------------------------------------------------------------ comparaison des réponses
   G.normAnswer = function (s, cs) {
-    let t = String(s || '').replace(/[’‘ʼ`´]/g, "'").replace(/[  ]/g, ' ').replace(/\s+/g, ' ').replace(/\s*'\s*/g, "'").replace(/\s*-\s*/g, '-').trim();
+    let t = String(s || '').normalize('NFC').replace(/œ/g, 'oe').replace(/Œ/g, 'Oe').replace(/æ/g, 'ae').replace(/[\u2010\u2011]/g, '-').replace(/[’‘ʼ`´]/g, "'").replace(/[  ]/g, ' ').replace(/\s+/g, ' ').replace(/\s*'\s*/g, "'").replace(/\s*-\s*/g, '-').replace(/ +([?!;:])/g, '$1').trim();
     t = t.replace(/[«»"“”]/g, '"').replace(/\s*\.$/, '');
     return cs ? t : t.toLowerCase();
   };

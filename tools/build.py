@@ -5,6 +5,7 @@ Usage : .venv/bin/python tools/build.py   (après tools/extract.py) ; écrit app
 import os, re, json, shutil, hashlib, collections, unicodedata
 from html import escape as html_esc
 import numpy as np
+import lektorat
 import pflege
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..'))
@@ -26,6 +27,7 @@ def sortkey(s):
 
 # Tippfehler des Originals (nur eindeutige Fälle). Angewandt auf Titel, Anweisungen, Register und Texte.
 TYPOS = [
+    ('Subordonné sujet', 'Subordonnée sujet'),
     ('Complétez les phases', 'Complétez les phrases'),
     ('conjurgaison', 'conjugaison'),
     ('Complétez Ies phrases', 'Complétez les phrases'),
@@ -117,7 +119,7 @@ def fix_title(t, rid=None):
 
 
 def main():
-    d = json.load(open(os.path.join(BUILD, 'data.json')))
+    d = json.load(open(os.path.join(BUILD, 'data.json'), encoding='utf-8'))
     rules, exercises, nav = d['rules'], d['exercises'], d['nav']
 
     # ---------------------------------------------------------------- tippfehler
@@ -146,6 +148,12 @@ def main():
         for it in c['items']: it['desc'] = fix_text(it['desc'])
     for key in ('coursI', 'coursII', 'textes', 'locutions'):
         for it in nav[key]: it['desc'] = fix_text(it['desc'])
+
+    # leere Fragen und Antworten des Originals lassen sich nicht lösen
+    for e in exercises.values():
+        if e.get('questions'):
+            for q in e['questions']: q['answers'] = [a for a in q['answers'] if a['t'].strip()]
+            e['questions'] = [q for q in e['questions'] if any(a.get('ok') for a in q['answers'])]
 
     # ---------------------------------------------------------------- titres : numérotation retirée (le plan l'affiche)
     for r in rules.values():
@@ -191,6 +199,14 @@ def main():
             if e.get(key): e[key] = canon_html(e[key])
         for h in e.get('help', []) + e.get('nav', []):
             h['href'] = canon_html(f'href="{h["href"]}"')[6:-1]
+
+    # ---------------------------------------------------------------- Lektorat (tools/lektorat.json)
+    fehler = lektorat.anwenden(rules, exercises)
+    assert not fehler, fehler
+    for c in nav['catalogue']:
+        for it in c['items']: it['desc'] = lektorat.titel(it['desc'])
+    for key in ('coursI', 'coursII', 'textes', 'locutions'):
+        for it in nav[key]: it['desc'] = lektorat.titel(it['desc'])
 
     def fix_href(h):
         m = re.match(r'#/regle/([^/]+)(.*)', h or '')
@@ -364,7 +380,7 @@ def main():
             if len(cells) >= 3 and '«' in cells[1]:
                 meanings[lkey(plain(cells[1]))] = plain(cells[2].replace('<br/>', ' / '))
     # ergänzte Bedeutungen (Locutions 3 : die Erklärseite des Quellmaterials war eine Kopie von Teil 2)
-    extra = {k: v for k, v in json.load(open(os.path.join(ROOT, 'tools', 'locutions_sens.json'))).items() if not k.startswith('_')}
+    extra = {k: v for k, v in json.load(open(os.path.join(ROOT, 'tools', 'locutions_sens.json'), encoding='utf-8')).items() if not k.startswith('_')}
     for expr, v in extra.items():
         meanings[lkey(expr)] = v['fr']
     if 'locutions3-explications' in rules:
@@ -389,10 +405,10 @@ def main():
 
     # ---------------------------------------------------------------- sortie (fichiers générés dans app/)
     js = 'window.GRAMMAIRE=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
-    open(os.path.join(APP, 'data.js'), 'w').write(js)
+    open(os.path.join(APP, 'data.js'), 'w', encoding='utf-8').write(js)
     if os.path.isdir(os.path.join(BUILD, 'assets')):
         shutil.copytree(os.path.join(BUILD, 'assets'), os.path.join(APP, 'assets'), dirs_exist_ok=True)
-    with open(os.path.join(ROOT, 'KORREKTUREN.md'), 'w') as fh:
+    with open(os.path.join(ROOT, 'KORREKTUREN.md'), 'w', encoding='utf-8') as fh:
         fh.write('# Korrekturen\n\nAutomatisch erzeugt von `tools/build.py`: korrigierte Tippfehler, Lösungen und zusammengeführte Doppelseiten im Quellmaterial.\n\n')
         fh.write('## Tippfehler\n\n| Korrektur | Vorkommen |\n|---|---|\n')
         for k, v in sorted(FIXED.items()): fh.write(f'| {k} | {v} |\n')
@@ -402,6 +418,8 @@ def main():
         for k, v in sorted(alias.items()): fh.write(f'| `{k}` | `{v}` |\n')
         fh.write('\n## Neu geschriebene Texte\n\n' + ''.join(f'- `{k}`\n' for k in pflege.HTML))
         fh.write('\n## Entfernt (keine Regel)\n\n' + ''.join(f'- `{k}`\n' for k in pflege.REMOVE))
+        L = lektorat.L
+        fh.write(f'\n## Lektorat\n\n{len(L["uebungen"]) + len(L["fragen"])} Stellen in Übungen und {len(L["regeln"])} in französischen Regeltexten, einzeln aufgeführt in `tools/lektorat.json`. Die deutschen Regeltexte sind direkt in `build/de/out/` berichtigt.\n')
         fh.write(f'\nDazu {len(pflege.PAIRS)} ergänzte Querverweise und eindeutige Titel, siehe `tools/pflege.py`.\n')
     print(f"Korrekturen : {sum(FIXED.values())} ; ", end='')
     print(f"app/data.js : {data['stats']} ; data.js {len(js) / 1e6:.2f} Mo ; carte {len(nodes)} nœuds / {len(edges)} liens ; alias {len(alias)}")
@@ -413,10 +431,10 @@ def cached_layout(n, edges, groups):
     key = hashlib.md5(json.dumps([n, edges, groups, inspect.getsource(force_layout)]).encode()).hexdigest()
     path = os.path.join(BUILD, 'carte_cache.json')
     if os.path.exists(path):
-        c = json.load(open(path))
+        c = json.load(open(path, encoding='utf-8'))
         if c['key'] == key: return c['pos']
     pos = force_layout(n, edges, groups).tolist()
-    json.dump({'key': key, 'pos': pos}, open(path, 'w'))
+    json.dump({'key': key, 'pos': pos}, open(path, 'w', encoding='utf-8'))
     return pos
 
 

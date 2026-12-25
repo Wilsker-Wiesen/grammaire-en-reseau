@@ -9,7 +9,7 @@ Französische Grammatik als Netz: Regeln, Übungen und Spiele, die aufeinander v
 ## Inhalt
 
 - **728 Regeln**, thematisch (fünf große Themen mit nummerierten Abschnitten) und alphabetisch (Sommaire von A bis Z).
-- **380 Übungen** mit **5 874 Aufgaben**: Lückentexte (mit Eingabe oder Auswahlmenü), Fragebögen und Zuordnungen.
+- **380 Übungen** mit **5 867 Aufgaben**: Lückentexte (mit Eingabe oder Auswahlmenü), Fragebögen und Zuordnungen.
 - **4 170 Verweise** zwischen den Texten, in beide Richtungen sichtbar.
 
 ## Funktionen
@@ -31,6 +31,7 @@ Französische Grammatik als Netz: Regeln, Übungen und Spiele, die aufeinander v
 | `app/` | die App (läuft auch als Claude-Artifact), Daten in `app/data.js` |
 | `tools/extract.py`, `tools/build.py` | erzeugen `app/data.js` aus dem Quellmaterial (nur lokal vorhanden) |
 | `tools/pflege.py` | redaktionelle Eingriffe: Zusammenführungen, „Siehe auch“, eindeutige Titel, neu geschriebene Texte |
+| `tools/lektorat.json`, `tools/lektorat.py` | Korrekturen an Lösungen, Aufgaben- und Regeltexten; passt ein Eintrag nicht mehr, bricht der Bau ab |
 | `tools/build_de.py`, `tools/check_de.py` | bauen und prüfen die deutsche Fassung (`app/data_de.js`) aus `build/de/` |
 | `tools/build_site.py` | baut `_site/` für GitHub Pages |
 | `tools/netz/build.mjs` | erzeugt `app/netz.html` aus `app/data.js` und `app/data_de.js`; Zuordnung der Cluster in `cluster.mjs`, Gestaltung in `vorlage.html` |
